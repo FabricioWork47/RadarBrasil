@@ -1,0 +1,453 @@
+{
+ "data": "2026-11-30",
+ "geradoEm": "30/11/2026 19:42",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "Geraldo Alckmin foi anunciado como futuro Ministro da Segurança Pública, pasta que concentrará ações federais de combate ao crime organizado. O Ibovespa recuperou os 178 mil pontos em novembro, impulsionado por expectativas sobre a política econômica e a queda dos juros futuros. O dólar apresentou volatilidade, influenciado por dados econômicos internos e o cenário externo. O STF manteve o cancelamento dos passaportes de Flávio Bolsonaro. O governo discute a retomada da cooperação com a Venezuela."
+  ],
+  "itens": [
+   {
+    "tag": "Governo e Ministérios",
+    "titulo": "Alckmin comandará Ministério da Segurança Pública",
+    "resumo": "O vice-presidente Geraldo Alckmin foi confirmado pelo presidente Lula para chefiar o futuro Ministério da Segurança Pública. A nova pasta deverá concentrar ações federais de combate ao crime organizado. Alckmin possui experiência como governador de São Paulo, período em que houve queda nos índices de homicídios.",
+    "contexto": "A criação de um ministério dedicado à segurança pública e a escolha de Alckmin para liderá-lo indicam uma priorização da agenda de combate ao crime pelo governo federal.",
+    "impacto": "Pode haver uma reestruturação das políticas de segurança pública em nível federal, com potencial impacto na coordenação entre as forças de segurança e na redução da criminalidade.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/lula-confirma-alckmin-estara-no-ministerio-da-seguranca-publica-no-novo-governo-ccgg/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/alckmin-na-seguranca-publica-o-que-fara-o-novo-ministerio-de-lula/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/lula-confirma-alckmin-no-comando-do-ministerio-da-seguranca/"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/2cu5Q3ja5-ne_B6zIIuKY_twf9w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/e/tGHw8rSMyCjxHyACReRQ/cadu-gomes-vpr.jpg"
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "STF mantém cancelamento de passaportes de Flávio Bolsonaro",
+    "resumo": "A 1ª Turma do STF manteve, por unanimidade, o cancelamento dos passaportes de Flávio Bolsonaro. A decisão acompanhou o voto do relator Alexandre de Moraes, que rejeitou pedidos para suspender as restrições.",
+    "contexto": "A decisão judicial impacta a liberdade de locomoção de Flávio Bolsonaro, que foi flagrado desembarcando nos EUA com passaporte cancelado.",
+    "impacto": "A manutenção das medidas cautelares pode restringir futuras viagens internacionais de Flávio Bolsonaro e sinaliza o rigor do Judiciário em casos que envolvem investigações.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/11/30/por-unanimidade-1a-turma-do-stf-mantem-passaportes-de-flavio-bolsonaro-cancelados.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/11/30/primeira-turma-do-stf-tem-maioria-para-manter-medidas-cautelares-impostas-a-flavio-bolsonaro.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-passaportes-de-flavio-cancelados/"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/BiYFt_JKvQzkJLP2gIQevJExNtQ=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/Z/Q/YBQoPYQbOQhBwC6IjiXA/2026-10-28t134400z-1896983665-rc2dcoaoyag4-rtrmadp-3-brazil-usa.jpg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Ibovespa recupera 178 mil pontos com queda de juros futuros",
+    "resumo": "O Ibovespa voltou a superar os 178 mil pontos em novembro, impulsionado pela expectativa de queda da taxa Selic e pela recomposição de carteiras. A nomeação de Luiz Carlos Trabuco para um cargo ministerial também repercutiu no mercado.",
+    "contexto": "A queda nos juros futuros e a percepção de um cenário econômico mais favorável tendem a atrair investidores para a bolsa.",
+    "impacto": "A continuidade da alta do Ibovespa pode ser observada se as expectativas sobre a política monetária e fiscal se confirmarem, beneficiando setores como bancos e commodities.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/4-acoes-sobem-mais-de-50-e-4-caem-mais-de-10-os-destaques-do-ibovespa-em-novembro/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-sobe-com-embraer-como-suporte-e-investidor-a-espera-de-novidades-de-brasilia/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/11/30/ibovespa-recupera-os-178-mil-pontos-com-queda-dos-juros-futuros-e-alta-de-bancos-e-vale.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/jZ-lQub7SrhXjgtziwmujIb5R0g=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/V/Q/A5mGbKTCKeHFL6bJCGyA/foto03fin-201-crdcs-c6.jpg"
+   },
+   {
+    "tag": "Câmbio",
+    "titulo": "Dólar sobe em dia de dados econômicos fracos e exterior adverso",
+    "resumo": "O dólar apresentou alta, aproximando-se de R$ 5,57, influenciado pela divulgação de dados fracos do Caged e pelo cenário externo. A volatilidade também foi atribuída à Ptax de fim de mês.",
+    "contexto": "Dados econômicos internos que indicam desaceleração, como o Caged, tendem a pressionar a moeda local, enquanto o cenário internacional adverso também contribui para a valorização do dólar.",
+    "impacto": "A persistência da alta do dólar pode encarecer importados e pressionar a inflação, além de afetar a dívida externa brasileira.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/o-que-explica-a-alta-do-dolar-em-sessao-de-alta-do-ibovespa/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/dolar-sobe-097-e-fechou-aos-r-5568-ibovespa-aumenta-101/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/11/30/dolar-avanca-quase-1percent-em-dia-de-ptax-de-fim-de-mes-exterior-adverso-e-caged-fraco.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/jZ-lQub7SrhXjgtziwmujIb5R0g=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/V/Q/A5mGbKTCKeHFL6bJCGyA/foto03fin-201-crdcs-c6.jpg"
+   },
+   {
+    "tag": "Política Econômica",
+    "titulo": "Governo discute retomada de cooperação com Venezuela",
+    "resumo": "O governo brasileiro discute com a Venezuela o pagamento de dívidas e oportunidades comerciais. O objetivo é retomar a cooperação entre os países, incluindo a possibilidade de acordos com o BNDES.",
+    "contexto": "A reaproximação diplomática e econômica com a Venezuela pode abrir novos mercados e fortalecer relações comerciais na América do Sul.",
+    "impacto": "A retomada da cooperação pode gerar novas oportunidades de negócios para empresas brasileiras e influenciar o fluxo comercial na região.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-internacional/governo-lula-discute-divida-com-venezuela-para-retomar-cooperacao/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Empresas e Mercado",
+    "titulo": "Juros sobre Capital Próprio aprovados por Equatorial e Fleury",
+    "resumo": "As empresas Equatorial e Fleury anunciaram a aprovação de distribuição de Juros sobre Capital Próprio (JCP) aos acionistas. Os valores somam R$ 288,9 milhões para a Equatorial e R$ 174,23 milhões para o Fleury.",
+    "contexto": "A distribuição de JCP é uma forma de remuneração aos acionistas, indicando boa performance ou política de distribuição de lucros das empresas.",
+    "impacto": "Pode atrair investidores que buscam renda passiva e sinalizar saúde financeira das companhias, embora possa impactar o caixa disponível para investimentos futuros.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/equatorial-eqtl3-aprova-jcp-de-r-289-milhoes-confira-quem-tem-direito/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/fleury-flry3-aprova-r-17423-milhoes-em-jcp-confira-prazos-ccgg/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Empresas e Mercado",
+    "titulo": "JPMorgan eleva recomendação para ações de shoppings",
+    "resumo": "O JPMorgan elevou a recomendação para ações de empresas do setor de shoppings, como Multiplan, Allos e Iguatemi, vendo os papéis como baratos e com valuations atrativos.",
+    "contexto": "A análise do banco sugere que o setor de shoppings pode se beneficiar de um cenário de juros reais mais baixos e múltiplos de mercado reduzidos.",
+    "impacto": "A elevação da recomendação pode impulsionar a performance das ações desses shoppings no curto e médio prazo, atraindo novos investidores.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/jpmorgan-ve-shoppings-baratos-e-eleva-recomendacao-de-multiplan-allos-e-iguatemi-destaque-acoes/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Empresas e Mercado",
+    "titulo": "JPMorgan rebaixa Petrobras (PETR4)",
+    "resumo": "O JPMorgan rebaixou a recomendação para as ações da Petrobras (PETR4), alterando uma visão que antes era positiva para o setor de petróleo na América Latina.",
+    "contexto": "A mudança de recomendação do banco pode refletir novas análises sobre os fundamentos da Petrobras ou do setor de petróleo.",
+    "impacto": "A ação da Petrobras tende a sofrer pressão vendedora após o rebaixamento, podendo impactar o desempenho do setor de energia na bolsa.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/petr3-petr4-jpmorgan-rebaixa-petrobras-para-neutra-relacao-risco-retorno-menos-convincente-desempenho-acoes/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Política Social",
+    "titulo": "Lula cobra políticas de igualdade racial e desenvolvimento",
+    "resumo": "O presidente Lula afirmou que o Brasil paga um preço por adiar políticas de igualdade racial e que o país precisa mudar de patamar no próximo mandato, focando em desenvolvimento econômico além de programas sociais.",
+    "contexto": "O discurso reforça o compromisso do governo com a agenda de igualdade racial e a necessidade de abordagens mais amplas para o desenvolvimento nacional.",
+    "impacto": "Pode haver um direcionamento maior de recursos e políticas públicas para a promoção da igualdade racial e para o desenvolvimento econômico, com foco em setores estratégicos.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/lula-diz-querer-mudar-o-patamar-do-pais-no-proximo-mandato/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/lula-diz-que-brasil-paga-preco-por-adiar-politicas-de-igualdade-racial/"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/11/30/em-ato-pela-igualdade-racial-lula-ouve-pedidos-de-ministra-negra-no-stf.ghtml"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Congresso",
+    "titulo": "Comissões aprovam propostas sobre alimentação escolar e limites de alunos",
+    "resumo": "Comissões da Câmara dos Deputados aprovaram propostas que retiram a alimentação escolar do teto fiscal e estabelecem limites de alunos por turma na educação básica pública. Outra proposta isenta gratificações de professores de Imposto de Renda.",
+    "contexto": "As aprovações indicam avanços em pautas importantes para o setor educacional e para os professores, com potencial impacto no orçamento e na qualidade do ensino.",
+    "impacto": "A aprovação dessas propostas pode garantir mais recursos para a alimentação escolar, melhorar a relação aluno-professor e aliviar a carga tributária de professores.",
+    "fontes": [
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1324250-comissao-aprova-proposta-para-retirar-alimentacao-escolar-do-teto-fiscal"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1324278-comissao-aprova-limites-de-alunos-por-turma-na-educacao-basica-publica"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Economia e Meio Ambiente",
+    "titulo": "Economia circular em evidência, mas Brasil destina corretamente 30% do entulho",
+    "resumo": "A COP31 destaca a economia circular, mas o Brasil ainda destina corretamente apenas 30% de seu entulho. A Neoenergia investe em fundo de venture capital para transição energética.",
+    "contexto": "A gestão de resíduos e a transição energética são temas cruciais para o desenvolvimento sustentável, mas o Brasil enfrenta desafios na implementação de práticas eficazes.",
+    "impacto": "A maior atenção à economia circular pode impulsionar a adoção de práticas mais sustentáveis e a busca por soluções inovadoras na gestão de resíduos e na transição energética.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/11/30/cop31-coloca-economia-circular-em-evidencia-mas-brasil-destina-corretamente-apenas-30-do-entulho-1.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/empresas/noticia/2026/11/30/neoenergia-coloca-r-55-milhes-em-fundo-de-venture-capital-para-transio-energtica.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/IEDkSjRQmH3BTInDhd4LeC_9J-0=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/w/8/sZCXTQTxuBJ0glMm8W4w/publicador-api-valor-pressworks-100-42c603cd-9c16-4dcc-a884-3a3035589755-20261130182755.jpeg-20261130182808"
+   }
+  ],
+  "ia": true
+ },
+ "semana": {
+  "intervalo": "23/11 a 29/11/2026",
+  "resumo": [
+   "A semana foi marcada por movimentações significativas no cenário político-econômico, com destaque para a confirmação de Luiz Carlos Trabuco como futuro ministro da Fazenda, gerando reações positivas nos mercados financeiros.",
+   "O governo buscou conciliar o compromisso com gastos sociais à necessidade de ajuste fiscal, com propostas em análise no Congresso e a sanção de um projeto de lei complementar que visa economia de R$ 50 bilhões em 2027.",
+   "A reforma tributária e a Contribuição sobre Bens e Serviços (CBS) continuaram sendo temas de debate, com incertezas sobre a alíquota e pedidos de adiamento por setores da economia.",
+   "O cenário internacional apresentou desafios, com novas tarifas dos EUA sobre o açúcar brasileiro e declarações sobre a carne nacional, além de projeções de recessão para o Brasil em 2027.",
+   "O mercado de capitais reagiu às notícias, com o Ibovespa em alta e o dólar em queda em alguns momentos, embora incertezas fiscais e projeções econômicas mais cautelosas tenham gerado volatilidade.",
+   "Avanços em projetos sociais e de infraestrutura, bem como decisões judiciais e regulatórias, também compuseram a agenda da semana."
+  ],
+  "destaques": [
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Nomeação de Trabuco para a Fazenda impulsiona mercados",
+    "resumo": "A confirmação de Luiz Carlos Trabuco como futuro ministro da Fazenda a partir de 2027 gerou otimismo, levando a queda nos juros futuros e do dólar, e impulsionando o Ibovespa.",
+    "contexto": "A percepção de que Trabuco trará estabilidade e uma gestão fiscal responsável contribuiu para a reação positiva dos investidores.",
+    "impacto": "Pode haver uma continuidade na tendência de valorização do mercado acionário e apreciação da moeda brasileira, caso as expectativas se confirmem.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/11/27/com-trabuco-na-fazenda-mercado-apaga-expectativa-de-alta-de-juros-em-2027.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/11/27/trabuco-encolhe-cenrios-negativos-e-envia-sinal-importante-sobre-quarto-mandato-de-lula-diz-bofa.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/ofFRiC-7fySvqzZtHDeUkCS8T_U=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2024/6/A/M8NbNRQjuVGXEWcBhBsQ/juros-percentual-porcentagem-taxas-de-juros-dimitri-k-pixabay.jpg"
+   },
+   {
+    "tag": "Política Fiscal",
+    "titulo": "Governo sanciona ajuste fiscal e busca equilíbrio entre gastos e receitas",
+    "resumo": "O Presidente Lula sancionou o projeto de lei complementar de ajuste fiscal, com economia estimada em R$ 50 bilhões em 2027, buscando conciliar a manutenção de programas sociais com a responsabilidade fiscal.",
+    "contexto": "A medida visa atender às demandas por controle de gastos públicos, ao mesmo tempo em que se busca evitar cortes em benefícios sociais.",
+    "impacto": "Tende a sinalizar maior disciplina fiscal, o que pode atrair investimentos e melhorar a confiança dos agentes econômicos.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/economia/trabuco-ministerio-fazenda-fiador-lula-ajuste-fiscal/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/lula-nao-vamos-cortar-beneficios-do-povo-pobre-desse-pais/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/lula-diz-que-nao-pode-gastar-dinheiro-a-toa-no-governo/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/11/27/o-que-luiz-carlos-trabuco-futuro-ministro-da-fazenda-ja-disse-sobre-juros-ajuste-fiscal-e-gastos-sociais.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/7i0dbsREPaegG_I5otaZhNkRD4U=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/B/G/3l7Pl0RnW5NQr0BqXTmw/476603177.jpg"
+   },
+   {
+    "tag": "Reforma Tributária",
+    "titulo": "Incertezas sobre alíquota da CBS e prazos da reforma tributária",
+    "resumo": "Setores da economia pedem adiamento da Contribuição sobre Bens e Serviços (CBS) e discutem o cálculo de sua alíquota, estimada pela IFI em 7% sem benefícios e 11,3% com eles. Especialistas avaliam incerteza sobre a alíquota final.",
+    "contexto": "As discussões giram em torno da regulamentação e dos impactos da nova tributação sobre o setor produtivo.",
+    "impacto": "A indefinição sobre a alíquota e os prazos pode gerar insegurança jurídica e afetar o planejamento das empresas.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/11/26/deputados-se-renem-com-equipe-tcnica-da-fazenda-para-discutir-clculo-da-cbs.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/agro-comercio-e-transporte-pedem-ao-stf-adiar-a-cbs/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/brasil/entidades-do-agro-comercio-e-transporte-acionam-stf-para-adiar-reforma-tributaria/"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/materias/2026/11/26/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/sOkRhiOeWN-oyYfCp23iBAZhBP0=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/A/z/jfkHu1ShWh9oLl9pUtKQ/joaquim-passarinho.jpg"
+   },
+   {
+    "tag": "Cenário Internacional",
+    "titulo": "Tarifas dos EUA sobre açúcar e declarações sobre carne geram incertezas",
+    "resumo": "Os Estados Unidos propuseram novas tarifas sobre o açúcar brasileiro, e exportadores rebatem declarações do presidente francês sobre a qualidade da carne nacional.",
+    "contexto": "Medidas protecionistas e declarações podem impactar as exportações brasileiras e a imagem dos produtos nacionais no exterior.",
+    "impacto": "Pode haver redução nas vendas de açúcar para os EUA e necessidade de reforçar a comunicação sobre a qualidade da carne brasileira.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-internacional/macron-diz-que-carne-brasileira-e-dopada-associacoes-respondem/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/ceo-da-jbs-jbss32-espera-retomada-de-vendas-de-frango-do-brasil-a-ue-em-dezembro-pads/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/26/exportadores-de-carne-rebatem-fala-de-macron.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/11/25/analise-washington-amplia-o-alcance-das-tarifas-e-exporta-incerteza.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/sgOEt820l6onJ9RDGEvZ34Sj0jc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/G/AtfP9JQsiKPZ35KBXvvg/captura-de-tela-2026-11-26-100401.png"
+   },
+   {
+    "tag": "Projeções Econômicas",
+    "titulo": "Brasil pode enfrentar recessão em 2027, alerta UBS",
+    "resumo": "O UBS alerta que o Brasil pode enfrentar uma recessão em 2027, e mesmo assim, não encontrar espaço para cortes expressivos na taxa Selic.",
+    "contexto": "As projeções indicam um cenário desafiador para a economia brasileira no médio prazo.",
+    "impacto": "Pode gerar cautela nos investimentos e pressionar o governo a adotar medidas para mitigar os efeitos de uma possível recessão.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/brasil-pode-entrar-em-recessao-em-2027-e-nem-isso-garante-cortes-expressivos-na-selic-alerta-ubs/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/11/26/brasil-caminha-para-ano-de-ajuste-em-2027-mas-bc-pode-ter-espao-para-cortar-juros-no-2-semestre-diz-bnp.ghtml"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/fazenda-reduz-previsao-do-pib-e-eleva-inflacao-para-2027"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/fazenda-eleva-projecao-de-inflacao-para-2027-e-ve-selic-mais-alta-por-mais-tempo-jcav/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/3zq-KZ2eU8uFD8y9xJFLLbsEL9A=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/R/u/T6eeQqRcqQgljlbTJ6jg/290525fernandaguardado019.jpg"
+   },
+   {
+    "tag": "Mercado de Capitais",
+    "titulo": "XP Asset vê oportunidades em empresas líderes após quedas",
+    "resumo": "A XP Asset identifica oportunidades em empresas líderes que podem se ajustar e ganhar fatias de mercado, estando com preços atrativos após quedas recentes.",
+    "contexto": "A análise sugere que a volatilidade do mercado pode criar oportunidades de investimento em ativos subvalorizados.",
+    "impacto": "Pode atrair capital para empresas com bom potencial de recuperação e crescimento no longo prazo.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/onde-investir/queda-da-bolsa-abre-espaco-para-dividendos-de-ate-20-ao-ano-ve-xp-asset/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/11/26/xp-asset-evita-bb-e-commodities-e-v-oportunidades-em-utilities-smart-fit-e-cyrela.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/xp-e-b3-podem-ter-um-2027-mais-dificil-safra-rebaixa-acoes-e-corta-preco-alvo-confira-miql/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/empresas/governanca-de-valor/post/2026/11/cvm-50-anos-em-defesa-do-mercado-de-capitais-e-o-desafio-da-autonomia.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/o7K9_t85GXUAgzZwn4MBfL-wJg4=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/v/j/31P0DDSBCntIlFKPsQxw/marcos-peixoto-scaled-e1732821545346.jpg"
+   },
+   {
+    "tag": "Regulamentação",
+    "titulo": "Banco Central autoriza novas operações para fintechs",
+    "resumo": "O Banco Central autorizou a Foxbit a funcionar como distribuidora de títulos e valores mobiliários e a Binance Brasil a operar no câmbio.",
+    "contexto": "As autorizações fazem parte do processo de regulamentação do mercado financeiro e de criptoativos no país.",
+    "impacto": "Pode aumentar a concorrência e a oferta de serviços financeiros, beneficiando os consumidores.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/11/24/novas-regras-do-bc-devem-desacelerar-queda-da-concentrao-bancria-projeta-as-partners.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/criptomoedas/noticia/2026/11/24/bc-autoriza-foxbit-a-funcionar-como-distribuidora-e-binance-brasil-a-operar-no-cmbio.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/ZLR5v78FmUAPV-r_HQg3WVZEvV4=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2024/a/k/dlnSqjQX2SuemKv405Ew/418114562.jpg"
+   },
+   {
+    "tag": "Congresso Nacional",
+    "titulo": "Projetos sobre gastos públicos e direitos avançam em comissões",
+    "resumo": "Comissões da Câmara e do Senado aprovaram propostas sobre gratuidade em aeroportos, piso nacional de professores, direitos das mulheres, saúde e inclusão de dados raciais no SUS.",
+    "contexto": "A agenda legislativa abordou temas de interesse social, econômico e de direitos humanos.",
+    "impacto": "A aprovação dessas propostas pode gerar impactos na vida dos cidadãos e na gestão pública.",
+    "fontes": [
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1323758-comissao-aprova-gratuidade-de-20-minutos-em-areas-de-embarque-de-aeroportos"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1323756-comissao-aprova-criacao-de-corredores-exclusivos-para-motos-e-regras-para-circulacao-entre-faixas"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1323754-comissao-aprova-direito-de-associacoes-rurais-contestarem-dispensa-de-compra-para-merenda"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1323760-comissao-aprova-gratuidade-de-ate-30-minutos-para-veiculos-em-area-de-embarque-e-desembarque-dos-aeroportos"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/bAVuNOhFC5z3WrkmiqMl_PtiRzc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/V/8tXRpCRsOy0sdhW1XuJQ/whatsapp-image-2026-09-06-at-10.44.32-1-.jpeg"
+   }
+  ]
+ }
+}
