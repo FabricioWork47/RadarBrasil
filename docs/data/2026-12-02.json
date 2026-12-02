@@ -1,0 +1,253 @@
+{
+ "data": "2026-12-02",
+ "geradoEm": "02/12/2026 04:02",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O mercado financeiro reage com cautela às definições ministeriais e à agenda econômica do futuro governo Lula 4. O Ibovespa apresentou queda, enquanto o dólar e os juros futuros subiram. A volatilidade cambial brasileira tem atraído interesse de mercados asiáticos. O fenômeno El Niño pode impactar negativamente o PIB.",
+   "A formação do novo governo Lula 4 segue com negociações para a distribuição de ministérios, incluindo pastas como Esporte e Indústria. A criação do Ministério da Segurança Pública, comandado por Geraldo Alckmin, foi elogiada. Há discussões sobre a ampliação do poder do vice-presidente.",
+   "O Judiciário tem decisões relevantes, como a proibição de aproximação de diretor da Anvisa em caso de violência doméstica e a investigação sobre esquema de liberação de insumos. O TSE decidirá sobre a contestação da autodeclaração de gênero para fins eleitorais. Medidas protetivas negadas superam recorde."
+  ],
+  "itens": [
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Ibovespa em queda e dólar em alta com olho no futuro governo",
+    "resumo": "O Ibovespa registrou forte queda, com realização de lucros, enquanto o dólar e os juros futuros subiram. A performance do mercado é influenciada pela expectativa em relação ao governo Lula 4 e ao cenário externo.",
+    "contexto": "A volatilidade do mercado reflete a incerteza em relação às políticas econômicas e à composição da equipe ministerial do novo governo.",
+    "impacto": "Pode haver maior cautela por parte dos investidores e pressão sobre ativos brasileiros.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/01/ibovespa-cai-mais-de-2percent-com-bancos-acoes-do-bb-destoam-e-sobem-28percent.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/ibovespa-01-12-2026-davs/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/jZ-lQub7SrhXjgtziwmujIb5R0g=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/V/Q/A5mGbKTCKeHFL6bJCGyA/foto03fin-201-crdcs-c6.jpg"
+   },
+   {
+    "tag": "Câmbio",
+    "titulo": "Interesse asiático no real e volatilidade cambial",
+    "resumo": "A crescente demanda por negociações com o real em regiões com fuso horário diferente ao do Brasil tem levado à discussão sobre a expansão do pregão da moeda. Bolsas na Ásia registraram maior volume de negociação com o real, mesmo em meio à volatilidade.",
+    "contexto": "A expansão da operação do câmbio é vista como uma tendência global, buscando atender à demanda internacional por negociações com a moeda brasileira.",
+    "impacto": "Pode levar a uma maior liquidez e visibilidade internacional para o real.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/intraday/post/2026/12/expandir-operacao-do-cambio-e-tendencia-global-diz-b3.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/intraday/post/2026/12/cresce-interesse-por-negociacao-com-real-no-mercado-asiatico.ghtml"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-aproxima-se-de-r-560-e-interrompe-sequencia-de-quedas"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/gQGbEItrdT290LULksRsSZYsE9Q=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/c/y/S6FaLNSNyqDk4cwJajMA/foto02fin-111-negocia-c1.jpg"
+   },
+   {
+    "tag": "Economia",
+    "titulo": "El Niño pode impactar o PIB brasileiro",
+    "resumo": "Um estudo estima que o fenômeno El Niño pode reduzir o Produto Interno Bruto (PIB) brasileiro em até 1,1%. O fenômeno climático pode afetar setores como agricultura e energia.",
+    "contexto": "O El Niño é um fenômeno climático recorrente que pode ter impactos significativos na economia, especialmente em países dependentes de recursos naturais.",
+    "impacto": "Possível desaceleração do crescimento econômico e impacto em cadeias produtivas.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Governo e Congresso",
+    "titulo": "Definições ministeriais e negociações para o governo Lula 4",
+    "resumo": "O presidente Lula escolheu Geraldo Alckmin para comandar o novo Ministério da Segurança Pública. Há negociações para a distribuição de ministérios como Esporte e Indústria. O PL elogia Alckmin e defende mais poder ao vice.",
+    "contexto": "A formação da equipe ministerial é crucial para a governabilidade e a implementação da agenda do novo governo.",
+    "impacto": "Pode influenciar a articulação política e a capacidade de execução das políticas públicas.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/02/alckmin-no-ministerio-da-seguranca-publica-o-tamanho-do-desafio-o-assunto-1857.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/valdemar-elogia-alckmin-e-trabuco-e-defende-mais-poder-ao-vice-de-lula/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-partidos-politicos/pp-mira-ministerios-do-esporte-e-da-industria-no-lula-4/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/01/motta-elogia-alckmin-na-segurana-pblica-e-diz-que-prioridade-combate-a-faces-criminosas.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/2cu5Q3ja5-ne_B6zIIuKY_twf9w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/e/tGHw8rSMyCjxHyACReRQ/cadu-gomes-vpr.jpg"
+   },
+   {
+    "tag": "Reforma Tributária",
+    "titulo": "Aneel define regras para adequar contratos do setor elétrico à reforma",
+    "resumo": "A Aneel definiu regras para adequar os contratos do setor elétrico à reforma tributária. As medidas abrangem os segmentos de geração, comercialização, distribuição e transmissão de energia.",
+    "contexto": "A reforma tributária visa simplificar o sistema de impostos e a adequação dos contratos setoriais é um passo importante para sua implementação.",
+    "impacto": "Pode gerar maior segurança jurídica e eficiência no setor elétrico.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/01/aneel-define-regras-para-adequar-contratos-do-setor-eltrico-reforma-tributria.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/empresas/noticia/2026/12/01/enel-perde-recurso-e-multa-de-r-16-milhoes-aplicada-pela-aneel-e-e-mantida.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/0fUL8S5FFZEy_6RhSeeosoyNzrM=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2022/W/L/kNyp2WSyK4gqHgvgNEMA/91736451-ec-20rio-20de-20janeiro-20rj-2022-02-2021eletrobras-20mudan-c3-a7s-20na-20petrobr-c3-a1s-20trazem-20incertezas-20nas-20outras.jpg"
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "Decisões judiciais sobre violência doméstica e medidas protetivas",
+    "resumo": "O Ministro Moraes determinou a devolução de passaporte da filha de Eustáquio e suspendeu restrições à ex-mulher do jornalista. Justiça nega quase 79 mil medidas protetivas em dez meses, superando recorde de 2025.",
+    "contexto": "As decisões judiciais refletem a atuação do Judiciário em casos de violência e a aplicação da lei.",
+    "impacto": "Pode gerar debates sobre a efetividade das medidas de proteção e a aplicação da justiça.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/moraes-determina-devolucao-de-passaporte-da-filha-de-eustaquio/"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/02/diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-de-mulher.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/02/medidas-protetivas-no-brasil.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/02/quem-pode-pedir-medida-protetiva-e-como-fazer-o-pedido.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/0D-R70LmKvogvJmWUIZAipYIbXY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/y/61bmfzQ7y0AXaTpGCdqw/foto-daniel-pereira.png"
+   },
+   {
+    "tag": "Congresso",
+    "titulo": "Senado vota projeto que facilita indicação para agências reguladoras",
+    "resumo": "O Senado vota projeto que facilita a indicação de políticos para o comando de agências reguladoras, diminuindo a quarentena para indicados. Mais de 100 entidades empresariais rejeitam o PL.",
+    "contexto": "A autonomia e a independência das agências reguladoras são temas de debate no Congresso.",
+    "impacto": "Pode afetar a governança e a tomada de decisão em setores regulados.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/02/senado-vota-projeto-que-facilita-a-indicacao-de-politicos-para-o-comando-de-agencias-reguladoras-nesta-quarta.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/01/governo-orientara-a-favor-de-projeto-que-acaba-com-quarentena-para-reguladoras-diz-lider-do-pt-no-senado.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/-0igo4ZufjG_6pS89fTNZ0YuMQw=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/A/8/faP4scTqqdv68c7iEqpw/aneel.png"
+   },
+   {
+    "tag": "Economia",
+    "titulo": "Warren Buffett, megainvestidor, morre aos 96 anos",
+    "resumo": "O megainvestidor e filantropo americano Warren Buffett morreu aos 96 anos. Ele transformou uma fábrica têxtil em um império de US$ 1 trilhão com sua empresa Berkshire Hathaway.",
+    "contexto": "A morte de um dos investidores mais influentes do mundo marca o fim de uma era no mercado financeiro global.",
+    "impacto": "Pode gerar reflexões sobre estratégias de investimento e filantropia.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/02/heranca-warren-buffett.ghtml"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/01/veja-a-carta-do-ceo-da-berkshire-hathaway-sobre-a-morte-de-warren-buffett.ghtml"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/01/o-que-e-a-berkshire-hathaway.ghtml"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/01/warren-buffett.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/Kpvo3_tZyIgYahaFrmZ32mraEEo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/2/sG7mJPR1Cr7wiAlJVSEg/2026-12-01t235913z-494149006-rc2bzoavbn9p-rtrmadp-3-people-warren-buffett.jpg"
+   },
+   {
+    "tag": "Política",
+    "titulo": "TSE julgará contas de campanha de Lula e Alckmin",
+    "resumo": "O Tribunal Superior Eleitoral (TSE) decidirá sobre as contas da campanha de Lula e Alckmin à reeleição. A decisão ocorrerá na sexta-feira.",
+    "contexto": "A análise das contas de campanha é um procedimento padrão para garantir a lisura do processo eleitoral.",
+    "impacto": "Pode ter implicações na conformidade eleitoral e na imagem dos políticos.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/01/eleicoes-2026-tse-vai-julgar-contas-da-campanha-de-lula-e-alckmin-a-reeleicao-na-sexta.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/51CcpouQw7IreeHOXkC3sAmals0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/N/TJXkR1SICWBGOMDYQhHg/55611275172-6beb70942e-k.jpg"
+   },
+   {
+    "tag": "Política",
+    "titulo": "PF investiga diretor da Anvisa por esquema de liberação de insumos",
+    "resumo": "A Polícia Federal investiga denúncias de que um diretor da Anvisa teria criado um esquema para liberar insumos de canetas emagrecedoras. O diretor responde também a processo de violência doméstica.",
+    "contexto": "As investigações apontam para possíveis irregularidades na liberação de produtos e condutas inadequadas por parte de um gestor público.",
+    "impacto": "Pode gerar questionamentos sobre a fiscalização e a conduta de agentes públicos.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/02/diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-de-mulher.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/02/pf-investiga-denuncias-de-que-diretor-da-anvisa-criou-esquema-para-liberar-insumos-de-canetas-emagrecedoras.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/0D-R70LmKvogvJmWUIZAipYIbXY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/y/61bmfzQ7y0AXaTpGCdqw/foto-daniel-pereira.png"
+   },
+   {
+    "tag": "Política",
+    "titulo": "Povos indígenas cobram medidas contra queimadas",
+    "resumo": "Povos indígenas, comunidades tradicionais e organizações sociais cobram medidas contra queimadas em Santarém, no Oeste do Pará. O ministro Flávio Dino cobrou medidas da União e dos Estados para punir responsáveis por incêndios florestais.",
+    "contexto": "As queimadas na Amazônia e no Pantanal são questões ambientais urgentes que afetam ecossistemas e comunidades locais.",
+    "impacto": "Pode intensificar a pressão por ações de fiscalização e combate ao desmatamento e às queimadas.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/povos-indigenas-cobram-medidas-contra-queimadas-em-santarem"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/01/dino-cobra-medidas-de-uniao-e-estados-para-punir-responsaveis-por-incendios-florestais.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/zRv6zqUzhxLDAkCz5HankuZNlEo=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2020/z/G/23EFUxQ2KJJhTY1DsAGQ/48682852956-96b8dd80de-c.jpg"
+   },
+   {
+    "tag": "Economia",
+    "titulo": "Trabalhador: 13º salário é obrigatório; PLR e férias coletivas dependem de acordo",
+    "resumo": "O 13º salário é o único benefício obrigatório por lei para os trabalhadores no fim do ano. Participação nos Lucros e Resultados (PLR) e férias coletivas são decididos pelas empresas.",
+    "contexto": "O fim do ano é um período em que direitos trabalhistas como o 13º salário se tornam relevantes para os trabalhadores.",
+    "impacto": "Garante renda adicional para os trabalhadores no final do ano.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/o-que-e-direito-do-trabalhador-no-fim-do-ano.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/rX_ZnwedgZdQfgHRyrteYjEB66s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/0/K/Vnagx6TgSueoAAteSlXg/whatsapp-image-2021-11-26-at-11.40.21-1-.jpeg"
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
