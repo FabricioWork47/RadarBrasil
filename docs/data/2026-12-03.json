@@ -1,0 +1,283 @@
+{
+ "data": "2026-12-03",
+ "geradoEm": "03/12/2026 08:44",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O mercado financeiro aguarda o novo pacote fiscal e dados de atividade econômica, enquanto o Congresso Nacional discute pautas prioritárias. A indicação para o STF foi adiada, e o futuro ministro da Fazenda, Trabuco, inicia transição. A produção industrial de outubro é divulgada, e o PIB per capita apresentou queda no terceiro trimestre."
+  ],
+  "itens": [
+   {
+    "tag": "Fiscal",
+    "titulo": "Novo pacote fiscal e PEC de ajuste concentram atenções",
+    "resumo": "O mercado financeiro está atento às discussões em torno de um novo pacote fiscal e da PEC de ajuste fiscal. O governo discute a criação de gatilhos para conter dívida e despesa pública. O futuro ministro da Fazenda, Luiz Carlos Trabuco, iniciará a transição e tratará da PEC.",
+    "contexto": "A aprovação de medidas fiscais é crucial para a estabilidade econômica e a confiança dos investidores.",
+    "impacto": "Possível melhora na percepção de risco fiscal e impacto nas taxas de juros e câmbio.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-5a-feira-8/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/03/pec-deve-ter-gatilho-para-conter-divida-e-despesa.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/03/trabuco-e-durigan-iniciam-transicao-e-futuro-ministro-tratara-de-pec-do-ajuste.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/gvd64sa-U_kz7RZM1_vjAsK_cvs=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2022/3/b/ruoAjYSWOUATOBAhbkpA/b3-mercado-acoes-bolsa-brasil.jpeg"
+   },
+   {
+    "tag": "Atividade Econômica",
+    "titulo": "Produção industrial e PIB per capita em foco",
+    "resumo": "A produção industrial de outubro é divulgada, sendo um termômetro da atividade econômica. O PIB per capita caiu 0,5% no terceiro trimestre, a primeira queda desde o segundo trimestre de 2021. Economistas mostram otimismo com a economia apesar da queda do PIB.",
+    "contexto": "Dados de atividade econômica são fundamentais para avaliar a saúde da economia e orientar decisões de política monetária.",
+    "impacto": "A produção industrial pode influenciar o desempenho da Bolsa de Valores. A queda do PIB per capita pode indicar desaceleração.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/03/agenda-do-dia-pesquisa-industrial-nacional-de-outubro-e-o-destaque.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/03/manha-no-mercado-investidores-olham-dados-de-atividade-e-se-atentam-a-novo-pacote-fiscal.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quinta-feira-mlem-4/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/tempo-real-ibovespa-3-12-26-lils-davs/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/xKCFogczvzPoixRkmTlyVn4zauQ=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/t/S/XyuNhDQ9Ajxd7zl8BpeA/photo-1606327054581-899eb5e6d1dc.avif"
+   },
+   {
+    "tag": "Congresso Nacional",
+    "titulo": "Congresso debate pautas prioritárias e PEC da Segurança Pública",
+    "resumo": "O Congresso Nacional discute o diferimento de impostos para o agronegócio e a votação de relatórios setoriais do orçamento da Saúde. A PEC da Segurança Pública, que reforça o combate a facções, será promulgada. Há um esforço concentrado para votar pautas prioritárias.",
+    "contexto": "A agenda legislativa impacta diretamente a economia e a sociedade, com a aprovação de leis e emendas.",
+    "impacto": "A aprovação de pautas prioritárias pode gerar efeitos em diversos setores da economia e na segurança pública.",
+    "fontes": [
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-com-alteracoes-o-estatuto-do-aprendiz"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1325383-orcamento-da-saude-para-2027-tem-r-263-bilhoes-em-emendas-parlamentares"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Governo e Ministérios",
+    "titulo": "Definições ministeriais e transição de governo",
+    "resumo": "O presidente Lula define ministros para áreas como Fazenda, Segurança Pública e Minas e Energia, com nomes do Centrão e do MDB também confirmados. O futuro ministro da Fazenda, Trabuco, inicia transição. A indicação para uma vaga no STF foi adiada para 2027.",
+    "contexto": "A formação da equipe ministerial e as definições políticas moldam a direção do governo e a relação com o mercado.",
+    "impacto": "A nomeação de Trabuco para a Fazenda gerou otimismo no mercado. O adiamento da vaga no STF sinaliza limites a articulações políticas.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/quem-sao-os-ministros-de-lula-para-2027-veja-os-confirmados-e-os-novos-nomes/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/03/sem-plano-b-governo-aposta-em-entrega-de-obras-para-posse-de-lula-na-praa-dos-trs-poderes.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/03/boulos-e-aliados-devem-se-filiar-ao-pt-em-duas-semanas.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-5a-feira-8/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/kcSbb2OHpens6Q4j0OBXOcm1gsc=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/J/S/tnJhmaR3aOubq4tCtCuA/eixo-monumental-jfcrz-abr-1309220763.webp"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Mercado atento a dados e pacote fiscal",
+    "resumo": "Investidores observam dados de atividade econômica no Brasil e nos EUA, além do novo pacote fiscal. A Bolsa e o dólar reagem a esses fatores. A saída de dólares por dividendos no fim do ano deve ser menor. Bancos mantêm corte de preço-alvo de ações.",
+    "contexto": "O comportamento do mercado financeiro reflete as expectativas sobre a economia e as políticas governamentais.",
+    "impacto": "A volatilidade do mercado pode aumentar com a divulgação de dados e anúncios de políticas fiscais.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/03/manha-no-mercado-investidores-olham-dados-de-atividade-e-se-atentam-a-novo-pacote-fiscal.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/producao-industrial-e-falas-de-lula-mexem-com-a-vespera-do-payroll-ibovespa-em-dolar-cai-nesta-quinta-feira-3-rens/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/gvd64sa-U_kz7RZM1_vjAsK_cvs=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2022/3/b/ruoAjYSWOUATOBAhbkpA/b3-mercado-acoes-bolsa-brasil.jpeg"
+   },
+   {
+    "tag": "Segurança Pública",
+    "titulo": "Combate ao crime e violência na Amazônia Legal",
+    "resumo": "O futuro ministro da Segurança Pública defende o corte de fluxo de dinheiro do crime. Facções criminosas estão presentes em mais da metade das cidades da Amazônia Legal, onde a taxa de estupros é o dobro da média nacional. O Ministério da Justiça combate pirataria digital.",
+    "contexto": "O aumento da criminalidade e a violência em regiões específicas demandam ações de segurança pública e políticas sociais.",
+    "impacto": "Ações de segurança pública podem impactar a percepção de risco e a qualidade de vida nas regiões afetadas.",
+    "fontes": [
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1324880-comissao-debate-desafios-da-responsabilizacao-criminal-por-violencia-sexual-infantojuvenil"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/03/violencia-contra-mulheres-amazonia-legal.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/03/faccoes-amazonia-legal-estudo.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/03/ministerio-da-justica-faz-operacao-contra-pirataria-digital-em-11-paises-e-bloqueia-mais-de-27-mil-sites.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/dgVCBbx0CdWw753fwr8H05OaVKU=/s.glbimg.com/jo/g1/f/original/2013/12/06/galeria1.jpg"
+   },
+   {
+    "tag": "Economia Internacional",
+    "titulo": "Inflação na Europa e El Niño na América Latina",
+    "resumo": "A inflação do produtor na zona do euro atingiu 13,1% em outubro. A América Latina e o Caribe têm alta probabilidade de enfrentar um \"super El Niño\", com risco de crise alimentar. O México limita importação de frango do Brasil.",
+    "contexto": "Eventos internacionais, como a inflação na Europa e o fenômeno El Niño, podem ter repercussões na economia brasileira.",
+    "impacto": "O El Niño pode afetar a produção agrícola brasileira e os preços dos alimentos. A inflação europeia pode influenciar o cenário global.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/economia/inflacao-do-produtor-na-zona-do-euro-em-outubro-chega-a-131-anuais/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/03/mexico-limita-importacao-de-frango-sem-tarifa-e-excedente-pode-pagar-ate-75percent-pais-e-um-dos-principais-mercados-para-o-brasil.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-internacional/organizacoes-multilaterais-dao-sinais-de-fadiga-diz-gilmar/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/03/america-latina-tenta-evitar-crise-alimentar-devido-a-el-nino.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/lWhvmnva7nC2QxZmNmAffBOlWmI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/l/Tz5Q16Txqi7n2z0NFYHg/frango.jpg"
+   },
+   {
+    "tag": "Inovação e Tecnologia",
+    "titulo": "IA e segurança digital",
+    "resumo": "Gigantes da tecnologia alertam sobre os impactos da Inteligência Artificial (IA) na segurança digital. O Ministério da Justiça combate a pirataria digital em operação internacional.",
+    "contexto": "O avanço da tecnologia traz desafios e oportunidades, exigindo atenção à segurança e à regulamentação.",
+    "impacto": "A IA pode transformar diversos setores, mas requer cuidados com a segurança e a privacidade dos dados.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/03/openai-google-seguranca-digital.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/03/ministerio-da-justica-faz-operacao-contra-pirataria-digital-em-11-paises-e-bloqueia-mais-de-27-mil-sites.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/gN2HPRpOJ0qMOFjLU1xCD9VUSCM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/P/k/MhNG7QS6O6SMzOLESobw/quantum-computing-1536x864.jpg"
+   },
+   {
+    "tag": "Saúde",
+    "titulo": "Equoterapia no SUS e Orçamento da Saúde",
+    "resumo": "O projeto que inclui a equoterapia nas práticas integrativas do SUS foi aprovado e segue para sanção presidencial. A Comissão Mista de Orçamento votará o relatório setorial da Saúde.",
+    "contexto": "A inclusão de novas práticas no SUS e a definição do orçamento da saúde são importantes para o acesso e a qualidade dos serviços.",
+    "impacto": "A equoterapia pode ampliar as opções de tratamento no SUS. O orçamento da saúde impacta a capacidade de investimento na área.",
+    "fontes": [
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-inclusao-da-equoterapia-nas-praticas-integrativas-do-sus"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1325383-orcamento-da-saude-para-2027-tem-r-263-bilhoes-em-emendas-parlamentares"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Empresas e Mercado",
+    "titulo": "Recuperação judicial e emissão de debêntures",
+    "resumo": "A Dolly pede recuperação extrajudicial para renegociar dívidas. A OceanPact aprova emissão de R$ 500 milhões em debêntures para reorganizar dívidas. A B3 suspende negociações da FASA (FASA3) por indícios de insolvência.",
+    "contexto": "Movimentações financeiras de empresas, como pedidos de recuperação judicial e emissões de dívida, refletem o cenário econômico e a saúde corporativa.",
+    "impacto": "A recuperação judicial da Dolly e a emissão de debêntures da OceanPact podem afetar credores e investidores. A suspensão da FASA3 impacta acionistas.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/dolly-pede-recuperacao-extrajudicial-para-renegociar-r-886-mi/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/oceanpact-opct3-aprova-emissao-de-r-500-milhoes-em-debentures-para-reorganizar-dividas-e-reforcar-caixa-bdap/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/por-indicios-de-insolvencia-do-grupo-fictor-b3-suspende-negociacoes-da-fasa-fasa3-na-bolsa-fets/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Energia",
+    "titulo": "Armazenamento de energia na Bahia",
+    "resumo": "A Engie arremata projetos de armazenamento de energia na Bahia, com capacidade contratada de 120 MW e 180 MW.",
+    "contexto": "Investimentos em armazenamento de energia são importantes para a estabilidade do sistema elétrico e a transição energética.",
+    "impacto": "Os projetos podem contribuir para a segurança energética e a integração de fontes renováveis.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/engie-egie3-arremata-projetos-de-armazenamento-de-energia-na-bahia/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Finanças Pessoais",
+    "titulo": "PIX na Amazônia Legal",
+    "resumo": "Estudo identifica alta atípica nas transações via PIX em 66 cidades da Amazônia Legal.",
+    "contexto": "O uso de meios de pagamento digitais como o PIX pode indicar mudanças nos hábitos financeiros e na inclusão digital.",
+    "impacto": "A popularização do PIX pode facilitar transações financeiras e impulsionar a economia local.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/03/estudo-identifica-alta-atipica-nas-transacoes-via-pix-em-66-cidades-da-amazonia-legal.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/QepxgC4d4575P51mwUrzs5QtBY4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/u/xYEEOsRCe41Sv9Zc7Ybg/pix-.jpg"
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
