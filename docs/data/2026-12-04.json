@@ -1,0 +1,141 @@
+{
+ "data": "2026-12-04",
+ "geradoEm": "04/12/2026 15:07",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O Supremo Tribunal Federal (STF) avança na análise da constitucionalidade da Lei da Dosimetria, com ministros votando pela sua validade, o que pode impactar penas de réus do 8 de Janeiro. No cenário econômico, o governo adia o anúncio da segunda etapa do ajuste fiscal, gerando pressão nos juros futuros e oscilação no dólar. O presidente Lula, durante a Cúpula do Mercosul, defendeu a integração sul-americana, mas criticou a postura de Argentina e Uruguai, indicando a possibilidade de negociações bilaterais. A Câmara dos Deputados aprovou a PEC da Primeira Infância, que estabelece prioridade para o tema no Brasil."
+  ],
+  "itens": [
+   {
+    "tag": "Judiciário",
+    "titulo": "STF analisa constitucionalidade da Lei da Dosimetria",
+    "resumo": "O Supremo Tribunal Federal (STF) está analisando a constitucionalidade da Lei da Dosimetria. Ministros como Toffoli, Gilmar Mendes e Zanin acompanharam o relator Alexandre de Moraes, votando pela validade da lei. Moraes afirmou que anistia a crimes contra a democracia é inconstitucional e classificou a ação do grupo do ex-presidente como 'covarde' e 'traiçoeira'.",
+    "contexto": "A lei em questão impede a soma de penas para crimes como golpe de Estado e abolição violenta do Estado Democrático de Direito quando praticados no mesmo contexto. A decisão do STF pode impactar as penas de réus condenados em casos como os do 8 de Janeiro.",
+    "impacto": "A decisão do STF pode levar à diminuição das penas de até 549 réus condenados pelo 8 de Janeiro, incluindo possíveis beneficiários como Jair Bolsonaro.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/lei-da-dosimetria-pode-diminuir-penas-de-ate-549-reus-condenados-pelo-8-de-janeiro/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/no-stf-toffoli-acompanha-moraes-para-validar-a-lei-da-dosimetria/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/stf-tem-3-x-0-para-validar-lei-da-dosimetria/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/04/analise-moraes-ajusta-discurso-ao-votar-por-validade-da-lei-da-dosimetria.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/FG6j9_xHnxJZem3sePZTtun-_Y8=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/G/G/TezT63RI22GFxEg7fb9A/bb8e32328078435580cbfd03fcaaa710-0-acdb092f1ad54665863cba47fb0ebcfe.jpg"
+   },
+   {
+    "tag": "Fiscal",
+    "titulo": "Governo adia segunda etapa do ajuste fiscal",
+    "resumo": "O governo federal adiou o anúncio da segunda etapa do ajuste fiscal, previsto para a segunda-feira (7). A medida, que visa conter a dívida pública, gerou insatisfação no mercado. Assessores da Câmara indicam que os ajustes finais atrasaram o envio da proposta ao Congresso.",
+    "contexto": "A dívida pública brasileira tem sido apontada como um ponto de atenção, com projeções indicando que pode ultrapassar 90% do PIB. Medidas fiscais são consideradas insuficientes por alguns analistas.",
+    "impacto": "O adiamento pode pressionar os juros futuros e gerar volatilidade no dólar, refletindo a incerteza sobre as ações fiscais do governo.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/efeito-trabuco-tem-limites-xp-ve-divida-publica-acima-de-90-do-pib-e-medidas-fiscais-insuficientes/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/segunda-etapa-do-ajuste-fiscal-deve-ser-anunciada-na-segunda-7-indicam-assessores-da-camara-mazv/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/04/governo-adia-envio-de-novo-pacote-de-ajuste-fiscal-para-segunda-feira-dizem-fontes.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/lop3zJkWBr9wDfKZfONAFGsvgG8=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/L/x/5qgkR3SGyLD4R9hDReiA/gettyimages-1456006832.jpg"
+   },
+   {
+    "tag": "Mercosul",
+    "titulo": "Lula critica Argentina e Uruguai na Cúpula do Mercosul",
+    "resumo": "Durante a Cúpula do Mercosul, o presidente Lula adotou um discurso duro contra Argentina e Uruguai, criticando a postura de ambos os países e defendendo a integração sul-americana. Lula indicou que o Brasil pode negociar acordos individualmente com outros países e ameaçou rever tarifas.",
+    "contexto": "A cúpula do Mercosul ocorre em um momento de divergências entre os membros, com Argentina e Uruguai buscando maior flexibilidade e o Brasil defendendo o compromisso com o bloco. Lula recebeu o Prêmio Pepe Mujica para Integração e Democracia.",
+    "impacto": "A postura de Lula pode levar a um endurecimento das relações comerciais dentro do Mercosul e abrir caminho para negociações bilaterais do Brasil com outros países, alterando a dinâmica comercial do bloco.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/brasil-quer-negociar-so-rever-tarifas-e-manter-acordos-do-mercosul/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/04/lula-se-reune-com-novo-presidente-paraguaio-trata-de-itaipu-e-defende-integracao-sul-americana.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/lula-agradece-apoio-do-mercosul-a-pacto-de-combate-ao-feminicidio/"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/VsOZ_z8Jmmkb-xfR3atAY2erUHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/V/uPrfYfSgWYfIBT4KJ5bw/captura-de-tela-2026-12-04-110059.png"
+   },
+   {
+    "tag": "Congresso",
+    "titulo": "Câmara aprova PEC da Primeira Infância",
+    "resumo": "A Câmara dos Deputados aprovou a Proposta de Emenda à Constituição (PEC) que estabelece a primeira infância como prioridade no Brasil. O texto, que amplia obrigações do Estado e cria regras de transparência, segue para análise do Senado.",
+    "contexto": "A aprovação da PEC reforça a proteção e os direitos das crianças na primeira infância, buscando garantir um desenvolvimento adequado e o acesso a serviços essenciais.",
+    "impacto": "A medida visa garantir maior atenção e investimento nas necessidades de crianças nos primeiros anos de vida, com possíveis impactos em políticas públicas e orçamentos futuros.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-deputado-para-aprovar-a-pec-da-1a-infancia/"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/04/camara-aprova-pec-para-estabelecer-primeira-infancia-como-prioridade-no-brasil.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/04/cmara-aprova-pec-que-refora-proteo-e-direitos-primeira-infncia.ghtml"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1326129-camara-aprova-inclusao-da-primeira-infancia-como-prioridade-na-constituicao"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/8yGaa1pyScI7ZY1dpuRwtg132FU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/r/N/Gtgt12QbyaPh7Zddw2JA/crianca-em-brinquedo.jpg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Juros futuros pressionados e dólar oscilante após dados dos EUA",
+    "resumo": "Os juros futuros seguem pressionados e o dólar oscila após a divulgação de dados fracos de emprego nos Estados Unidos. O relatório de emprego apontou perda de vagas em novembro, mas a inflação ainda justifica a expectativa de alta de juros.",
+    "contexto": "Dados econômicos dos EUA, como o Payroll, têm impacto direto nos mercados globais e brasileiros, influenciando as decisões de política monetária e o comportamento dos investidores.",
+    "impacto": "A estagnação do emprego nos EUA pode enfraquecer apostas de aperto monetário, mas a pressão inflacionária pode sustentar a alta de juros, mantendo a volatilidade nos mercados.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/lop3zJkWBr9wDfKZfONAFGsvgG8=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/L/x/5qgkR3SGyLD4R9hDReiA/gettyimages-1456006832.jpg"
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
