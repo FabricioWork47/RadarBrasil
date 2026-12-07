@@ -1,0 +1,365 @@
+{
+ "data": "2026-12-07",
+ "geradoEm": "07/12/2026 19:59",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O governo anunciou um novo pacote de ajuste fiscal com medidas para conter despesas e aumentar a arrecadação, incluindo a tributação de títulos isentos e elevação da CSLL para bancos.",
+   "A proposta visa estabilizar a dívida pública em 2030, mas o mercado reagiu com cautela, levando à queda do Ibovespa e das ações de bancos.",
+   "Especialistas divergem sobre a suficiência do pacote para estabilizar a dívida, enquanto o ex-presidente do BC defende juros altos como controle da irresponsabilidade fiscal.",
+   "O dólar e os juros futuros fecharam em queda, mas longe das mínimas, refletindo a incerteza sobre os efeitos das medidas fiscais."
+  ],
+  "itens": [
+   {
+    "tag": "Fiscal",
+    "titulo": "Novo Pacote de Ajuste Fiscal",
+    "resumo": "O governo apresentou um novo pacote de ajuste fiscal com medidas para reduzir gastos públicos em R$ 100 bilhões e estabilizar a dívida pública em 2030. A proposta inclui a limitação do crescimento real das despesas e a tributação de títulos isentos de IOF.",
+    "contexto": "A medida busca equilibrar as contas públicas e atender às demandas por responsabilidade fiscal, em um cenário de preocupação com a trajetória da dívida.",
+    "impacto": "Pode levar à estabilização da dívida pública em 2030, mas a suficiência do pacote para tal é questionada. Tende a gerar volatilidade nos mercados financeiros.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/pacote-fiscal-sozinho-nao-estabiliza-a-divida-diz-guilherme-mello-do-planejamento/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/durigan-e-possivel-antecipar-a-estabilizacao-da-divida-prevista-para-2030/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/trabuco-nao-houve-vetos-de-lula-a-nenhuma-medida-presidente-fez-expansao-do-debate/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/pW3bbjMXQ8bVN3pbCf_4P6yuqFI=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2019/B/f/IANHA6RAqaL9IAjztLOA/dolar1111.jpg"
+   },
+   {
+    "tag": "Tributário",
+    "titulo": "Tributação de Títulos Isentos e CSLL de Bancos",
+    "resumo": "O governo propõe a cobrança de IOF sobre títulos hoje isentos, com efeito equivalente a uma alíquota de 5% de Imposto de Renda. Além disso, há a proposta de elevar a CSLL dos bancos de 20% para 25%.",
+    "contexto": "Essas medidas visam aumentar a arrecadação para compor o pacote fiscal e corrigir o que é visto como uma 'disfunção' na tributação atual.",
+    "impacto": "Pode aumentar a arrecadação do governo, mas tende a afetar a rentabilidade dos títulos isentos e a lucratividade dos bancos, impactando dividendos e avaliações.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/07/iof-sobre-titulos-isentos-pode-ser-cobrado-na-aplicacao-ou-no-resgate-veja-exemplos.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/itau-bradesco-bb-acoes-de-bancos-caem-com-proposta-para-elevar-csll-para-25/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/07/mudana-em-tributao-de-ttulos-isentos-deveria-ser-precedida-de-debate-diz-anbima.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/07/pacote-fiscal-vai-na-direo-certa-e-tributao-de-ttulos-isentos-corrige-disfuno-avalia-ifi.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/DHCQWW2vWQPDwTkge9tcm5Bv3KY=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/i/r/RLB8F7SVSc1NGbDif7pg/whatsapp-image-2026-12-07-at-19.07.19-1-.jpeg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Reação do Mercado ao Pacote Fiscal",
+    "resumo": "O dólar e os juros futuros fecharam em queda, mas longe das mínimas, após o anúncio do novo pacote fiscal. O Ibovespa também recuou, com destaque para a queda das ações de bancos.",
+    "contexto": "A reação do mercado reflete a cautela com as novas medidas fiscais e a incerteza sobre seus efeitos a médio e longo prazo na economia.",
+    "impacto": "Pode indicar um prêmio de risco maior para investidores locais. A queda das ações de bancos pode se estender se a proposta de aumento da CSLL for confirmada.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/ibovespa-7-12-26-lils/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/07/ibovespa-cede-08percent-apos-decepcao-com-novo-pacote-fiscal-bancos-caem-com-csll.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/pW3bbjMXQ8bVN3pbCf_4P6yuqFI=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2019/B/f/IANHA6RAqaL9IAjztLOA/dolar1111.jpg"
+   },
+   {
+    "tag": "Política Econômica",
+    "titulo": "Visões sobre Juros e Dívida Pública",
+    "resumo": "Gustavo Franco, ex-presidente do BC, defende que juros altos são um 'anticorpo' contra a irresponsabilidade fiscal. Guilherme Mello, do Planejamento, afirma que o pacote fiscal sozinho não estabiliza a dívida.",
+    "contexto": "As declarações refletem debates sobre a melhor estratégia para o controle da inflação e a sustentabilidade da dívida pública no Brasil.",
+    "impacto": "A manutenção de juros altos pode impactar o custo do crédito e o investimento. A percepção de que o pacote fiscal é insuficiente pode gerar maior pressão por novas medidas.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/economia/gustavo-franco-juro-alto-anticorpo-irresponsabilidade-fiscal/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/pacote-fiscal-sozinho-nao-estabiliza-a-divida-diz-guilherme-mello-do-planejamento/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Política Econômica",
+    "titulo": "Intervenção do BC no Mercado de Câmbio",
+    "resumo": "O Banco Central anunciou um leilão de linha de até US$ 2 bilhões para esta terça-feira.",
+    "contexto": "A medida visa injetar dólares na economia, possivelmente para conter a volatilidade cambial ou suprir necessidades de liquidez.",
+    "impacto": "Pode contribuir para a estabilização do câmbio no curto prazo.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/07/bc-anuncia-leilo-de-linha-de-at-us-2-bi-nesta-tera-feira.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/FfolsAOuvI_5B1rO-DiDGuPkLyg=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/d/y/NT3sGvTEyThahbhqQ2yg/pexels-pixabay-47344.jpg"
+   },
+   {
+    "tag": "Governo",
+    "titulo": "Transparência Salarial e Combate a Fraudes",
+    "resumo": "O governo propõe a divulgação obrigatória de salários de agentes dos três Poderes e prepara um programa permanente para combater fraudes na Previdência.",
+    "contexto": "As iniciativas buscam aumentar a transparência nos gastos públicos e a eficiência na gestão dos recursos previdenciários.",
+    "impacto": "A divulgação de salários pode gerar debate público sobre remunerações. O programa contra fraudes tende a otimizar os recursos da Previdência.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/governo-propoe-divulgacao-obrigatoria-de-salarios-de-agentes-dos-tres-poderes/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/tl6HSchfrZHXJeOkAumj0I_oZLA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/Q/qIR7txT0Ky1EyyuKtCLQ/55694953552-2d19327888-k.jpg"
+   }
+  ],
+  "ia": true
+ },
+ "semana": {
+  "intervalo": "30/11 a 06/12/2026",
+  "resumo": [
+   "A semana foi marcada por discussões sobre o ajuste fiscal e pacotes econômicos, com o governo adiando anúncios e o mercado financeiro atento às negociações. O Congresso Nacional debateu pautas prioritárias, incluindo a PEC da Primeira Infância e a PEC da Segurança Pública. Definições ministeriais ocorreram, com Geraldo Alckmin confirmado para o Ministério da Segurança Pública. O STF analisou a constitucionalidade da Lei da Dosimetria e manteve o cancelamento de passaportes de Flávio Bolsonaro. Indicadores econômicos como produção industrial e PIB per capita foram divulgados, enquanto o cenário internacional, com dados dos EUA e inflação na Europa, influenciou os mercados locais. O fenômeno El Niño foi apontado como um possível impactador do PIB brasileiro. A segurança digital e o combate ao crime na Amazônia Legal também estiveram em pauta.",
+   "O governo federal adiou a segunda etapa do ajuste fiscal, prevista para a semana, gerando expectativa no mercado financeiro que acompanha as discussões sobre um novo pacote fiscal e a PEC de ajuste. O Congresso Nacional aprovou a PEC da Primeira Infância, que estabelece a prioridade para o desenvolvimento na primeira infância, e debateu a PEC da Segurança Pública. O presidente Lula definiu nomes para ministérios importantes, como Fazenda e Segurança Pública, com Geraldo Alckmin confirmado para esta última pasta. O Supremo Tribunal Federal (STF) iniciou a análise da constitucionalidade da Lei da Dosimetria e manteve o cancelamento dos passaportes de Flávio Bolsonaro. Dados econômicos como a produção industrial de outubro e a queda do PIB per capita no terceiro trimestre foram divulgados, enquanto o cenário externo, com dados de emprego nos EUA e inflação na Europa, impactou os juros futuros e o dólar. O fenômeno El Niño foi associado a um possível impacto negativo no PIB brasileiro. Questões de segurança, como o combate ao crime na Amazônia Legal e a segurança digital, também foram temas da semana.",
+   "A agenda econômica da semana foi dominada pelas discussões sobre o ajuste fiscal e pacotes governamentais, com o adiamento de anúncios importantes pelo governo federal. O mercado financeiro manteve-se atento a essas movimentações e a dados econômicos divulgados, como a produção industrial e o PIB per capita. No âmbito legislativo, a Câmara aprovou a PEC da Primeira Infância, e o Congresso debateu a PEC da Segurança Pública. Definições ministeriais ocorreram, com a confirmação de Geraldo Alckmin para o Ministério da Segurança Pública. O Supremo Tribunal Federal (STF) iniciou o julgamento da constitucionalidade da Lei da Dosimetria e confirmou o cancelamento dos passaportes de Flávio Bolsonaro. O cenário internacional, com dados fracos de emprego nos EUA e inflação na Europa, influenciou a volatilidade do dólar e a pressão sobre os juros futuros. O fenômeno El Niño foi apontado como um fator de risco para o PIB brasileiro. Temas como combate ao crime e segurança digital também foram abordados.",
+   "A semana foi marcada por movimentações políticas e econômicas relevantes. O governo federal adiou a divulgação da segunda etapa do ajuste fiscal, mantendo o mercado financeiro em compasso de espera por novas medidas e discussões sobre pacotes fiscais. No Legislativo, a Câmara dos Deputados aprovou a PEC da Primeira Infância, enquanto o Congresso Nacional debateu a PEC da Segurança Pública e outras pautas orçamentárias. Houve definições ministeriais importantes, com a nomeação de Geraldo Alckmin para o Ministério da Segurança Pública. O Supremo Tribunal Federal (STF) iniciou a análise da constitucionalidade da Lei da Dosimetria e manteve o cancelamento dos passaportes de Flávio Bolsonaro. Indicadores econômicos como a produção industrial e o PIB per capita foram divulgados, e o cenário externo, com dados dos EUA e inflação europeia, gerou volatilidade nos mercados financeiros brasileiros. O El Niño foi identificado como um possível fator de redução do PIB. A segurança na Amazônia Legal e a IA também foram temas.",
+   "O cenário político e econômico da semana foi agitado, com o governo adiando a segunda etapa do ajuste fiscal e o mercado financeiro monitorando de perto as negociações de pacotes fiscais. O Congresso Nacional aprovou a PEC da Primeira Infância e discutiu a PEC da Segurança Pública. O presidente Lula definiu novos ministros, incluindo Geraldo Alckmin para a Segurança Pública. O STF iniciou o julgamento da Lei da Dosimetria e manteve o cancelamento dos passaportes de Flávio Bolsonaro. A divulgação de dados econômicos, como produção industrial e PIB per capita, e o cenário internacional, com dados dos EUA e inflação na Europa, impactaram os juros futuros e o dólar. O fenômeno El Niño foi apontado como um risco para o PIB brasileiro. O combate ao crime na Amazônia Legal e os debates sobre IA e segurança digital também foram destaques."
+  ],
+  "destaques": [
+   {
+    "tag": "Ajuste Fiscal",
+    "titulo": "Governo adia segunda etapa do ajuste fiscal",
+    "resumo": "O governo federal adiou o anúncio da segunda etapa do ajuste fiscal, que estava previsto para a segunda-feira (7). A medida visa conter a dívida pública.",
+    "contexto": "O adiamento pode gerar incertezas sobre o cronograma de medidas fiscais e a capacidade do governo em controlar o endividamento.",
+    "impacto": "Pode levar a uma maior pressão sobre os juros futuros e a volatilidade no mercado financeiro.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/efeito-trabuco-tem-limites-xp-ve-divida-publica-acima-de-90-do-pib-e-medidas-fiscais-insuficientes/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/segunda-etapa-do-ajuste-fiscal-deve-ser-anunciada-na-segunda-7-indicam-assessores-da-camara-mazv/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/04/governo-adia-envio-de-novo-pacote-de-ajuste-fiscal-para-segunda-feira-dizem-fontes.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/lop3zJkWBr9wDfKZfONAFGsvgG8=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/L/x/5qgkR3SGyLD4R9hDReiA/gettyimages-1456006832.jpg"
+   },
+   {
+    "tag": "Poder Judiciário",
+    "titulo": "STF analisa constitucionalidade da Lei da Dosimetria",
+    "resumo": "O Supremo Tribunal Federal (STF) iniciou a análise da constitucionalidade da Lei da Dosimetria. Ministros como Toffoli, Gilmar Mendes e Zanin participam do julgamento.",
+    "contexto": "A decisão do STF sobre a Lei da Dosimetria pode impactar o sistema de aplicação de penas no país.",
+    "impacto": "Possível alteração nos critérios de cálculo de penas e regime de cumprimento.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/lei-da-dosimetria-pode-diminuir-penas-de-ate-549-reus-condenados-pelo-8-de-janeiro/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/no-stf-toffoli-acompanha-moraes-para-validar-a-lei-da-dosimetria/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/stf-tem-3-x-0-para-validar-lei-da-dosimetria/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/04/analise-moraes-ajusta-discurso-ao-votar-por-validade-da-lei-da-dosimetria.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/FG6j9_xHnxJZem3sePZTtun-_Y8=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/G/G/TezT63RI22GFxEg7fb9A/bb8e32328078435580cbfd03fcaaa710-0-acdb092f1ad54665863cba47fb0ebcfe.jpg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Juros futuros pressionados e dólar oscilante após dados dos EUA",
+    "resumo": "Os juros futuros seguem pressionados e o dólar oscila após a divulgação de dados fracos de emprego nos Estados Unidos. O relatório de empregos americano apresentou números abaixo do esperado.",
+    "contexto": "Dados econômicos fracos nos EUA tendem a influenciar as decisões de política monetária e a percepção de risco global.",
+    "impacto": "Pode levar a uma maior volatilidade nos mercados emergentes, incluindo o Brasil, e afetar o fluxo de capitais.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/03/manha-no-mercado-investidores-olham-dados-de-atividade-e-se-atentam-a-novo-pacote-fiscal.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/lop3zJkWBr9wDfKZfONAFGsvgG8=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/L/x/5qgkR3SGyLD4R9hDReiA/gettyimages-1456006832.jpg"
+   },
+   {
+    "tag": "Congresso Nacional",
+    "titulo": "Câmara aprova PEC da Primeira Infância",
+    "resumo": "A Câmara dos Deputados aprovou a Proposta de Emenda à Constituição (PEC) que estabelece a primeira infância como prioridade no Brasil. O texto segue para o Senado.",
+    "contexto": "A aprovação da PEC da Primeira Infância representa um avanço na garantia de direitos e no desenvolvimento infantil.",
+    "impacto": "Pode resultar em maiores investimentos e políticas públicas voltadas para crianças de 0 a 6 anos.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-deputado-para-aprovar-a-pec-da-1a-infancia/"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/04/camara-aprova-pec-para-estabelecer-primeira-infancia-como-prioridade-no-brasil.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/04/cmara-aprova-pec-que-refora-proteo-e-direitos-primeira-infncia.ghtml"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1326129-camara-aprova-inclusao-da-primeira-infancia-como-prioridade-na-constituicao"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/8yGaa1pyScI7ZY1dpuRwtg132FU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/r/N/Gtgt12QbyaPh7Zddw2JA/crianca-em-brinquedo.jpg"
+   },
+   {
+    "tag": "Clima",
+    "titulo": "El Niño pode impactar o PIB brasileiro",
+    "resumo": "Um estudo estima que o fenômeno El Niño pode reduzir o Produto Interno Bruto (PIB) brasileiro em até 1,1%. O fenômeno climático pode afetar a agricultura e a geração de energia.",
+    "contexto": "O El Niño é um fenômeno climático com potencial para causar perdas significativas em setores produtivos sensíveis ao clima.",
+    "impacto": "Possível impacto negativo na produção agrícola, com reflexos na inflação e no crescimento econômico.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/economia/inflacao-do-produtor-na-zona-do-euro-em-outubro-chega-a-131-anuais/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/03/mexico-limita-importacao-de-frango-sem-tarifa-e-excedente-pode-pagar-ate-75percent-pais-e-um-dos-principais-mercados-para-o-brasil.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-internacional/organizacoes-multilaterais-dao-sinais-de-fadiga-diz-gilmar/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/03/america-latina-tenta-evitar-crise-alimentar-devido-a-el-nino.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/lWhvmnva7nC2QxZmNmAffBOlWmI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/l/Tz5Q16Txqi7n2z0NFYHg/frango.jpg"
+   },
+   {
+    "tag": "Governo",
+    "titulo": "Alckmin comandará Ministério da Segurança Pública",
+    "resumo": "O vice-presidente Geraldo Alckmin foi confirmado pelo presidente Lula para chefiar o futuro Ministério da Segurança Pública. A nova pasta visa integrar as políticas de segurança do país.",
+    "contexto": "A criação de um Ministério da Segurança Pública unificado pode otimizar a coordenação de ações de combate à criminalidade.",
+    "impacto": "Tende a fortalecer a atuação do governo federal em questões de segurança pública.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/quem-sao-os-ministros-de-lula-para-2027-veja-os-confirmados-e-os-novos-nomes/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/03/sem-plano-b-governo-aposta-em-entrega-de-obras-para-posse-de-lula-na-praa-dos-trs-poderes.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/03/boulos-e-aliados-devem-se-filiar-ao-pt-em-duas-semanas.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-5a-feira-8/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/kcSbb2OHpens6Q4j0OBXOcm1gsc=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/J/S/tnJhmaR3aOubq4tCtCuA/eixo-monumental-jfcrz-abr-1309220763.webp"
+   },
+   {
+    "tag": "Economia",
+    "titulo": "Produção industrial e PIB per capita em foco",
+    "resumo": "A produção industrial de outubro foi divulgada, servindo como termômetro da atividade econômica. O PIB per capita caiu 0,5% no terceiro trimestre.",
+    "contexto": "A produção industrial é um indicador importante da atividade econômica, enquanto a queda do PIB per capita reflete o desempenho da economia em relação ao crescimento populacional.",
+    "impacto": "Pode sinalizar desaceleração econômica ou recuperação, influenciando decisões de investimento e políticas públicas.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/03/agenda-do-dia-pesquisa-industrial-nacional-de-outubro-e-o-destaque.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/03/manha-no-mercado-investidores-olham-dados-de-atividade-e-se-atentam-a-novo-pacote-fiscal.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quinta-feira-mlem-4/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/tempo-real-ibovespa-3-12-26-lils-davs/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/xKCFogczvzPoixRkmTlyVn4zauQ=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/t/S/XyuNhDQ9Ajxd7zl8BpeA/photo-1606327054581-899eb5e6d1dc.avif"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Ibovespa em queda e dólar em alta com olho no futuro governo",
+    "resumo": "O Ibovespa registrou forte queda, com realização de lucros, enquanto o dólar e os juros futuros subiram. A performance do mercado é influenciada pela percepção sobre o futuro governo e o cenário econômico.",
+    "contexto": "A volatilidade do mercado reflete a incerteza e as expectativas dos investidores em relação às políticas econômicas e à estabilidade política.",
+    "impacto": "Pode afetar o poder de compra da população e o custo de importação de bens e serviços.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/01/ibovespa-cai-mais-de-2percent-com-bancos-acoes-do-bb-destoam-e-sobem-28percent.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/ibovespa-01-12-2026-davs/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/4-acoes-sobem-mais-de-50-e-4-caem-mais-de-10-os-destaques-do-ibovespa-em-novembro/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/jZ-lQub7SrhXjgtziwmujIb5R0g=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/V/Q/A5mGbKTCKeHFL6bJCGyA/foto03fin-201-crdcs-c6.jpg"
+   }
+  ]
+ }
+}
