@@ -1,0 +1,223 @@
+{
+ "data": "2026-12-08",
+ "geradoEm": "08/12/2026 18:26",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O mercado financeiro reagiu negativamente ao novo pacote fiscal do governo, com o dólar subindo para R$ 5,72 e os juros futuros em alta, refletindo desconfiança sobre as medidas. Paralelamente, o Congresso avança na aprovação da redução da maioridade penal. O Banco do Brasil apresentou forte valorização em suas ações. O Copom encerrou reuniões, com decisão sobre a Selic aguardada."
+  ],
+  "itens": [
+   {
+    "tag": "Fiscal",
+    "titulo": "Pacote Fiscal Gera Dúvidas no Mercado",
+    "resumo": "O dólar fechou a R$ 5,72 e os juros futuros dispararam com dúvidas sobre o pacote fiscal. Investidores estão céticos sobre as estimativas do governo e reagem negativamente às medidas para o ajuste fiscal. O pacote prevê limitação de despesas e gatilhos para contenção de gastos.",
+    "contexto": "",
+    "impacto": "O mercado tende a manter a cautela, com possível pressão sobre o câmbio e os juros. A eficácia das medidas fiscais pode ser questionada, impactando a confiança dos investidores.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-alta-com-desconfianca-do-mercado-sobre-pacote-fiscal/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/dolar-fecha-em-alta-de-058-a-r-57246-com-novo-pacote-fiscal-davs/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/08/juros-futuros-tem-alta-firme-com-ma-recepcao-a-novo-pacote-fiscal.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/pW3bbjMXQ8bVN3pbCf_4P6yuqFI=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2019/B/f/IANHA6RAqaL9IAjztLOA/dolar1111.jpg"
+   },
+   {
+    "tag": "Congresso",
+    "titulo": "Redução da Maioridade Penal Avança na Câmara",
+    "resumo": "Comissões especiais da Câmara dos Deputados aprovaram a Proposta de Emenda à Constituição (PEC) que reduz a maioridade penal para 16 anos. O texto prevê redução ampla, antes restrita a crimes hediondos, e segue para o plenário.",
+    "contexto": "",
+    "impacto": "A aprovação da PEC pode gerar debates sobre segurança pública e o sistema de justiça juvenil. O impacto na redução da criminalidade entre adolescentes é incerto.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/08/comissao-especial-da-camara-aprova-reducao-da-maioridade-penal.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/comissao-da-camara-aprova-texto-base-de-pec-que-reduz-maioridade-penal-para-16-anos/"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/ao-vivo/camara-votacao-reducao-maioridade-penal.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/08/camara-maioridade-penal-ccj-roubo-trafico.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/YgaS06uiNRdBCLOdtMBtLgM0MFA=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/U/Q/9HHnd0QXOjg2yAFIWnBw/mendonca-filho.jpg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Ações do Banco do Brasil Disparam",
+    "resumo": "As ações do Banco do Brasil (BBAS3) dispararam mais de 7%, liderando os ganhos do Ibovespa. O movimento foi impulsionado por um 'combo' de fatores que favoreceram a valorização dos papéis.",
+    "contexto": "",
+    "impacto": "A alta das ações do Banco do Brasil pode refletir otimismo do mercado com a instituição ou fatores específicos que ainda serão detalhados.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-combo-que-fez-acao-virar-foguete-e-liderar-ganhos-do-ibovespa/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Política Monetária",
+    "titulo": "Copom Encerra Reuniões e Mercado Aguarda Decisão",
+    "resumo": "O Comitê de Política Monetária (Copom) encerrou as reuniões que determinarão o rumo da taxa Selic. O mercado aguarda a decisão sobre a política monetária em meio a dados de inflação e emprego.",
+    "contexto": "",
+    "impacto": "A decisão do Copom sobre a Selic pode influenciar o custo do crédito, o investimento e o controle da inflação. A comunicação do BC sobre os próximos passos é crucial.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/08/copom-encerra-primeiro-dia-de-reunioes-em-brasilia.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/pib-negativo-inflacao-acima-do-teto-e-emprego-os-dados-que-o-bc-tem-em-maos-para-decidir-a-selic-jcav/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/3poXWC_A-Frs00W0dR_jxUyxIkw=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/n/W/cWIbRQSXqXeWWZ2bnbpQ/437607304.jpg"
+   },
+   {
+    "tag": "Agronegócio",
+    "titulo": "Soja Sobe com Demanda e Preocupações Climáticas",
+    "resumo": "Os contratos futuros da soja nos EUA subiram, impulsionados pela boa demanda e por preocupações com chuvas excessivas no Sul do Brasil. O avanço da inadimplência no agro coloca bancos e cooperativas em alerta.",
+    "contexto": "",
+    "impacto": "A alta da soja pode impactar os custos de produção e o preço de alimentos no mercado interno. A inadimplência no setor pode afetar a saúde financeira de instituições ligadas ao agronegócio.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/soja-sobe-em-chicago-com-demanda-e-chuvas-excessivas-no-sul-do-brasil-pads/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/08/avanco-da-inadimplencia-no-agro-coloca-bancos-e-cooperativas-em-alerta-para-2027-1.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/q07thgaYX3eJdltL3e6n08QMo4M=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/A/i/XHunHtSTAxWgIfhZlR7w/publicador-api-valor-pressworks-100-42c603cd-9c16-4dcc-a884-3a3035589755-20261208172641.jpeg-20261208172648"
+   },
+   {
+    "tag": "Empresas Estatais",
+    "titulo": "Governo da Bahia Conclui Venda de Estatal de Gás",
+    "resumo": "O Governo da Bahia concluiu a venda de ações de uma estatal de gás por R$ 1,3 bilhão. O projeto de lei para vender o BRB (Banco de Brasília) preserva a natureza estatal do controle do banco.",
+    "contexto": "",
+    "impacto": "A venda de estatais pode gerar receita para os governos e otimizar a gestão de ativos. A privatização ou federalização do BRB pode alterar a dinâmica do setor bancário regional.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/empresas/noticia/2026/12/08/governo-da-bahia-conclui-venda-de-aes-de-estatal-de-gs-por-r-13-bi.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/governo-do-df-pede-aval-para-federalizar-ou-privatizar-o-brb/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/08/cldf-agenda-reuniao-com-presidente-do-brb-para-tratar-de-federalizacao-do-banco.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/08/projeto-de-lei-para-vender-brb-preserva-natureza-estatal-do-controle-do-banco.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/4HuPHHRhTSPwcjfIAOQYhGI3bmo=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/n/G/mKFFkAQHAMKSO6PynFsw/empresa-bahiagas-zzya6ltp.jpg"
+   },
+   {
+    "tag": "Tributação",
+    "titulo": "Governo Propõe Taxar Receitas de Big Techs",
+    "resumo": "O governo propôs taxar em 5% a receita bruta das big techs que prestam serviços digitais no país, como parte do pacote fiscal. O líder do governo nega imposto sobre o agro e descarta recuo na taxação de bancos e big techs.",
+    "contexto": "",
+    "impacto": "A taxação de big techs pode aumentar a arrecadação do governo e impactar os custos de serviços digitais. A medida pode gerar reações do setor e debates sobre a tributação da economia digital.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/08/imposto-seletivo-ser-includo-em-relatrio-do-projeto-de-lei-do-ajuste-fiscal-diz-lder-do-governo-na-cmara.ghtml"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1327307-lider-do-governo-nega-imposto-sobre-o-agro-e-descarta-recuo-em-taxacao-de-bancos-e-big-techs"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/governo-propoe-taxar-em-5-receitas-de-big-techs-2/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/86jRItV9iH8lJdnDqD-kg3zWVeo=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/7/h/OBPkJAT1CQ10dNFAAOKw/paulo-pimenta.jpg"
+   },
+   {
+    "tag": "Comércio Exterior",
+    "titulo": "Governo Lança Portal de Comércio Exterior",
+    "resumo": "O governo lançou um portal de comércio exterior para simplificar procedimentos de importação e exportação. Nova lei prevê mais R$ 13,5 bilhões para o Plano Brasil Soberano financiar exportadores.",
+    "contexto": "",
+    "impacto": "A iniciativa pode facilitar negócios internacionais e impulsionar as exportações brasileiras. O financiamento a exportadores visa fortalecer a competitividade do país no mercado global.",
+    "fontes": [
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1327305-nova-lei-preve-mais-r-135-bilhoes-para-o-plano-brasil-soberano-financiar-exportadores"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/governo-lula-lanca-portal-de-comercio-exterior/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/08/sua-empresa-importa-da-china-ou-compra-de-quem-importa-1.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/RmUHC2F8HqPpAB-BqswkEfH5Rpw=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/6/N/VlsdUVSA62PwAo9bi33g/publicador-api-valor-pressworks-100-42c603cd-9c16-4dcc-a884-3a3035589755-20261208165531.jpeg-20261208165536"
+   },
+   {
+    "tag": "Petróleo",
+    "titulo": "Petróleo Sobe com Tensões no Oriente Médio",
+    "resumo": "Os contratos futuros de petróleo fecharam em alta, impulsionados por ataques a embarcações no Oriente Médio e pela recuperação das importações chinesas. Tensões na região e dados de importação da China influenciam o mercado.",
+    "contexto": "",
+    "impacto": "A alta do petróleo pode impactar os custos de energia e transportes no Brasil, além de influenciar a inflação. A instabilidade no Oriente Médio tende a manter a volatilidade nos preços do barril.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/08/petroleo-tem-alta-com-ataques-a-embarcacoes-no-oriente-medio.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-08122026/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/LraeVZkVznIUgQbRu3Xnl7SkeME=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/U/o/BFthKRRcSOciY1I5oGlQ/2026-08-29t002705z-401380634-rc2yhcathaik-rtrmadp-3-usa-trump-venezuela.jpg"
+   },
+   {
+    "tag": "Economia e Futuro",
+    "titulo": "Mercado se Prepara para Cenários de 2027",
+    "resumo": "Especialistas discutem como montar carteiras de investimento para 2027 em um cenário de juros altos. Empresas precisam rever gestão financeira para evitar impactos da Reforma Tributária no caixa em 2027.",
+    "contexto": "",
+    "impacto": "O planejamento financeiro e a alocação de ativos são cruciais para empresas e investidores diante das mudanças econômicas e tributárias previstas para os próximos anos.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/08/virada-de-ano-e-reforma-tributaria-empresas-precisam-rever-gestao-financeira-para-evitar-impactos-no-caixa-em-2027-1.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/sSuRlvEgBn9edPJwMoLR6OM0J7M=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/c/g/fnLv2BSWSVMfcg0eNRjg/publicador-api-valor-pressworks-100-42c603cd-9c16-4dcc-a884-3a3035589755-20261208164840.jpeg-20261208164847"
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
