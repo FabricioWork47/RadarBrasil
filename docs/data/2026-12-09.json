@@ -1,0 +1,154 @@
+{
+ "data": "2026-12-09",
+ "geradoEm": "09/12/2026 21:12",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O Comitê de Política Monetária (Copom) manteve a taxa Selic em 13,75% pela segunda reunião consecutiva, citando cautela fiscal e expectativas de inflação desancoradas.",
+   "O Senado aprovou a alíquota de referência de 10,5% para a Contribuição Social sobre Bens e Serviços (CBS), novo tributo que substituirá PIS e Cofins.",
+   "O Congresso discute propostas de ajuste fiscal, incluindo cortes de emendas parlamentares e redução de gastos públicos, com negociações em andamento.",
+   "A Câmara aprovou projetos sobre educação financeira nas escolas e a regulamentação do streaming com cota de conteúdo nacional."
+  ],
+  "itens": [
+   {
+    "tag": "Juros e inflação",
+    "titulo": "Copom mantém Selic em 13,75% e eleva projeção do IPCA",
+    "resumo": "O Comitê de Política Monetária (Copom) decidiu manter a taxa Selic em 13,75% ao ano pela segunda reunião consecutiva. O órgão também elevou a projeção para o IPCA no horizonte relevante de 3,5% para 3,6%.",
+    "contexto": "A decisão do Copom reflete a cautela com o cenário fiscal e as expectativas de inflação desancoradas. A manutenção da Selic em patamar elevado é uma estratégia para controlar a inflação.",
+    "impacto": "A manutenção dos juros altos pode impactar o crescimento econômico e o custo do crédito. Parte dos economistas crê em cortes na Selic a partir de meados de 2027, mas o comunicado do Copom afasta essa possibilidade para o início do ano.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/09/analise-alta-do-dolar-e-risco-fiscal-nao-tiram-copom-da-estrategia-de-espera.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/federacoes-da-industria-criticam-juros-e-cobram-corte-de-gastos/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/selic-nas-alturas-por-mais-seis-meses-bv-aponta-quando-os-juros-devem-voltar-a-cair-jcav/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/IfVteuXHKZB-iUh2EB68fMhT9Iw=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/x/7/8QaAbQTYaSLAxplgwL8Q/439353654.jpg"
+   },
+   {
+    "tag": "Ajuste Fiscal e Tributação",
+    "titulo": "Senado aprova alíquota de 10,5% para novo tributo sobre consumo (CBS)",
+    "resumo": "O Senado aprovou a alíquota de referência de 10,5% para a Contribuição Social sobre Bens e Serviços (CBS), novo tributo que substituirá PIS e Cofins. O texto segue para sanção presidencial.",
+    "contexto": "A aprovação da alíquota da CBS é parte do pacote de ajuste fiscal do governo. A proposta visa simplificar o sistema tributário e aumentar a arrecadação.",
+    "impacto": "A nova alíquota pode impactar o preço de bens e serviços para o consumidor final. O governo estima ganhos de R$ 13,7 bilhões em 2027 com a taxação de big techs, parte de um projeto que visa aumentar impostos sobre essas empresas.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/09/alcolumbre-diz-que-senado-votar-ainda-hoje-pl-do-ajuste-fiscal-aps-aval-da-cmara.ghtml"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/-dgDJidDdTA4XRuzCctodmAMGQ4=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/3/V/WBZ3h8RoyKa1a7Qo08Sw/alcolumbre.jpg"
+   },
+   {
+    "tag": "Congresso e Legislação",
+    "titulo": "Câmara aprova projetos sobre educação financeira e regulamentação de streaming",
+    "resumo": "A Câmara dos Deputados aprovou projetos que incluem educação financeira nos ensinos fundamental e médio e a regulamentação dos serviços de streaming de vídeo no Brasil. O texto sobre streaming segue para sanção presidencial.",
+    "contexto": "As aprovações legislativas demonstram o avanço de pautas importantes para o desenvolvimento educacional e a regulação de novas mídias no país.",
+    "impacto": "A inclusão da educação financeira nas escolas pode melhorar a gestão financeira dos jovens no futuro. A regulamentação do streaming estabelece cotas de conteúdo nacional e contribuições das plataformas.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1327961-camara-aprova-projeto-que-inclui-educacao-financeira-nos-ensinos-fundamental-e-medio"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/lwWOqVnY3QURtydgMU-TlF0cMGU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/T/eCBrtrTkqrTzpyHvPnSg/ton-molina.jpg"
+   },
+   {
+    "tag": "Proteção Social e Direitos",
+    "titulo": "Avançam no Congresso medidas de proteção a mulheres, idosos e pessoas com deficiência",
+    "resumo": "O Senado aprovou protocolos de atendimento a mulheres vítimas de violência doméstica e confirmou acordo do Mercosul sobre medidas protetivas. A Câmara aprovou a Convenção Interamericana sobre Proteção dos Direitos Humanos dos Idosos.",
+    "contexto": "As iniciativas refletem o compromisso do poder público com a garantia de direitos e a proteção de grupos vulneráveis na sociedade.",
+    "impacto": "A padronização do atendimento a vítimas de violência doméstica tende a melhorar a eficácia das ações de proteção. A ampliação da proteção a idosos e pessoas com deficiência visa garantir seus direitos e bem-estar.",
+    "fontes": [
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/materias/2026/12/09/aprovado-protocolo-de-atendimento-a-mulher-vitima-de-violencia-domestica"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-confirma-acordo-do-mercosul-sobre-medidas-protetivas-a-mulheres"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/nos-300-dias-do-pacto-contra-feminicidio-davi-destaca-atuacao-do-senado"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1327976-camara-aprova-a-convencao-interamericana-sobre-protecao-dos-direitos-humanos-dos-idosos"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Infraestrutura e Logística",
+    "titulo": "Prorrogado incentivo à navegação de cabotagem e discutido trem-bala",
+    "resumo": "O Senado aprovou a prorrogação do incentivo à navegação de cabotagem no Norte e Nordeste até 2032. O governo federal também busca desengavetar o projeto do Trem de Alta Velocidade (TAV) entre São Paulo e Rio de Janeiro.",
+    "contexto": "As medidas visam fomentar o desenvolvimento logístico e de infraestrutura em regiões estratégicas do país.",
+    "impacto": "A prorrogação da isenção do Adicional ao Frete para a Renovação da Marinha Mercante tende a estimular o transporte aquaviário. O TAV pode otimizar o deslocamento entre as duas maiores cidades do país.",
+    "fontes": [
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-prorroga-incentivo-a-navegacao-de-cabotagem-no-norte-e-nordeste"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/materias/2026/12/09/isencao-para-transporte-aquaviario-no-norte-e-no-nordeste-vai-a-sancao"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/09/governo-federal-quer-desengavetar-projeto-de-trem-bala-que-liga-sao-paulo-e-rio-de-janeiro.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/shgTu9ZhIEW7bwjw2P6CDjoM8VU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/L/4T5IepRN6bfjv896f8Rg/tgv-tmst-3011-2-sortie-tunnel-sous-la-manche-a-coquelles.jpg"
+   },
+   {
+    "tag": "Mercado Financeiro e Investimentos",
+    "titulo": "Renda fixa e dólar em destaque em cenário de juros altos",
+    "resumo": "Em um cenário de juros altos, a renda fixa continua sendo um carro-chefe para investidores, com recomendações de manter parte do portfólio no exterior, incluindo o dólar.",
+    "contexto": "A taxa Selic elevada torna a renda fixa atrativa, mas a volatilidade do câmbio e a busca por diversificação levam investidores a considerar o dólar.",
+    "impacto": "A estratégia de investimento pode variar conforme o perfil de risco do investidor, com a renda fixa oferecendo segurança e o dólar buscando proteção contra flutuações cambiais.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-renda-fixa-exterior/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/como-o-ibovespa-vai-reagir-ewz-tem-reacao-timida-a-manutencao-da-selic/"
+     }
+    ],
+    "imagem": ""
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
