@@ -1,0 +1,243 @@
+{
+ "data": "2026-12-10",
+ "geradoEm": "10/12/2026 23:43",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "A Câmara dos Deputados aprovou em primeiro turno a PEC do ajuste fiscal, com votação de destaques prevista para sexta-feira. O texto, proposto pelo governo Lula, visa a melhoria das contas públicas, mas sofreu reduções em seu impacto financeiro. Paralelamente, o STF analisa questões como a omissão do mercado financeiro em combate à lavagem de dinheiro e a proibição de militares em gabinetes de ministros. O dólar fechou em alta, próximo a R$ 5,80, em dia de aversão ao risco."
+  ],
+  "itens": [
+   {
+    "tag": "Congresso",
+    "titulo": "Câmara aprova PEC do ajuste fiscal em 1º turno",
+    "resumo": "A Câmara dos Deputados aprovou em primeiro turno a Proposta de Emenda à Constituição (PEC) do ajuste fiscal, com 356 votos a favor e 116 contra. A votação dos destaques está prevista para prosseguir nesta sexta-feira (11).",
+    "contexto": "A PEC busca promover o ajuste das contas públicas e foi proposta pelo governo Lula. A aprovação em primeiro turno é um passo importante para a sua tramitação.",
+    "impacto": "A aprovação em segundo turno e posterior sanção podem levar a uma economia significativa nas contas públicas, estimada em cerca de R$ 70 bilhões em 2027, embora o impacto tenha sido reduzido em R$ 8 bilhões em 2027 devido a mudanças no Congresso.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/10/por-356-votos-a-favor-e-116-contra-cmara-aprova-em-primeiro-turno-pec-do-ajuste-fiscal.ghtml"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal-acompanhe"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/Ct_oqyCRj8sD7LP8NuIQJX055eU=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/w/J/ssCjceReuXnoqSnSqL8Q/mauro-benevides-filho.jpg"
+   },
+   {
+    "tag": "Fiscal",
+    "titulo": "Impacto financeiro da PEC do ajuste fiscal é reduzido",
+    "resumo": "Mudanças no Congresso podem ter reduzido o impacto financeiro do pacote fiscal em R$ 8 bilhões em 2027. O texto aprovado em primeiro turno na Câmara prevê uma economia de cerca de R$ 70 bilhões em 2027, inferior à estimativa inicial de R$ 78,4 bilhões anuais.",
+    "contexto": "A negociação e as alterações feitas no Congresso Nacional impactaram o montante total de economia previsto pela PEC do ajuste fiscal.",
+    "impacto": "A redução no impacto financeiro pode diminuir a efetividade do ajuste fiscal pretendido pelo governo.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/10/mudancas-no-congresso-reduzem-impacto-do-pacote-fiscal-em-r-8-bilhoes-em-2027-diz-moretti.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/o-tamanho-do-ajuste-pacote-fiscal-de-r-100-bilhoes-e-desidratado-e-economistas-veem-medidas-como-insuficientes/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/f1S7o7fJsLlplnlZ5hoG4QdHZZk=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/u/S/Edy9AHRpCEMjCBfskIdg/bruno.png"
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "Fachin envia relatórios da PF sobre ministros do STF à PGR",
+    "resumo": "O presidente do STF, Edson Fachin, enviou à Procuradoria-Geral da República (PGR) relatórios da Polícia Federal que investigam os ministros Moraes, Mendonça, Nunes Marques e Dias Toffoli. Fachin também devolveu o caso Master ao ministro André Mendonça.",
+    "contexto": "As ações de Fachin envolvem a análise de investigações e relatórios da PF sobre membros do Supremo Tribunal Federal, além de decisões sobre casos específicos.",
+    "impacto": "As decisões podem gerar desdobramentos nas investigações e na relação entre os poderes Judiciário e Executivo.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/10/fachin-envia-pgr-relatrios-da-pf-sobre-moraes-mendona-nunes-marques-e-dias-toffoli.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/10/stf-fachin-devolve-caso-master-a-andre-mendonca.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/fachin-devolve-caso-master-a-andre-mendonca/"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-envia-relatorio-da-pf-sobre-o-ministro-andre-mendonca-para-procuradora-geral-da-republica.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/xkKSYtQWxxn3GfFL7ohWCHO0r2U=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/K/v/KAhAKQSp28TBnvpbx37w/foto13pol-121-fachin-a12.jpg"
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "Fachin analisa proposta para proibir militares em gabinetes do STF",
+    "resumo": "O ministro Edson Fachin marcou para segunda-feira (14) a análise de uma proposta que visa proibir que policiais e militares atuem como funcionários em gabinetes de ministros do STF.",
+    "contexto": "A proposta aborda a atuação de membros das forças de segurança em órgãos do Poder Judiciário.",
+    "impacto": "A decisão pode impactar a composição e o funcionamento dos gabinetes de ministros do STF.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-marca-sessao-para-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros-do-stf.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/8ZKQ_e_6YAIZXzUMPB8QpAEfsR0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/A/GYxzdGTpCBKkNT9RABbA/55632812910-36e9d60a0b-k.jpg"
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "Moraes vê omissão culposa do mercado financeiro em combate à lavagem de dinheiro",
+    "resumo": "O ministro do STF, Alexandre de Moraes, afirmou que o mercado financeiro demonstra omissão culposa ao não identificar operações de lavagem de dinheiro.",
+    "contexto": "A declaração do ministro aborda a responsabilidade do setor financeiro no combate a crimes.",
+    "impacto": "Pode haver maior pressão sobre o mercado financeiro para aprimorar mecanismos de controle e identificação de atividades ilícitas.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/moraes-ve-omissao-culposa-do-mercado-financeiro-na-lavagem-de-dinheiro/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Congresso",
+    "titulo": "Centrão articula volta de financiamento de campanha por empresas",
+    "resumo": "Partidos do Centrão articulam a aprovação de uma PEC que permitiria o financiamento privado de campanha por empresas, sem limites estabelecidos.",
+    "contexto": "A articulação ocorre em paralelo à votação da PEC do ajuste fiscal na Câmara.",
+    "impacto": "A liberação do financiamento empresarial pode alterar o cenário das campanhas eleitorais e a relação entre empresas e política.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/10/cmara-inicia-votao-do-ajuste-e-deve-derrubar-trava-de-repasse-a-municpios-e-limite-para-financiar-campanha.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/ZBgBfMRG0w7ZDRURT9IWrn10Ns8=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/q/3/1IOTffRZyp6ciSo8wBrg/sede-congresso-nacional.jpg"
+   },
+   {
+    "tag": "Economia",
+    "titulo": "Dólar sobe e fecha próximo de R$ 5,80 em dia de aversão ao risco",
+    "resumo": "O dólar comercial subiu 1,71% e fechou próximo de R$ 5,80, impulsionado pela aversão ao risco no mercado internacional. O Ibovespa caiu e os juros recuaram.",
+    "contexto": "A alta do dólar e a queda da bolsa refletem um cenário de incertezas econômicas globais e domésticas.",
+    "impacto": "A valorização do dólar pode encarecer produtos importados e pressionar a inflação. A queda do Ibovespa indica menor apetite por risco dos investidores.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/A5vkoR4g8ew1QYR9yrG9heSqG5E=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/U/V/UXa52AS4A1MQcZ5jo2NQ/globo-de-cristal-com-informacoes-sobre-acoes.avif"
+   },
+   {
+    "tag": "Governo",
+    "titulo": "Lula é diplomado pelo TSE e elogia a democracia",
+    "resumo": "Luiz Inácio Lula da Silva foi diplomado pelo Tribunal Superior Eleitoral (TSE), em cerimônia que contou com a presença de diversas autoridades. O presidente reafirmou sua fé na democracia.",
+    "contexto": "A diplomação é um ato formal que atesta a eleição do presidente e vice-presidente, antecedendo a posse.",
+    "impacto": "A diplomação reforça a legitimidade do processo eleitoral e a transição de governo.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/diplomacao-de-lula-no-tse-reune-mais-de-50-ministros-e-politicos/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/lula-brinca-sobre-disputar-eleicoes-ate-os-120-anos/"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/lula-tem-fe-inabalavel-na-democracia-diz-nunes-marques-em-diplomacao"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/urnas-fundao-e-elogios-a-motta-e-alcolumbre-os-recados-de-lula-em-diplomacao/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/9ysseSk9-EgBKzNBRJ14Sodh0_I=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/X/w/loY1OFRBGfXyBAeeqAjA/whatsapp-image-2026-12-10-at-17.30.06.jpeg"
+   },
+   {
+    "tag": "Governo",
+    "titulo": "Rafael Fonteles é convidado para o MEC e abre disputa sucessória no PT",
+    "resumo": "O governador do Piauí, Rafael Fonteles, foi convidado para assumir o Ministério da Educação (MEC). A nomeação pode abrir espaço para uma disputa pela sucessão de Lula em 2030.",
+    "contexto": "A indicação de Fonteles para o MEC é vista como um movimento estratégico do presidente Lula.",
+    "impacto": "A mudança no MEC pode reconfigurar alianças políticas e a disputa pela Presidência em 2030.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/rafael-fonteles-e-convidado-para-o-mec-e-ganha-espaco-na-sucessao-de-lula/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/lula-escolhe-rafael-fonteles-para-mec-e-abre-disputa-por-sua-sucessao-no-pt/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Tributário",
+    "titulo": "Senado publica resolução que fixa alíquota da CBS em 10,5%",
+    "resumo": "O Senado Federal publicou resolução que formaliza a alíquota de 10,5% para a Contribuição Social sobre Bens e Serviços (CBS).",
+    "contexto": "A CBS é um dos componentes da reforma tributária em discussão.",
+    "impacto": "A definição da alíquota da CBS é um passo importante para a implementação da reforma tributária, podendo afetar a carga tributária sobre o consumo.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/legislacao/noticia/2026/12/10/senado-publica-resoluo-que-fixa-alquota-de-105-pontos-percentuais-da-cbs.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/0NmsZMJuNjh5QQofPdKqFtVEIAI=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2022/A/P/QxuKpvQiAhA6W44Hfrmw/52565451273-2420f25cc0-k.jpg"
+   },
+   {
+    "tag": "Tributário",
+    "titulo": "Reforma tributária exige revisão completa para garantir competitividade",
+    "resumo": "Tributaristas avaliam que a reforma tributária, após as mudanças, dará maior segurança jurídica para investimentos a longo prazo e exigirá revisão completa para garantir competitividade.",
+    "contexto": "A reforma tributária busca modernizar o sistema de arrecadação e tributação no Brasil.",
+    "impacto": "A nova estrutura tributária tende a impactar a competitividade das empresas e a segurança jurídica para investimentos.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/minhas-financas/reforma-exigira-revisao-completa-para-garantir-competitividade-dizem-tributaristas/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-reforma-tributaria-alta-renda-sucessao/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Governo",
+    "titulo": "Governo prorroga desoneração de gasolina e etanol até 2026",
+    "resumo": "O governo federal prorrogou até 31 de dezembro de 2026 a desoneração dos tributos federais sobre a gasolina e o etanol.",
+    "contexto": "A medida visa manter o preço dos combustíveis mais acessível para a população.",
+    "impacto": "A prorrogação da desoneração impacta a arrecadação federal e pode influenciar a inflação.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano"
+     }
+    ],
+    "imagem": ""
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
