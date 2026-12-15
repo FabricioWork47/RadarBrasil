@@ -1,0 +1,275 @@
+{
+ "data": "2026-12-15",
+ "geradoEm": "15/12/2026 03:47",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O governo Lula enfrenta avaliações negativas em diversas áreas, com destaque para economia e segurança, segundo pesquisa. O STF conclui julgamento sobre escala de trabalho, enquanto o Congresso discute o Orçamento. Empresas anunciam pagamento de juros sobre capital próprio e ajustes em preços de serviços. O dólar opera em alta, refletindo pressões externas e incertezas fiscais."
+  ],
+  "itens": [
+   {
+    "tag": "Governo e Avaliação",
+    "titulo": "Avaliação negativa do governo Lula em economia e segurança",
+    "resumo": "Pesquisa indica que o governo Lula tem avaliação negativa em 8 de 9 áreas, com economia e segurança liderando a insatisfação. Educação é a única área com mais avaliações positivas. O índice de insatisfação com inflação e gastos públicos é alto.",
+    "contexto": "A percepção pública sobre o desempenho do governo em áreas cruciais como economia e segurança pode influenciar a confiança dos agentes econômicos e a estabilidade política.",
+    "impacto": "Pode afetar a confiança do consumidor e do investidor, além de pressionar o governo a ajustar suas políticas nessas áreas.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-pesquisas/governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/economia-e-seguranca-sao-areas-mais-mal-avaliadas-do-governo-lula-diz-pesquisa/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "STF conclui julgamento sobre escala de trabalho 5x2",
+    "resumo": "O Supremo Tribunal Federal (STF) deve concluir o julgamento sobre o fim da escala 6x1 para 5x2. Há maioria formada para o início da nova escala na quarta-feira. O decano Gilmar Mendes acompanhou o voto do relator Flávio Dino contra o adiamento.",
+    "contexto": "A decisão do STF sobre a escala de trabalho tem implicações diretas para as relações trabalhistas e a produtividade em diversos setores da economia.",
+    "impacto": "Pode gerar mudanças nas jornadas de trabalho e impactar custos operacionais de empresas.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/em-voto-gilmar-diz-que-fim-da-6-x-1-nao-comporta-solucao-linear/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/15/stf-deve-concluir-nesta-terca-julgamento-que-ja-tem-maioria-para-validar-lei-da-dosimetria.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/Y7jQAr5aPWcwkY4j86UIW2lC8VQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/c/96uC2bTymm5LzQzPNP1g/fellipe-sampaio-stf.jpg"
+   },
+   {
+    "tag": "Congresso e Orçamento",
+    "titulo": "Discussão do Orçamento e projetos no Congresso",
+    "resumo": "Alckmin se reúne com líderes do Congresso para destravar o Orçamento. A Câmara aprovou acordos de cooperação com França, Finlândia e Mauritânia, além de endurecer penas para corrupção eleitoral. Um projeto para considerar custo de produção na definição do preço mínimo do leite também foi aprovado.",
+    "contexto": "A aprovação do Orçamento é fundamental para a execução das políticas públicas e para a previsibilidade fiscal. Acordos internacionais e mudanças na legislação eleitoral e agrícola também moldam o cenário.",
+    "impacto": "A aprovação do Orçamento pode destravar investimentos públicos. Mudanças na legislação podem afetar a dinâmica política e econômica.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-congresso/alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5a-feira/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/14/camara-aprova-pena-mais-duras-para-corrupcao-eleitoral.ghtml"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1329436-camara-aprova-acordo-entre-brasil-e-mauritania-sobre-troca-e-protecao-mutua-de-informacoes"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1329439-camara-aprova-acordo-entre-brasil-e-finlandia-sobre-troca-e-protecao-mutua-de-informacoes"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/5EF2avX9uCrguJDLHk2Q6eh8mpg=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/N/Y/mU4omMSdaqSa9BHrCkRg/cabo-gilberto.jpg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Dólar em alta e juros sobre capital próprio anunciados",
+    "resumo": "O dólar subiu e fechou a R$ 5,77, pressionado por fatores externos e pelo cenário fiscal. Diversas empresas, como TIM, Assaí e Vivo, anunciaram o pagamento de juros sobre capital próprio (JCP) a acionistas. O Ibovespa opera em baixa.",
+    "contexto": "A volatilidade do câmbio e as decisões de distribuição de lucros por empresas refletem o ambiente macroeconômico e as expectativas do mercado.",
+    "impacto": "A alta do dólar encarece importações e pode pressionar a inflação. O pagamento de JCP pode impulsionar o fluxo de caixa de acionistas.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/tim-tims3-anuncia-r-435-milhoes-em-juros-sobre-capital-proprio-veja-quem-recebe/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/assai-asai3-anuncia-jcp-e-aumento-de-capital-de-ate-r-470-milhoes-quem-nao-embarcar-pode-ser-diluido-em-ate-44/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/j8Ly8s8_7WF2434URQYdZpEFUSA=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2019/Q/C/iWl2B6QKqpZ5LIGIkTnQ/notas-moedas-dolar11.jpg"
+   },
+   {
+    "tag": "Economia e Inovação",
+    "titulo": "Ajustes de preços e projeções para o futuro do trabalho",
+    "resumo": "O Mercado Livre aumentará preços de assinaturas em até 40%. O Fórum Econômico Mundial aponta que tecnologia remodelará o mercado de trabalho até 2032, com destaque para IA e cibersegurança. A ISA Energia estima reconhecimento de R$ 5 bi em investimentos.",
+    "contexto": "A dinâmica de preços de serviços digitais e as tendências de emprego moldam o futuro da economia e a qualificação profissional.",
+    "impacto": "Aumento de custos para consumidores de serviços digitais. Necessidade de adaptação e requalificação profissional diante das novas tecnologias.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/carreira/noticia/2026/12/15/os-empregos-que-vao-bombar-ou-sumir-ate-2032-segundo-o-forum-economico-mundial-veja-o-ranking.ghtml"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/conteudo-de-marca/claro-empresas/noticia/2026/12/14/ia-agentica-ciberseguranca-e-data-ownership-entram-no-centro-da-estrategia-para-2027.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/empresas/noticia/2026/12/14/isa-energia-estima-reconhecimento-de-r-5-bi-em-investimentos-na-revisao-tarifaria-de-2028-valor-sera-avaliado-pela-aneel.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/E6NIQtYar9fRXMv6xMKgTcY86j4=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/8/g/hrVoKbQIaD3frkhIOtkA/pexels-michelangelo-buonarroti-8728388.jpg"
+   },
+   {
+    "tag": "Política Externa",
+    "titulo": "Interação de Lula com líderes e críticas de Milei",
+    "resumo": "O presidente Lula participou de eventos internacionais, como o G20. O presidente argentino Javier Milei republicou crítica a Lula, defendendo a redução do Estado na economia. O Brasil também terá pauta em encontro trilateral com Canadá e México.",
+    "contexto": "As interações diplomáticas e as divergências ideológicas com outros líderes sul-americanos podem influenciar a posição do Brasil no cenário internacional e as relações bilaterais.",
+    "impacto": "Pode gerar tensões diplomáticas e influenciar acordos comerciais e políticos.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-internacional/milei-republica-post-que-diz-que-aniquilou-lula-em-critica-no-g20/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/14/comercio-clima-e-crime-organizado-devem-entrar-na-pauta-de-trilateral-brasil-canada-mexico-amanha.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/xzm9Y_c7lOVrWnnrgvkWKvY-qcw=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/3/1/NjIc4rS0SOwD022kCXEQ/2026-12-14t172201z-2126737567-rc2t7pama1iv-rtrmadp-3-g20-summit.jpg"
+   },
+   {
+    "tag": "Empresas e Tributação",
+    "titulo": "Acordos tributários e planos de expansão",
+    "resumo": "A Sequoia fechou acordo tributário em São Paulo, reduzindo passivo. A Avenia planeja integrar Pix a pagamentos internacionais com a compra da Woovi. O setor de livros movimentou R$ 4 bi em massa salarial em 2025.",
+    "contexto": "A gestão tributária e as estratégias de expansão e integração de serviços financeiros são cruciais para o ambiente de negócios.",
+    "impacto": "Pode otimizar a operação de empresas e impulsionar a inovação em meios de pagamento.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/empresas/noticia/2026/12/14/sequoia-fecha-acordo-tributario-em-sao-paulo-e-reduz-passivo-em-r-53-milhoes.ghtml"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/criptomoedas/noticia/2026/12/14/avenia-planeja-compra-da-woovi-para-integrar-pix-a-pagamentos-internacionais.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/FLp8htBf3KvG7XRRY98IPnC0RCs=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2021/I/A/Ju2b1hSnWMPlzaYyiE5w/caminhao-da-sequoia-logistica-divulgacao.jpg"
+   },
+   {
+    "tag": "Setor Bancário",
+    "titulo": "Situação do BRB e reuniões com Banco Central",
+    "resumo": "O Banco Central, Caixa e FGC se reúnem para discutir o futuro do BRB. A governadora do DF afirmou que uma solução definitiva para o banco sairá em poucos dias. O futuro ministro da Fazenda participou de reunião sobre o tema.",
+    "contexto": "A estabilidade de instituições financeiras regionais é importante para a saúde do sistema financeiro e para a economia local.",
+    "impacto": "Uma solução para o BRB pode trazer mais segurança ao mercado financeiro e à economia do Distrito Federal.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/trabuco-participou-por-videoconferencia-de-reuniao-da-fazenda-com-governadora-do-df-sobre-o-brb/"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/solucao-definitiva-para-brb-sai-em-poucos-dias-diz-governadora-do-df"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/FIBsOxnkpr_dS8Sjf0ALGAf8IeQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/5/TTkNQuQeel91kEyABrDw/55708926084-9e2bec55d2-k.jpg"
+   },
+   {
+    "tag": "Legislação e Fiscal",
+    "titulo": "Reforma tributária e planejamento empresarial",
+    "resumo": "Especialistas alertam que reforma tributária, juros elevados e mudanças trabalhistas desafiam o planejamento empresarial para 2027. O governo busca elevar a receita do Orçamento de 2027.",
+    "contexto": "A incerteza regulatória e fiscal pode impactar as decisões de investimento e o crescimento das empresas.",
+    "impacto": "Pode gerar cautela nos investimentos empresariais e exigir adaptação das estratégias de negócios.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/14/reforma-tributaria-juros-elevados-e-mudancas-trabalhistas-desafiam-planejamento-empresarial-para-2027-1.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/XGYZutzzp2fOR3vaAd6XArYA4JE=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/b/1/NWKeGFSNWsFJVIQBDFsQ/publicador-api-valor-pressworks-100-42c603cd-9c16-4dcc-a884-3a3035589755-20261214184719.jpeg-20261214184724"
+   },
+   {
+    "tag": "Mercado Imobiliário",
+    "titulo": "Possível adiamento de regras de financiamento imobiliário",
+    "resumo": "O Conselho Monetário Nacional (CMN) pode votar o adiamento em um ano das novas regras de financiamento imobiliário, previstas para entrar em vigor.",
+    "contexto": "Mudanças nas regras de financiamento imobiliário afetam o acesso ao crédito e o dinamismo do setor.",
+    "impacto": "O adiamento pode manter as condições atuais de financiamento por mais tempo, impactando o planejamento de compradores e vendedores.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/14/exclusivo-cmn-pode-votar-nesta-semana-adiamento-de-novas-regras-de-financiamento-imobiliario-dizem-fontes.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/6VqxNtrUJTk0f7zwRHpcC5ysidA=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/T/W/2BvgWyQpmVrfGVDItlnA/ai-generated-9231988-1280.avif"
+   },
+   {
+    "tag": "Luto Oficial",
+    "titulo": "Luto oficial pela morte do cacique Raoni",
+    "resumo": "O presidente Lula decretou luto oficial de três dias pela morte do cacique Raoni. A voz do líder indígena foi destacada por ultrapassar fronteiras. Raoni é lembrado por ensinar que alegria também é forma de resistência.",
+    "contexto": "O luto oficial reconhece a importância de figuras históricas e culturais para o país.",
+    "impacto": "Homenagem a uma liderança indígena de relevância nacional e internacional.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-brasil/lula-decreta-luto-oficial-de-3-dias-pela-morte-do-cacique-raoni/"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-ensinou-que-alegria-tambem-e-forma-de-resistencia-diz-professor"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/lula-decreta-luto-oficial-de-tres-dias-pela-morte-do-cacique-raoni"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Projeções Econômicas",
+    "titulo": "Projeções do Santander para Ibovespa e cenário estagflacionário",
+    "resumo": "O Santander prevê rali na bolsa até março, mas reduz projeção para o Ibovespa em 2027. Um economista-chefe do banco alerta para um 2027 com 'sabor de estagflação'.",
+    "contexto": "As projeções de instituições financeiras influenciam as expectativas dos investidores e a alocação de capital no mercado.",
+    "impacto": "Pode levar investidores a ajustar suas estratégias de alocação e a buscar ativos mais resilientes em cenários de incerteza.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/santander-2027-sera-com-sabor-estagflacao-diz-economista-chefe-veja-projecoes-para-selic-e-dolar/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/ibovespa-e-preciso-olhar-debaixo-do-capo-santander-revela-estrategia-para-aproveitar-rali-de-15-rnda/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/14/santander-preve-rali-na-bolsa-ate-marco-mas-reduz-projecao-para-ibovespa-em-2027.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/ibovespa-ibov-santander-corta-projecao-para-2027-veja-o-que-esperar/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/lIeaiXXvlxuHfPoUZE8yojt6fpk=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/3/T/YY7pjiSLAdmh2TYDizrQ/240826alinecardoso08.jpg"
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
