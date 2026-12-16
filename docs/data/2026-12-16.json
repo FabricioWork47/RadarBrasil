@@ -1,142 +1,260 @@
 {
  "data": "2026-12-16",
- "geradoEm": "16/12/2026 01:24",
+ "geradoEm": "16/12/2026 16:30",
  "modelo": "openai/gpt-4o-mini",
  "modo": "ia",
  "dia": {
   "resumo30s": [
-   "O Congresso Nacional avança em pautas econômicas e sociais, com a Câmara aprovando medidas sobre jornada de trabalho, renegociação de dívidas e benefícios tributários. O STF valida a Lei da Dosimetria e define o início da escala 5x2. Negociações políticas para o próximo governo envolvem a distribuição de ministérios entre partidos."
+   "O Congresso Nacional avança em pautas econômicas e regulatórias. A Câmara aprovou a regulamentação da negociação coletiva no setor público e o marco legal da Inteligência Artificial. O Senado discute a regulamentação econômica das big techs. O agronegócio registrou exportações recordes em novembro. O STF encerra o ano sem código de ética e com decisões sobre diplomação de políticos."
   ],
   "itens": [
    {
     "tag": "Congresso",
-    "titulo": "Câmara aprova mudanças na jornada de trabalho e renegociação de dívidas",
-    "resumo": "A Câmara dos Deputados aprovou a MP do Desenrola Brasil 3.0, incluindo MEIs na renegociação de dívidas, e o fim da escala 6x1, com a adoção do modelo 5x2. Outras propostas aprovadas incluem incentivos para reciclagem e setores como cultura, saúde e transporte aéreo.",
-    "contexto": "As aprovações legislativas buscam modernizar relações de trabalho e impulsionar setores econômicos, além de oferecer mecanismos para a renegociação de dívidas de cidadãos e microempreendedores.",
-    "impacto": "A mudança na jornada de trabalho pode gerar custos adicionais para empresas, mas tende a aumentar a satisfação dos funcionários. O Desenrola Brasil 3.0 pode aliviar o endividamento de famílias e MEIs. Incentivos fiscais podem estimular a economia.",
+    "titulo": "Câmara aprova marco legal da IA e regulamentação de negociação coletiva no setor público",
+    "resumo": "A Câmara dos Deputados aprovou o regime de urgência para o marco legal da Inteligência Artificial (IA) e o projeto que regulamenta a negociação coletiva no serviço público. O texto sobre IA cria um órgão regulador e preserva direitos autorais. A regulamentação da negociação coletiva torna obrigatória a realização de acordos.",
+    "contexto": "A aprovação de ambos os projetos em regime de urgência demonstra a prioridade dada pelo Legislativo a temas de grande impacto econômico e social.",
+    "impacto": "O marco legal da IA pode impulsionar o desenvolvimento e a adoção da tecnologia no país, ao mesmo tempo que estabelece regras para seu uso. A regulamentação da negociação coletiva pode alterar as relações de trabalho no setor público.",
     "fontes": [
      {
-      "n": "g1 Economia",
-      "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml"
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1330499-camara-aprova-regulamentacao-de-negociacao-trabalhista-e-representacao-sindical-no-setor-publico"
      },
      {
-      "n": "g1 Economia",
-      "u": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml"
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-regulamenta-negociacao-coletiva-no-servico-publico.ghtml"
      },
      {
-      "n": "g1 Economia",
-      "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml"
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-congresso/camara-aprova-regime-de-urgencia-para-marco-legal-da-ia/"
      },
      {
-      "n": "g1 Economia",
-      "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml"
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/16/por-298-a-145-votos-camara-aprova-requerimento-de-urgencia-para-projeto-de-lei-que-regulamenta-ia.ghtml"
      }
     ],
-    "imagem": "https://s2-g1.glbimg.com/J_sldLVRisaRehk4afxxC_QaycM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/s/h/EfzThiRJyyeuHRSgOBDg/trabalhador-de-vista-lateral-digitando-no-laptop.jpg"
+    "imagem": "https://s2-valor.glbimg.com/DBPTKMVcshnRf6UOr5s-wZnkOQw=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/y/d/byeCutTHWaej8ANzmkEw/img20230809125410959.jpg"
+   },
+   {
+    "tag": "Regulação de Big Techs",
+    "titulo": "Senado vota regulamentação econômica das big techs",
+    "resumo": "O Senado Federal vota a regulamentação econômica das grandes empresas de tecnologia (big techs). O projeto foca na esfera econômica, sem abordar moderação de conteúdo.",
+    "contexto": "A discussão sobre a regulamentação de big techs busca estabelecer um ambiente mais equitativo para a concorrência e definir regras para a atuação dessas empresas no mercado brasileiro.",
+    "impacto": "A regulamentação pode impactar o modelo de negócios das big techs e a forma como elas operam no Brasil, potencialmente alterando a dinâmica do mercado digital.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/16/relator-do-pl-que-regulamenta-a-atuacao-de-big-techs-sugere-que-senado-aprove-texto-da-camara.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/DHePY4cSaBIre8Ds9TrNp_zNzA4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/C/LJjgzASN6GAT7qv0yVdQ/globo-canal-4-20261117-2000-frame-88954.jpeg"
+   },
+   {
+    "tag": "Agronegócio",
+    "titulo": "Agronegócio registra exportações recordes em novembro",
+    "resumo": "O setor do agronegócio registrou um novembro recorde em exportações, com US$ 15,4 bilhões. As vendas cresceram 16,3% em relação ao mesmo mês do ano anterior, com destaque para farelo de soja, milho, sorgo e celulose.",
+    "contexto": "O desempenho recorde do agronegócio reflete a força do setor na balança comercial brasileira e sua capacidade de atender à demanda internacional.",
+    "impacto": "O resultado positivo contribui para o superávit da balança comercial e pode fortalecer a posição do Brasil como um dos principais fornecedores globais de commodities agrícolas.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/importador-europeu-de-soja-do-brasil-deveria-remunerar-custos-da-eudr-diz-presidente-da-abiove/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-agro/agro-tem-novembro-recorde-com-us-154-bilhoes-em-exportacoes/"
+     }
+    ],
+    "imagem": ""
    },
    {
     "tag": "Judiciário",
-    "titulo": "STF valida Lei da Dosimetria e consolida fim da escala 6x1",
-    "resumo": "O Supremo Tribunal Federal (STF) formou maioria para manter o início da escala 5x2 a partir desta quarta-feira, validando o fim da jornada 6x1. A Corte também validou a Lei da Dosimetria, que reduz a pena de condenados por tentativa de golpe.",
-    "contexto": "As decisões do STF impactam diretamente a legislação trabalhista e penal, com a Lei da Dosimetria beneficiando notórios condenados e a mudança na jornada de trabalho alterando a rotina de milhões de trabalhadores.",
-    "impacto": "A consolidação do fim da escala 6x1 pode gerar custos e adaptações para empresas. A validação da Lei da Dosimetria pode ter implicações na execução penal.",
+    "titulo": "STF encerra ano sem código de ética e com decisões sobre diplomação",
+    "resumo": "O Supremo Tribunal Federal (STF) deve encerrar o ano sem um código de ética finalizado. O ministro Luiz Fux suspendeu decisão que impedia a diplomação de Deltan Dallagnol como senador. O STF também validou a Lei da Dosimetria, abrindo caminho para reduções de pena.",
+    "contexto": "As decisões do STF impactam a esfera jurídica e política, com implicações para a conduta de magistrados e a aplicação de penas.",
+    "impacto": "A ausência de um código de ética pode gerar incertezas sobre a conduta dos ministros. A suspensão da decisão sobre Dallagnol tem implicações eleitorais e políticas. A validação da Lei da Dosimetria afeta o sistema de justiça criminal.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/16/stf-deve-encerrar-ano-sem-cdigo-de-tica-articulaes-de-fachin-avanaro-para-2027.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/fachin-recebe-alta-apos-passar-noite-internado-em-hospital-de-brasilia/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/stf-fux-suspende-decisao-de-dino-e-restabelece-diplomacao-de-deltan-dallagnol/"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/fachin-recebe-alta-apos-noite-em-hospital-e-preside-sessao-do-stf"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/xkKSYtQWxxn3GfFL7ohWCHO0r2U=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/K/v/KAhAKQSp28TBnvpbx37w/foto13pol-121-fachin-a12.jpg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Ouro fecha em queda com dólar forte e perspectiva de alta de juros nos EUA",
+    "resumo": "O preço do ouro fechou em queda de 2%, pressionado pela valorização do dólar e pela perspectiva de alta dos juros nos Estados Unidos. A alta da moeda norte-americana encarece o metal.",
+    "contexto": "Fatores macroeconômicos globais, como a política monetária dos EUA e a força do dólar, influenciam diretamente o desempenho de commodities como o ouro.",
+    "impacto": "A queda do ouro pode indicar um movimento de aversão ao risco ou busca por ativos mais rentáveis. A valorização do dólar pode encarecer importações e pressionar a inflação no Brasil.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/ouro-fecha-em-queda-de-2-com-dolar-forte-e-perspectiva-de-alta-dos-juros-nos-eua-davs/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/16/ouro-despenca-pressionado-pela-alta-do-dolar-e-perspectiva-de-juros-mais-restritivos.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/ZNiHP8R71ib36SY6qmwGHQyHJ-o=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/V/R/rOtCQOTpWbq6c7Ru0ZBQ/391286920.jpg"
+   },
+   {
+    "tag": "Emprego",
+    "titulo": "Brasil criou 5,6 milhões de empregos com carteira desde 2023",
+    "resumo": "O Brasil registrou um saldo positivo de 5,665 milhões de empregos com carteira assinada entre janeiro de 2023 e outubro de 2026. O ministro do Trabalho critica a resistência empresarial à redução da jornada.",
+    "contexto": "O saldo positivo de empregos é um indicador importante da atividade econômica do país. A discussão sobre a jornada de trabalho reflete debates sobre produtividade e bem-estar dos trabalhadores.",
+    "impacto": "A criação de empregos pode impulsionar o consumo e a atividade econômica. A resistência empresarial à redução da jornada pode prolongar o debate sobre novas leis trabalhistas.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Servidores Públicos",
+    "titulo": "Câmara aprova reajuste para servidores da Casa e da Defensoria Pública da União",
+    "resumo": "A Câmara dos Deputados aprovou um reajuste salarial para servidores da própria Casa e da Defensoria Pública da União. A regulamentação da negociação coletiva no setor público também foi aprovada.",
+    "contexto": "As aprovações de reajustes e a regulamentação da negociação coletiva impactam diretamente o orçamento público e as relações de trabalho no serviço público.",
+    "impacto": "O reajuste pode gerar impacto fiscal, enquanto a regulamentação da negociação coletiva pode fortalecer a representação sindical no setor público.",
+    "fontes": [
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1330499-camara-aprova-regulamentacao-de-negociacao-trabalhista-e-representacao-sindical-no-setor-publico"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/16/cmara-aprova-reajuste-para-servidores-da-casa-e-da-defensoria-pblica-da-unio.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-regulamenta-negociacao-coletiva-no-servico-publico.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/KZcPGya22pgd8I2-MNls4ekBW2w=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/y/W/PsInAmRYevsXoA9Oyg7A/raf1109.jpg"
+   },
+   {
+    "tag": "Energia",
+    "titulo": "Brasil e Paraguai discutem tarifa de energia de Itaipu",
+    "resumo": "Ministros do Brasil e Paraguai se reuniram para discutir a tarifa de energia da usina hidrelétrica de Itaipu. O governador do Rio de Janeiro alerta para a queda do preço do petróleo em 2027.",
+    "contexto": "A discussão sobre a tarifa de Itaipu é crucial para a relação bilateral e para a matriz energética brasileira. A projeção de queda no preço do petróleo afeta a economia do Rio de Janeiro.",
+    "impacto": "A definição da tarifa de Itaipu pode impactar os custos de energia no Brasil. A preparação para a queda do preço do petróleo pode exigir ajustes na política econômica do Rio de Janeiro.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/16/ministros-do-brasil-e-paraguai-se-renem-para-discutir-tarifa-de-energia-de-itaipu.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/16/rio-deve-se-preparar-para-queda-do-preo-do-petrleo-em-2027-diz-governador.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/S6CSQqol9J1bUuhOrzbeZoqJvfA=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/5/x/4u2vChSnGWNAuwT5poNQ/234156876.jpg"
+   },
+   {
+    "tag": "Tecnologia e IA",
+    "titulo": "IA ganha voz em português e especialistas alertam sobre ansiedade com a tecnologia",
+    "resumo": "A Meta lançou o agente de IA Muse com voz em português no Brasil. Pesquisas indicam que a ansiedade em relação à IA evoluiu de preocupações com demissões para medos existenciais. O Prêmio Jovem Cientista reconhece pesquisas que usam IA em prol da sociedade.",
+    "contexto": "O avanço da IA e sua integração em diversas áreas geram tanto oportunidades quanto preocupações sobre seu impacto social e existencial.",
+    "impacto": "A popularização de agentes de IA em português pode facilitar o acesso à tecnologia. A discussão sobre os medos existenciais relacionados à IA pode moldar o desenvolvimento futuro da área.",
     "fontes": [
      {
       "n": "g1 Economia",
-      "u": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml"
+      "u": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/tecnologia/noticia/2026/12/16/premio-jovem-cientista-2026.ghtml"
      },
      {
       "n": "Valor Econômico",
-      "u": "https://valor.globo.com/politica/noticia/2026/12/15/stf-valida-lei-da-dosimetria-que-reduz-pena-de-condenados-por-tentativa-de-golpe.ghtml"
+      "u": "https://valor.globo.com/inovacao/noticia/2026/12/16/governo-trump-afirma-que-a-ia-ate-o-momento-esta-mudando-empregos-e-nao-os-eliminando-segundo-levantamento.ghtml"
      },
      {
       "n": "Valor Econômico",
-      "u": "https://valor.globo.com/legislacao/noticia/2026/12/15/mendonca-vota-por-adiamento-mas-maioria-no-stf-decide-que-fim-da-escala-6x1-comeca-a-valer-nesta-quarta-feira.ghtml"
-     },
-     {
-      "n": "Valor Econômico",
-      "u": "https://valor.globo.com/politica/noticia/2026/12/15/fachin-diverge-e-vota-para-derrubar-regra-sobre-progresso-de-regime-da-lei-da-dosimetria.ghtml"
+      "u": "https://valor.globo.com/inovacao/noticia/2026/12/16/ansiedade-em-relacao-a-ia-passa-de-preocupacoes-com-demissoes-para-medos-existenciais.ghtml"
      }
     ],
-    "imagem": "https://s2-g1.glbimg.com/U2i-ZGXggppSv5B8OR_2ActFtHg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/U/PrTEmEQ4S6UoFPcBevZQ/palacio-tangara-hero-image.jpg"
+    "imagem": "https://s2-g1.glbimg.com/vXRZ0NREepTLmp4heQWVFUpqOA4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/b/EYYzBaTKCU1uEADyyBTg/image.jpg"
    },
    {
-    "tag": "Política",
-    "titulo": "Partidos negociam ministérios e articulação política para o governo",
-    "resumo": "O Republicanos negocia a manutenção de Portos e Aeroportos e indica Murilo Galdino para o Ministério da Pesca. O MDB articula indicações para a Secretaria de Relações Institucionais e liderança governista. A definição depende de conversas com o presidente Lula.",
-    "contexto": "As negociações refletem a busca por alinhamento político e a distribuição de cargos no governo, visando a governabilidade e a base de apoio no Congresso.",
-    "impacto": "A composição ministerial pode influenciar a condução de políticas públicas e a relação entre o Executivo e o Legislativo.",
+    "tag": "Fundo Partidário",
+    "titulo": "Câmara rejeita urgência para facilitar aumento do Fundo Partidário",
+    "resumo": "A Câmara dos Deputados rejeitou a urgência para um projeto que facilitaria o aumento do Fundo Partidário. A proposta visava transferir recursos do Orçamento da Justiça Eleitoral para o do Executivo.",
+    "contexto": "A discussão sobre o Fundo Partidário envolve o financiamento de partidos políticos e a alocação de recursos públicos.",
+    "impacto": "A rejeição da urgência pode adiar ou inviabilizar a proposta de aumento do Fundo Partidário, mantendo o status quo atual.",
     "fontes": [
      {
       "n": "Poder360",
-      "u": "https://www.poder360.com.br/poder-governo/republicanos-indica-murilo-galdino-para-ministerio-da-pesca/"
-     },
-     {
-      "n": "Poder360",
-      "u": "https://www.poder360.com.br/poder-governo/mdb-negocia-articulacao-de-lula-no-governo-e-no-congresso/"
-     },
-     {
-      "n": "Valor Econômico",
-      "u": "https://valor.globo.com/politica/noticia/2026/12/16/marcos-pereira-deve-rejeitar-convite-para-ministrio-republicanos-insistir-em-anderson-pomini.ghtml"
-     },
-     {
-      "n": "Poder360",
-      "u": "https://www.poder360.com.br/poder-governo/lula-negocia-portos-e-pesca-com-o-republicanos-para-2027/"
-     }
-    ],
-    "imagem": "https://s2-valor.glbimg.com/cJfdl9bJQYpzMa2WVfjVqLUMK3k=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2024/b/T/u8maYSSmik3jkEj7SY8A/060623portosantos024.jpg"
-   },
-   {
-    "tag": "Economia",
-    "titulo": "Regulamentação de criptoativos e mercado de capitais avança no Senado",
-    "resumo": "O Senado aprovou a regulamentação do mercado de criptoativos, com foco na separação de patrimônios de exchanges e clientes, e a fiscalização do mercado de capitais por BC, CVM e CMN. Também foi aprovado um projeto que amplia sanções a bancos por discriminação.",
-    "contexto": "As medidas visam aumentar a segurança e a transparência nos mercados financeiro e de criptoativos, além de coibir práticas discriminatórias no setor bancário.",
-    "impacto": "A regulamentação de criptoativos pode atrair mais investidores e trazer segurança jurídica. A fiscalização do mercado de capitais tende a proteger investidores. Sanções a bancos podem aumentar a conformidade.",
-    "fontes": [
-     {
-      "n": "Valor Econômico",
-      "u": "https://valor.globo.com/expressao-de-opiniao/99food/noticia/2026/12/16/plataformas-de-delivery-clausulas-de-exclusividade-e-os-limites-da-justica-comum.ghtml"
-     },
-     {
-      "n": "Valor Econômico",
-      "u": "https://valor.globo.com/financas/noticia/2026/12/15/aps-cpi-senado-aprova-regulamentao-do-mercado-de-criptoativos-e-combate-lavagem.ghtml"
-     },
-     {
-      "n": "Valor Econômico",
-      "u": "https://valor.globo.com/financas/noticia/2026/12/15/senado-aprova-pl-que-define-papel-de-bc-cvm-e-cmn-na-fiscalizao-do-mercado-de-capitais.ghtml"
-     },
-     {
-      "n": "Valor Econômico",
-      "u": "https://valor.globo.com/financas/noticia/2026/12/15/senado-aprova-pl-que-aplica-sanes-administrativas-a-bancos-por-discriminao-contra-pessoas-politicamente-expostas.ghtml"
-     }
-    ],
-    "imagem": "https://s2-valor.glbimg.com/Hl6gdLkYpZ8CjWxWhP12xhnWE0g=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/h/p/dohDxkSimXtIaTdhMMJg/foto-envato-elements-2.jpg"
-   },
-   {
-    "tag": "Política Externa",
-    "titulo": "Brasil não assina documento final do G20 e Lula critica Trump",
-    "resumo": "O Brasil não assinou a declaração final do G20 divulgada pelos Estados Unidos. O presidente Lula criticou Donald Trump por dar 'guarida a milicianos que perderam eleições no Brasil' e afirmou que não há antagonismo com o ex-presidente.",
-    "contexto": "A ausência da assinatura brasileira e as declarações de Lula indicam divergências em relação a temas abordados na cúpula e a postura de alguns líderes.",
-    "impacto": "A posição do Brasil no G20 pode influenciar a percepção internacional sobre a política externa do país e suas relações diplomáticas.",
-    "fontes": [
-     {
-      "n": "Poder360",
-      "u": "https://www.poder360.com.br/poder-integras/leia-a-integra-da-declaracao-do-g20-nos-estados-unidos/"
-     },
-     {
-      "n": "Valor Econômico",
-      "u": "https://valor.globo.com/brasil/noticia/2026/12/15/lula-diz-que-no-falou-com-trump-no-g20-mas-que-no-o-ignorou-e-no-h-antagonismo.ghtml"
+      "u": "https://www.poder360.com.br/poder-congresso/camara-rejeita-urgencia-para-facilitar-aumento-do-fundo-partidario/"
      },
      {
       "n": "g1 Política",
-      "u": "https://g1.globo.com/politica/noticia/2026/12/15/nao-uso-black-tie-brincou-lula-ao-justificar-ausencia-em-jantar-oferecido-por-trump.ghtml"
-     },
-     {
-      "n": "g1 Política",
-      "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml"
+      "u": "https://g1.globo.com/politica/noticia/2026/12/16/camara-rejeita-urgencia-para-projeto-que-abre-caminho-para-turbinar-fundo-partidario.ghtml"
      }
     ],
-    "imagem": "https://s2-valor.glbimg.com/UHtOYZklCxcK7dIObZMJwRe9CiM=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/W/B/XMQ8upTFCBZ3j9u0d5GQ/55710112376-a2f88ce8d2-k.jpg"
+    "imagem": "https://s2-g1.glbimg.com/9Vi8LEyNc02o6xOl8ZIA3oDr4OA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/P/I/MtVOiVTlGpdVAlCMidCw/45734985075-f30a90631e-o.jpg"
+   },
+   {
+    "tag": "Saúde",
+    "titulo": "Especialistas apontam dependência externa na produção de vacinas e Anvisa suspende insumos",
+    "resumo": "Especialistas alertam para a dependência externa do Brasil na produção de vacinas. A Anvisa suspendeu por 270 dias a importação de insumos usados em canetas emagrecedoras manipuladas.",
+    "contexto": "A segurança sanitária e a autonomia na produção de insumos médicos são temas relevantes para a saúde pública.",
+    "impacto": "A dependência externa na produção de vacinas pode comprometer o abastecimento em crises. A suspensão de insumos para canetas emagrecedoras visa proteger a saúde pública.",
+    "fontes": [
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/materias/2026/12/16/especialistas-apontam-dependencia-externa-na-producao-de-vacinas-no-brasil"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/empresas/noticia/2026/12/16/anvisa-suspende-por-270-dias-importacao-de-insumos-usados-em-canetas-emagrecedoras-manipuladas.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/bOxSsvxJBi_aMFFNRQQsB1nofp8=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/K/S/Q31ay1QG2Be6F3eRBL3g/anvisa-aprova-cinco-novas-canetas-de-glp-1.webp"
+   },
+   {
+    "tag": "Infraestrutura e Transporte",
+    "titulo": "Projeto restringe participação de menores em conteúdos remunerados e regras para drones avançam",
+    "resumo": "Um projeto aprovado no Senado exige autorização judicial para a participação de menores em conteúdos remunerados na internet. Outro projeto estabelece regras para o uso de drones no país.",
+    "contexto": "As propostas buscam regulamentar o ambiente digital e o uso de novas tecnologias, com foco na proteção de menores e na segurança.",
+    "impacto": "As novas regras podem impactar a forma como menores são expostos a conteúdos online remunerados e como drones são utilizados no Brasil.",
+    "fontes": [
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-restringe-participacao-de-menores-em-conteudos-remunerados-na-internet"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/vai-a-ci-projeto-com-regras-para-o-uso-de-drones"
+     }
+    ],
+    "imagem": ""
    }
   ],
   "ia": true
