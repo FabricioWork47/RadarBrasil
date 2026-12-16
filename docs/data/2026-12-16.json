@@ -1,0 +1,145 @@
+{
+ "data": "2026-12-16",
+ "geradoEm": "16/12/2026 01:24",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O Congresso Nacional avança em pautas econômicas e sociais, com a Câmara aprovando medidas sobre jornada de trabalho, renegociação de dívidas e benefícios tributários. O STF valida a Lei da Dosimetria e define o início da escala 5x2. Negociações políticas para o próximo governo envolvem a distribuição de ministérios entre partidos."
+  ],
+  "itens": [
+   {
+    "tag": "Congresso",
+    "titulo": "Câmara aprova mudanças na jornada de trabalho e renegociação de dívidas",
+    "resumo": "A Câmara dos Deputados aprovou a MP do Desenrola Brasil 3.0, incluindo MEIs na renegociação de dívidas, e o fim da escala 6x1, com a adoção do modelo 5x2. Outras propostas aprovadas incluem incentivos para reciclagem e setores como cultura, saúde e transporte aéreo.",
+    "contexto": "As aprovações legislativas buscam modernizar relações de trabalho e impulsionar setores econômicos, além de oferecer mecanismos para a renegociação de dívidas de cidadãos e microempreendedores.",
+    "impacto": "A mudança na jornada de trabalho pode gerar custos adicionais para empresas, mas tende a aumentar a satisfação dos funcionários. O Desenrola Brasil 3.0 pode aliviar o endividamento de famílias e MEIs. Incentivos fiscais podem estimular a economia.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/J_sldLVRisaRehk4afxxC_QaycM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/s/h/EfzThiRJyyeuHRSgOBDg/trabalhador-de-vista-lateral-digitando-no-laptop.jpg"
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "STF valida Lei da Dosimetria e consolida fim da escala 6x1",
+    "resumo": "O Supremo Tribunal Federal (STF) formou maioria para manter o início da escala 5x2 a partir desta quarta-feira, validando o fim da jornada 6x1. A Corte também validou a Lei da Dosimetria, que reduz a pena de condenados por tentativa de golpe.",
+    "contexto": "As decisões do STF impactam diretamente a legislação trabalhista e penal, com a Lei da Dosimetria beneficiando notórios condenados e a mudança na jornada de trabalho alterando a rotina de milhões de trabalhadores.",
+    "impacto": "A consolidação do fim da escala 6x1 pode gerar custos e adaptações para empresas. A validação da Lei da Dosimetria pode ter implicações na execução penal.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/15/stf-valida-lei-da-dosimetria-que-reduz-pena-de-condenados-por-tentativa-de-golpe.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/legislacao/noticia/2026/12/15/mendonca-vota-por-adiamento-mas-maioria-no-stf-decide-que-fim-da-escala-6x1-comeca-a-valer-nesta-quarta-feira.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/15/fachin-diverge-e-vota-para-derrubar-regra-sobre-progresso-de-regime-da-lei-da-dosimetria.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/U2i-ZGXggppSv5B8OR_2ActFtHg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/U/PrTEmEQ4S6UoFPcBevZQ/palacio-tangara-hero-image.jpg"
+   },
+   {
+    "tag": "Política",
+    "titulo": "Partidos negociam ministérios e articulação política para o governo",
+    "resumo": "O Republicanos negocia a manutenção de Portos e Aeroportos e indica Murilo Galdino para o Ministério da Pesca. O MDB articula indicações para a Secretaria de Relações Institucionais e liderança governista. A definição depende de conversas com o presidente Lula.",
+    "contexto": "As negociações refletem a busca por alinhamento político e a distribuição de cargos no governo, visando a governabilidade e a base de apoio no Congresso.",
+    "impacto": "A composição ministerial pode influenciar a condução de políticas públicas e a relação entre o Executivo e o Legislativo.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/republicanos-indica-murilo-galdino-para-ministerio-da-pesca/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/mdb-negocia-articulacao-de-lula-no-governo-e-no-congresso/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/16/marcos-pereira-deve-rejeitar-convite-para-ministrio-republicanos-insistir-em-anderson-pomini.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/lula-negocia-portos-e-pesca-com-o-republicanos-para-2027/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/cJfdl9bJQYpzMa2WVfjVqLUMK3k=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2024/b/T/u8maYSSmik3jkEj7SY8A/060623portosantos024.jpg"
+   },
+   {
+    "tag": "Economia",
+    "titulo": "Regulamentação de criptoativos e mercado de capitais avança no Senado",
+    "resumo": "O Senado aprovou a regulamentação do mercado de criptoativos, com foco na separação de patrimônios de exchanges e clientes, e a fiscalização do mercado de capitais por BC, CVM e CMN. Também foi aprovado um projeto que amplia sanções a bancos por discriminação.",
+    "contexto": "As medidas visam aumentar a segurança e a transparência nos mercados financeiro e de criptoativos, além de coibir práticas discriminatórias no setor bancário.",
+    "impacto": "A regulamentação de criptoativos pode atrair mais investidores e trazer segurança jurídica. A fiscalização do mercado de capitais tende a proteger investidores. Sanções a bancos podem aumentar a conformidade.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/expressao-de-opiniao/99food/noticia/2026/12/16/plataformas-de-delivery-clausulas-de-exclusividade-e-os-limites-da-justica-comum.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/15/aps-cpi-senado-aprova-regulamentao-do-mercado-de-criptoativos-e-combate-lavagem.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/15/senado-aprova-pl-que-define-papel-de-bc-cvm-e-cmn-na-fiscalizao-do-mercado-de-capitais.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/15/senado-aprova-pl-que-aplica-sanes-administrativas-a-bancos-por-discriminao-contra-pessoas-politicamente-expostas.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/Hl6gdLkYpZ8CjWxWhP12xhnWE0g=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/h/p/dohDxkSimXtIaTdhMMJg/foto-envato-elements-2.jpg"
+   },
+   {
+    "tag": "Política Externa",
+    "titulo": "Brasil não assina documento final do G20 e Lula critica Trump",
+    "resumo": "O Brasil não assinou a declaração final do G20 divulgada pelos Estados Unidos. O presidente Lula criticou Donald Trump por dar 'guarida a milicianos que perderam eleições no Brasil' e afirmou que não há antagonismo com o ex-presidente.",
+    "contexto": "A ausência da assinatura brasileira e as declarações de Lula indicam divergências em relação a temas abordados na cúpula e a postura de alguns líderes.",
+    "impacto": "A posição do Brasil no G20 pode influenciar a percepção internacional sobre a política externa do país e suas relações diplomáticas.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-integras/leia-a-integra-da-declaracao-do-g20-nos-estados-unidos/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/15/lula-diz-que-no-falou-com-trump-no-g20-mas-que-no-o-ignorou-e-no-h-antagonismo.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/15/nao-uso-black-tie-brincou-lula-ao-justificar-ausencia-em-jantar-oferecido-por-trump.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/UHtOYZklCxcK7dIObZMJwRe9CiM=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/W/B/XMQ8upTFCBZ3j9u0d5GQ/55710112376-a2f88ce8d2-k.jpg"
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
