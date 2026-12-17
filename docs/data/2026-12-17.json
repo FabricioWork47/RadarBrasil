@@ -1,0 +1,254 @@
+{
+ "data": "2026-12-17",
+ "geradoEm": "17/12/2026 12:52",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O Ministro da Fazenda, Dario Durigan, avalia sua gestão, reconhecendo a demora em cortes de gastos e estimando um déficit fiscal para 2026.",
+   "Projeções indicam risco de estagflação em 2027, com aumento da chance de queda do PIB e inflação acima da meta, pressionando a taxa Selic.",
+   "O governo Lula anuncia medidas anticíclicas e confirma a permanência de Alexandre Padilha como Ministro da Saúde, além da nomeação de Márcio Elias Rosa para Defesa.",
+   "O Ibovespa retoma os 165 mil pontos, impulsionado por bolsas americanas em alta, enquanto o Banco Central Europeu eleva juros para conter a inflação."
+  ],
+  "itens": [
+   {
+    "tag": "Fiscal",
+    "titulo": "Ministro da Fazenda avalia gestão e prevê déficit para 2026",
+    "resumo": "O Ministro da Fazenda, Dario Durigan, encerra sua gestão sem dívidas com setores, mas admite que o governo demorou a cortar gastos. Ele estima que o governo fechará 2026 com um déficit fiscal de até R$ 60 bilhões.",
+    "contexto": "A declaração do ministro ocorre em um momento de discussões sobre o ajuste fiscal e a necessidade de controle das contas públicas.",
+    "impacto": "A estimativa de déficit pode pressionar o cumprimento de metas fiscais e influenciar futuras decisões de política econômica.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/saio-daqui-sem-dever-nada-para-nenhum-setor-diz-durigan/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/durigan-diz-que-governo-demorou-a-cortar-gastos/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/5e96bLmBsoT1_0BeLqTaA2Chjgc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/0/4XKhKcTx2JZVBBdyP6HA/55696056288-5765fb384d-k.jpg"
+   },
+   {
+    "tag": "Juros e inflação",
+    "titulo": "Risco de estagflação em 2027 e pressão sobre a Selic",
+    "resumo": "Um estudo aponta para um risco de 33% de queda do PIB em 2027 e 43% de chance de inflação acima do teto da meta, pressionando a taxa Selic. Um terço dos participantes do Questionário Pré-Copom também vê risco de contração econômica no mesmo ano.",
+    "contexto": "As projeções refletem incertezas sobre o cenário macroeconômico futuro, com economistas divergindo sobre o momento de queda da Selic.",
+    "impacto": "O cenário de estagflação pode afetar o poder de compra da população e a rentabilidade de investimentos. A pressão sobre a Selic pode adiar cortes na taxa de juros.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/economia/estagflacao-risco-queda-pib-2027-sondagem-bc/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/magalu-mglu3-xp-preve-lucro-maior-nos-proximos-anos-mas-mantem-avaliacao-neutra/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/17/um-terco-dos-participantes-do-questionario-pre-copom-do-bc-ve-risco-de-contracao-da-economia-em-2027.ghtml"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/jCBnP-x39iLpJssVp_deBoD80Ic=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/P/R/pbOc3wQ0K2KiXMJ3itxA/437607248.jpg"
+   },
+   {
+    "tag": "Política Econômica",
+    "titulo": "Governo Lula anuncia medidas anticíclicas e mudanças ministeriais",
+    "resumo": "O líder do PT afirma que Lula adotará medidas anticíclicas contra a recessão, citando investimentos da Petrobras e do BNDES. Alexandre Padilha permanecerá como Ministro da Saúde, e Márcio Fernando Elias Rosa foi convidado para Ministro da Defesa.",
+    "contexto": "As nomeações e anúncios indicam a continuidade de políticas e a formação da nova estrutura ministerial para o próximo mandato.",
+    "impacto": "A continuidade de Padilha na Saúde pode sinalizar estabilidade na área. A nomeação de Rosa para Defesa foi bem recebida pelas Forças Armadas.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-congresso/lider-do-pt-diz-que-lula-vai-adotar-medidas-anticiclicas-contra-recessao/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-saude/lula-sanciona-lei-que-torna-forca-nacional-do-sus-permanente/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/lula-confirma-alexandre-padilha-como-ministro-da-saude/"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-que-permanecera-no-cargo-no-proximo-mandato.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/Wg2S9bFs4DR4vbcbh1GqxNCDFBo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/S/P16JBFTVSRUoBEMIXHAQ/55271835108-5f102b4000-k.jpg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Ibovespa retoma 165 mil pontos em dia positivo para ativos brasileiros",
+    "resumo": "O Ibovespa avançou e retomou os 165 mil pontos, acompanhando o desempenho positivo das bolsas americanas. A valorização do real pode estar ligada à liquidação financeira da primeira emissão brasileira de 'panda bonds'.",
+    "contexto": "O desempenho do mercado acionário reflete um otimismo pontual, influenciado por fatores externos e pela performance da moeda nacional.",
+    "impacto": "A alta do Ibovespa pode atrair investidores, enquanto a valorização do real pode impactar exportadores e importadores.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/intraday/post/2026/12/panda-bonds-podem-estar-por-tras-da-valorizacao-do-real.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/17/ibovespa-avanca-em-sessao-positiva-para-ativos-brasileiros.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/gyJgHltS2K5t1iruMbGeTGt1m38=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/O/M/ffvayySQ6HVVg7hdGALg/8243f33906ee42c3b46005445393eae1-0-330c6dd5477c4a4794ef9e61d6c383b5.jpg"
+   },
+   {
+    "tag": "Juros e inflação",
+    "titulo": "Banco Central Europeu eleva juros e revisa projeções de inflação",
+    "resumo": "O Banco Central Europeu (BCE) elevou suas taxas de juros em 0,25 ponto percentual, levando a taxa de referência a 2,75% ao ano. A autoridade monetária revisou para cima as projeções de inflação para 2027.",
+    "contexto": "A decisão do BCE visa conter as pressões inflacionárias na zona do euro, retomando o ciclo de aperto monetário.",
+    "impacto": "A elevação dos juros na Europa pode influenciar as decisões de política monetária em outros países e impactar o fluxo de capitais globais.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-internacional/banco-central-europeu-eleva-juros-da-zona-do-euro-para-275/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/17/bce-sobe-juros-em-025-ponto-percentual-e-leva-taxa-de-referncia-a-275-pontos-percentuais-ao-ano.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/bce-eleva-juros-em-25-pontos-base-e-retoma-ciclo-de-aperto-diante-de-pressoes-inflacionarias-jcav/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/6RquZvY8hjkD5S-uNFXOAiRfUCk=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/O/d/nMAxc1TMS7sjb1uqAhgw/431262731.jpg"
+   },
+   {
+    "tag": "Congresso",
+    "titulo": "Senado aprova adiamento de impostos agropecuários e debate regulação de streaming",
+    "resumo": "O Senado aprovou projeto que permite adiar a cobrança do IBS e CBS sobre produtos agropecuários. Em outra frente, um projeto de regulação do streaming foi aprovado, mas criticado por diretores do setor.",
+    "contexto": "As decisões do Senado demonstram ações em diferentes frentes, buscando atender demandas do setor produtivo e regular novas mídias.",
+    "impacto": "O adiamento de impostos pode aliviar o caixa do setor agropecuário. A regulação do streaming pode gerar novas obrigações para as plataformas.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-midia/walter-salles-critica-projeto-de-regulacao-do-streaming-aprovado-no-senado/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/senado-aprova-projeto-que-permite-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "STF forma maioria para barrar 'pautas-bomba' e revisa penas de condenados pelo 8 de janeiro",
+    "resumo": "O Supremo Tribunal Federal (STF) formou maioria para aprovar uma súmula vinculante que visa combater as chamadas 'pautas-bomba' no Congresso. O ministro Alexandre de Moraes iniciou a revisão de penas de condenados pelos atos de 8 de janeiro.",
+    "contexto": "As decisões do STF buscam dar mais segurança jurídica e estabilidade ao processo legislativo e ao julgamento de casos de grande repercussão.",
+    "impacto": "A súmula vinculante pode limitar a atuação do Congresso em certas matérias. A revisão de penas pode gerar mudanças nos desfechos de processos judiciais.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/17/apos-aval-a-lei-da-dosimetria-moraes-revisa-pena-de-37-condenados-pelo-8-de-janeiro.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/ftuiA3ybWPYHg9hYrJhltpuXkP4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/k/4D1M2LSkABtw7CEhrAEQ/luiz-silveira-stf.jpg"
+   },
+   {
+    "tag": "Fiscal",
+    "titulo": "Relatório do Orçamento prevê recorde de emendas parlamentares para 2027",
+    "resumo": "O relator do Orçamento, senador Eduardo Braga, propôs um valor recorde de R$ 68,7 bilhões em emendas parlamentares para 2027. O texto incorpora pedidos do governo para atender promessas de campanha de Lula.",
+    "contexto": "A proposta de emendas parlamentares reflete a negociação política e a alocação de recursos para atender demandas específicas de parlamentares e do governo.",
+    "impacto": "O alto volume de emendas pode impactar a flexibilidade do governo na gestão orçamentária e o cumprimento de metas fiscais.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/17/relator-incorpora-ao-orcamento-de-2027-pedidos-do-governo-para-atender-promessas-de-campanha-de-lula.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/17/relatorio-final-do-orcamento-preve-r-687-bilhoes-em-emendas-parlamentares-para-2027.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/17/relator-do-orcamento-propoe-recorde-de-r-687-bilhoes-emendas-parlamentares.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/H4Vv1k-EfvaeoULy1IhOOIZFFf8=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/z/e/jBclOyTwOj05sZBjtzUg/0401eduardobragafotodanielfagundes-6.jpg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Cosan vende fatia da Rumo, mas Fitch alerta sobre pressão no caixa",
+    "resumo": "A Cosan vendeu uma participação de 10% na Rumo por R$ 3,4 bilhões. Apesar de ser um avanço na redução do endividamento, a agência Fitch alerta que a operação não resolve a pressão sobre o caixa da empresa.",
+    "contexto": "A operação faz parte da estratégia da Cosan para melhorar sua situação financeira, mas a avaliação da Fitch indica desafios persistentes.",
+    "impacto": "A venda de ativos pode gerar recursos, mas a persistência da pressão no caixa pode afetar a capacidade de investimento e endividamento futuro da Cosan.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/cosan-csan3-venda-de-fatia-da-rumo-por-r-34-bilhoes-nao-resolve-pressao-sobre-caixa-alerta-fitch/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "XP mantém avaliação neutra para Magalu, citando cenário macroeconômico",
+    "resumo": "A XP prevê lucro maior para a Magalu nos próximos anos, mas mantém uma avaliação neutra para as ações da empresa. O cenário macroeconômico, com crescimento econômico próximo da estagnação em 2027, juros elevados e consumidores pressionados, é visto como obstáculo.",
+    "contexto": "A análise da XP reflete as dificuldades impostas pelo ambiente econômico para o varejo, mesmo com perspectivas de melhora para a empresa.",
+    "impacto": "A manutenção da avaliação neutra pode limitar o apetite dos investidores pelas ações da Magalu, apesar das projeções de lucro.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/magalu-mglu3-xp-preve-lucro-maior-nos-proximos-anos-mas-mantem-avaliacao-neutra/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Política",
+    "titulo": "Governo torna permanente a Força Nacional do SUS",
+    "resumo": "O governo sancionou a lei que torna a Força Nacional do SUS permanente. A medida garante recursos próprios e amplia a mobilização de profissionais em emergências sanitárias, desastres e crises humanitárias.",
+    "contexto": "A decisão visa fortalecer a capacidade de resposta do sistema de saúde pública em situações de crise.",
+    "impacto": "A permanência da Força Nacional do SUS pode otimizar o atendimento em emergências e melhorar a coordenação de ações em cenários de desastre.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-saude/lula-sanciona-lei-que-torna-forca-nacional-do-sus-permanente/"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/17/governo-lula-torna-permanente-a-forca-nacional-do-sus.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/gqUQ0jg_OlaI7wuxHgfbVxNkIzw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/g/XZmncNSVWX4bLPkkr5Ug/ministro-fn-sus-card-eh-ne002631-es0877-frame-0.jpeg"
+   },
+   {
+    "tag": "Política",
+    "titulo": "Senador cobra votação de MP que proíbe apostas esportivas online (bets)",
+    "resumo": "O senador Izalci Lucas cobrou a votação de uma medida provisória que proíbe o funcionamento de plataformas de apostas esportivas online.",
+    "contexto": "A discussão sobre a regulamentação das apostas esportivas online tem sido um tema em debate no Congresso.",
+    "impacto": "A aprovação da MP pode impactar o mercado de apostas esportivas no Brasil e gerar novas regras para o setor.",
+    "fontes": [
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/materias/2026/12/17/izalci-cobra-votacao-de-medida-provisoria-que-proibe-bets"
+     }
+    ],
+    "imagem": ""
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
