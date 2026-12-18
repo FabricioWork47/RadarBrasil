@@ -1,0 +1,228 @@
+{
+ "data": "2026-12-18",
+ "geradoEm": "18/12/2026 12:50",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "A arrecadação federal atingiu um recorde de R$ 253,9 bilhões em novembro, impulsionada por ganhos atípicos e crescimento real de 6,84%. Apesar disso, medidas de ajuste fiscal aprovadas em 2026 são consideradas insuficientes para estabilizar a dívida pública, que pode chegar a 109,7% do PIB em 2037. O programa Mais Médicos abriu 800 vagas, e a Raízen concluiu recuperação extrajudicial de R$ 61,4 bilhões, com planos de segregação de negócios. O Congresso aprovou o Orçamento com recorde de emendas, driblando o ajuste fiscal.",
+   "A arrecadação federal bateu recorde em novembro, mas a dívida pública segue em trajetória de alta, com projeções indicando que pode atingir 109,7% do PIB em 2037. Medidas de ajuste fiscal aprovadas em 2026 são vistas como insuficientes para conter essa elevação. O programa Mais Médicos abriu 800 vagas, e a Raízen concluiu um processo de recuperação extrajudicial. O Congresso aprovou o Orçamento com um número recorde de emendas, o que pode comprometer o ajuste fiscal."
+  ],
+  "itens": [
+   {
+    "tag": "Fiscal",
+    "titulo": "Arrecadação federal bate recorde em novembro",
+    "resumo": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025. O resultado é o maior para o mês, impulsionado por ganhos atípicos.",
+    "contexto": "O aumento da arrecadação pode indicar uma melhora temporária nas contas públicas, mas é importante analisar a sustentabilidade desses ganhos.",
+    "impacto": "Pode auxiliar no cumprimento de metas fiscais de curto prazo, mas não necessariamente resolve o problema do endividamento público a longo prazo.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/arrecadacao-federal-cresce-68-em-novembro-com-ajuda-de-ganhos-atipicos-e-marca-recorde-para-o-mes-mlem/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/PSS_88CNTENTUQF3XmaK0HguQl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/S/v8sVggTJGTe7sBArHDyQ/fachada-da-receita-federal.jpg"
+   },
+   {
+    "tag": "Fiscal",
+    "titulo": "Dívida pública em trajetória de alta",
+    "resumo": "Medidas de ajuste fiscal aprovadas em 2026 são consideradas insuficientes para estabilizar a dívida pública, que pode chegar a 109,7% do PIB em 2037. O superávit primário necessário para conter a alta na dívida é estimado.",
+    "contexto": "A persistência do endividamento público pode limitar a capacidade do governo de investir e gerar preocupação nos mercados.",
+    "impacto": "Pode levar a um aumento da percepção de risco fiscal, pressionando juros e dificultando o financiamento da dívida. A dívida pública pode chegar a 172% do PIB, segundo outra projeção.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/18/medidas-de-ajuste-aprovadas-em-2026-sao-insuficientes-para-estabilizar-divida-publica-diz-ifi.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/o-tamanho-do-desafio-de-trabuco-divida-publica-pode-chegar-a-172-do-pib-e-ajuste-fiscal-necessario-aumenta-diz-ifi-jcav/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-diz-ifi/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/dAfeTlim5mL0uft_SXwoOAo7an4=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/3/Q/RQJh2ORAiXcZjtV2T1Ig/pexels-jakub-zerdzicki-16284693.jpg"
+   },
+   {
+    "tag": "Congresso",
+    "titulo": "Congresso aprova Orçamento com recorde de emendas",
+    "resumo": "O Congresso Nacional aprovou o Orçamento Geral da União com um número recorde de emendas, driblando o ajuste fiscal. O relator criou ação para destinar R$ 40 milhões para reforma de anexo da Câmara.",
+    "contexto": "A aprovação de um grande volume de emendas pode comprometer a disciplina fiscal e a alocação eficiente de recursos públicos.",
+    "impacto": "Pode dificultar o cumprimento das metas fiscais e aumentar a pressão por gastos, em detrimento do ajuste necessário.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/18/relator-do-orcamento-criou-acao-para-permitir-que-mesa-diretora-destine-r-40-milhoes-para-reforma-de-anexo-da-camara.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/18/congresso-joga-contra-o-mesmo-ajuste-fiscal-que-aprovou.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/e7FI385Oq8JKDHbDtybR0556vxc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/j/oPTj5GQOe4hBOjGVeV1A/55649722208-e6bfae1a34-k.jpg"
+   },
+   {
+    "tag": "Empresas",
+    "titulo": "Raízen conclui recuperação extrajudicial e prepara divisão",
+    "resumo": "A Raízen anunciou a conclusão de seu processo de recuperação extrajudicial de R$ 61,4 bilhões. A companhia se concentrará na segregação societária, operacional e financeira das atividades de energia e distribuição de combustíveis.",
+    "contexto": "A recuperação extrajudicial indica a busca por reestruturação financeira para lidar com dívidas significativas.",
+    "impacto": "A segregação de negócios pode otimizar a gestão e atrair investimentos específicos para cada área, mas a estreia de novas ações teve queda.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/sGVd_ajUEsHLvLXmw2qiq00teGU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/V/6hFQlST0iVMfWZDEN3tg/raizen-1200px-v2-1773240962.jpg"
+   },
+   {
+    "tag": "Governo",
+    "titulo": "Mais Médicos abre 800 vagas",
+    "resumo": "O programa Mais Médicos abriu 800 vagas em 588 cidades, com bolsa de R$ 14.100. Há reserva para negros, quilombolas, indígenas e pessoas com deficiência.",
+    "contexto": "O programa visa ampliar o acesso à saúde em áreas remotas e desassistidas.",
+    "impacto": "Pode melhorar a cobertura de saúde em regiões com carência de profissionais, beneficiando a população local.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil/"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "Fachin anuncia estudo sobre Código de Ética no STF",
+    "resumo": "O presidente do STF, ministro Edson Fachin, admitiu um 'ano de asperezas' na Corte e anunciou um estudo sobre Código de Ética. Ministra Cármen Lúcia entregou proposta de código de conduta.",
+    "contexto": "Discussões sobre ética e a conduta de ministros têm ganhado destaque, especialmente após disputas de decisões.",
+    "impacto": "Pode levar a um aprimoramento das normas de conduta no Judiciário, buscando maior clareza e uniformidade nas decisões.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/recebi-da-ministra-carmen-lucia-estudo-preparatorio-sobre-codigo-de-etica-diz-fachin/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/18/carmen-lucia-entrega-a-fachin-proposta-de-codigo-de-conduta-a-ministros-do-stf.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/18/fachin-discurso.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/E8oAXZJdM56KittU8Nojzom0dzk=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/l/f/hA1BRDSki3xpOfjAgNzg/foto18pol-101-fachinpgr-a16.jpg"
+   },
+   {
+    "tag": "Política",
+    "titulo": "Lula sanciona isenção de impostos para catadores",
+    "resumo": "Lula sancionou projeto de lei que prevê isenção de impostos para catadores de materiais recicláveis.",
+    "contexto": "A medida busca apoiar e formalizar a atividade dos catadores, reconhecendo sua importância social e ambiental.",
+    "impacto": "Pode reduzir a carga tributária sobre esses trabalhadores e incentivar a reciclagem.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Mercado",
+    "titulo": "Bradesco lança simulador da reforma tributária",
+    "resumo": "O Bradesco lançou um simulador da reforma tributária para apoiar a gestão de Pequenas e Médias Empresas (PMEs).",
+    "contexto": "A reforma tributária gera dúvidas e a necessidade de adaptação por parte das empresas.",
+    "impacto": "Pode auxiliar as PMEs a entenderem os impactos da reforma em seus negócios e a se planejarem financeiramente.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/18/bradesco-lanca-simulador-da-reforma-tributaria-para-apoiar-gestao-de-pmes.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/yeWEVhULia6DhJaKH5qxXsfwp3g=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/u/K/qb7amSRtAKCx3xxAyEXw/pexasdaskfjaskdjls.jpg"
+   },
+   {
+    "tag": "Agronegócio",
+    "titulo": "Credores rastreiam bens no agro para recuperar dinheiro",
+    "resumo": "Censores rastreiam bens como fazendas, rebanhos e cavalos de raça para recuperar dinheiro de dívidas no setor do agronegócio.",
+    "contexto": "O endividamento no setor agropecuário tem levado a medidas mais rigorosas de cobrança.",
+    "impacto": "Pode aumentar a pressão sobre produtores endividados e afetar a liquidez no setor.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/dividas-a-galope-credores-rastreiam-ate-cavalos-de-raca-para-recuperar-dinheiro-no-agro/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Segurança",
+    "titulo": "Manchas de óleo no litoral do Nordeste",
+    "resumo": "Satélites indicaram mais duas manchas de óleo no litoral do Nordeste, próximo à costa da Paraíba. O governo investiga a origem da poluição em três estados.",
+    "contexto": "A poluição por óleo representa um risco ambiental e econômico para a região.",
+    "impacto": "Pode afetar o turismo, a pesca e a vida marinha, além de gerar custos de limpeza e remediação.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-sustentavel/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Defesa",
+    "titulo": "Brasil compra mais 16 caças Gripen",
+    "resumo": "O Brasil assinou um acordo com a Saab para a compra de mais 16 caças Gripen E, em uma operação avaliada em US$ 2,2 bilhões.",
+    "contexto": "A aquisição de novas aeronaves faz parte da modernização das Forças Armadas brasileiras.",
+    "impacto": "Pode fortalecer a capacidade de defesa do país e impulsionar a indústria aeronáutica nacional através de acordos de transferência de tecnologia.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/empresas/noticia/2026/12/18/saab-estende-acordo-com-brasil-para-mais-16-cacas-gripen-no-valor-de-us-22-bilhoes.ghtml"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/18/brasil-assina-acordo-com-a-saab-para-compra-de-mais-16-cacas-gripen-por-us-22-bilhoes.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/PQho60rXmIx4G-zGqC-laX9YDy4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/7/mGIG2MRs6iIk6HHVgQ4g/gripen-teste-quente-umido-02.avif"
+   },
+   {
+    "tag": "Economia",
+    "titulo": "Contas externas registram déficit",
+    "resumo": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado.",
+    "contexto": "O déficit em transações correntes pode indicar uma maior dependência de capital externo.",
+    "impacto": "Pode pressionar a taxa de câmbio e aumentar a vulnerabilidade externa do país.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro"
+     }
+    ],
+    "imagem": ""
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
