@@ -1,0 +1,483 @@
+{
+ "data": "2026-12-21",
+ "geradoEm": "21/12/2026 16:10",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "A reforma tributária foi adiada para março de 2027, após homologação de acordo pelo STF. O Congresso aprovou a flexibilização de emendas parlamentares e a criação de cargos para tribunais federais. A regulamentação da inteligência artificial também foi postergada para fevereiro de 2027. O governo publicou circular sobre salvaguardas bilaterais e um grupo de trabalho recomendou leilão de terminal em Santos. O Pix bateu recorde de transações."
+  ],
+  "itens": [
+   {
+    "tag": "Reforma Tributária",
+    "titulo": "Adiamento da Reforma Tributária",
+    "resumo": "O ministro Dias Toffoli, do STF, homologou acordo que adia o início da reforma tributária de 1º de janeiro para 1º de março de 2027. A decisão visa ampliar o prazo de adaptação das empresas. O STF pode julgar o acordo ainda nesta semana.",
+    "contexto": "O adiamento da reforma tributária foi motivado por um acordo entre governo e setor produtivo para conceder mais tempo para as empresas se adaptarem às novas regras. O cálculo inicial do governo favorecia a arrecadação com a entrada em vigor da reforma.",
+    "impacto": "O adiamento pode impactar a arrecadação do governo e o planejamento das empresas. A postergação para 2027 pode gerar incertezas no ambiente de negócios.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/toffoli-homologa-acordo-e-adia-para-1o-de-marco-o-inicio-da-reforma-tributaria-rmjk/"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/reforma-tributaria-entenda-o-adiamento-autorizado-por-toffoli-e-o-que-falta-decidir/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/legislacao/noticia/2026/12/21/stf-toffoli-homologa-acordo-para-adiar-implementao-da-reforma-tributria.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/JsMunkoMznK2Oj1KtAG0GJM6bJE=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/G/d/hjQi6wR6eJ0mtxQFU6nw/55715859619-0b1624356c-k.jpg"
+   },
+   {
+    "tag": "Congresso",
+    "titulo": "Aprovações no Congresso Nacional",
+    "resumo": "A Câmara dos Deputados aprovou a flexibilização na distribuição de emendas parlamentares e a criação de 48 cargos de desembargador para tribunais regionais federais. Também foi aprovada a destinação de emendas de bancada estadual a múltiplos fundos municipais de assistência social. A votação de projetos sobre Simples Nacional e criminalização da misoginia foi adiada para 2027.",
+    "contexto": "As aprovações e adiamentos refletem o andamento das pautas legislativas e a articulação política entre os diferentes setores do Congresso e do governo.",
+    "impacto": "A flexibilização das emendas pode alterar a dinâmica de alocação de recursos públicos. A criação de cargos em tribunais pode impactar a estrutura do Judiciário. O adiamento de pautas relevantes pode gerar expectativa no mercado.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/21/camara-aprova-comissao-representativa-para-o-recesso.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-congresso/motta-confirma-que-simples-nacional-e-pl-da-misoginia-ficam-para-2027/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/21/cmara-aprova-flexibilizar-distribuio-de-emendas-de-bancada.ghtml"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1331993-camara-aprova-integrantes-da-comissao-representativa-do-congresso-nacional"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/YNoWyWEyFyQx4F4FnNQGuBf21Do=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2022/B/9/eTB7TPQzu126gshDCxvQ/52567426489-5155f499b0-k.jpg"
+   },
+   {
+    "tag": "Regulamentação de IA",
+    "titulo": "Regulamentação da Inteligência Artificial Adiada",
+    "resumo": "A votação do projeto de lei que regulamenta a inteligência artificial no Brasil foi adiada para fevereiro de 2027. A decisão foi anunciada pelo presidente da Câmara dos Deputados.",
+    "contexto": "O adiamento da votação do PL da Inteligência Artificial demonstra a complexidade e as divergências em torno da regulamentação da tecnologia no país.",
+    "impacto": "O adiamento pode prolongar a incerteza regulatória para o setor de tecnologia e para o desenvolvimento de aplicações de IA no Brasil.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/votacao-de-projeto-que-regulamenta-ia-e-adiada-para-fevereiro/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/s_h74rPQywZiKkXc_lo_hcmGpHg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/2/W/ye9DjBR3eP0PGjN1BqoA/microsoftteams-image-32-.png"
+   },
+   {
+    "tag": "Infraestrutura e Comércio",
+    "titulo": "Leilão de Terminal em Santos e Salvaguardas",
+    "resumo": "Um grupo de trabalho do governo recomenda o leilão de um novo terminal em Santos com ampla concorrência. O governo também publicou circular com procedimentos para investigar o uso de salvaguardas bilaterais. Outra medida visa rever regras para elevar tarifas e limitar a entrada de produtos estrangeiros.",
+    "contexto": "As ações indicam movimentos do governo para modernizar a infraestrutura portuária e revisar políticas comerciais, buscando maior competitividade e proteção à indústria nacional.",
+    "impacto": "O leilão de novo terminal pode aumentar a eficiência logística. A revisão de salvaguardas e tarifas pode afetar o comércio exterior e a indústria nacional.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/21/grupo-de-trabalho-do-governo-recomenda-leilo-de-novo-terminal-em-santos-com-ampla-concorrncia.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/21/correo-governo-publica-circular-com-procedimentos-para-investigar-uso-de-salvaguardas-bilaterais.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/governo-revera-regras-para-elevar-tarifas-e-limitar-entrada-de-produtos-estrangeiros/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/FTaOBnpWAxtEvt8gXigjSHijwVU=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2022/Q/M/8HwgPIQryAbnQneNWylQ/port-1845350-1920.jpg"
+   },
+   {
+    "tag": "Pagamentos Instantâneos",
+    "titulo": "Pix Bate Recorde de Transações",
+    "resumo": "O Pix, sistema de transferências instantâneas do Banco Central, bateu um novo recorde, superando 331 milhões de transações em um único dia.",
+    "contexto": "O recorde de transações do Pix demonstra a consolidação e a crescente adoção do sistema de pagamentos instantâneos no Brasil.",
+    "impacto": "A alta utilização do Pix reforça a digitalização do sistema financeiro e pode impactar a demanda por outros meios de pagamento.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Governo e Ministérios",
+    "titulo": "Definições Ministeriais para o Governo Lula 4",
+    "resumo": "O presidente Lula definiu nomes para ministérios chave em seu próximo governo. Renan Filho assumirá Transportes, Jader Filho comandará Comunicações, e Isnaldo Bulhões ficará com a articulação política. O MDB terá espaço na Esplanada.",
+    "contexto": "As nomeações indicam a composição do novo governo e a articulação política com partidos aliados, como o MDB.",
+    "impacto": "As escolhas ministeriais podem sinalizar as prioridades e a linha de atuação do governo em áreas estratégicas como transportes e comunicações.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/com-mdb-na-sri-guimaraes-assumira-secretaria-no-ceara/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/lula-escolhe-jader-filho-para-comunicacoes-e-renan-filho-para-transportes/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/21/presidente-do-mdb-confirma-renan-jader-filho-e-isnaldo-bulhoes-como-ministros-no-lula-4.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-governo/renan-filho-jader-e-isnaldo-bulhoes-serao-ministros-do-lula-4/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/1VeX0AcOp5sytzqXIWMgN9Gzhgk=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2024/i/U/FJKt5iTGiEAUWFliL3VQ/foto23pol-201-baleia-a14.jpg"
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "Decisões do STF e Penas",
+    "resumo": "Ministros do STF, como Gilmar Mendes e Dias Toffoli, participam de decisões relevantes, incluindo a homologação do adiamento da reforma tributária e a análise de acordos. Alexandre de Moraes reduziu penas de condenados por atos golpistas.",
+    "contexto": "As decisões do STF refletem a atuação da Corte em temas de grande relevância política e jurídica, como a reforma tributária e a responsabilização por atos contra a democracia.",
+    "impacto": "As decisões do STF podem influenciar o cenário político e jurídico do país, com impactos na economia e na estabilidade institucional.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/toffoli-homologa-acordo-e-adia-para-1o-de-marco-o-inicio-da-reforma-tributaria-rmjk/"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/reforma-tributaria-entenda-o-adiamento-autorizado-por-toffoli-e-o-que-falta-decidir/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/legislacao/noticia/2026/12/21/stf-toffoli-homologa-acordo-para-adiar-implementao-da-reforma-tributria.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/JsMunkoMznK2Oj1KtAG0GJM6bJE=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/G/d/hjQi6wR6eJ0mtxQFU6nw/55715859619-0b1624356c-k.jpg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Bolsas e Commodities",
+    "resumo": "O Ibovespa subiu impulsionado pelo exterior, com destaque para PETR4 e VALE3. Bolsas europeias fecharam em alta com otimismo sobre IA. O ouro recuou pressionado pelo avanço nos juros dos Treasuries e dólar forte.",
+    "contexto": "O desempenho dos mercados reflete influências externas, como dados de inflação e juros nos EUA, e otimismo setorial com inteligência artificial.",
+    "impacto": "A alta das bolsas pode ser influenciada por fatores externos e desempenho de commodities. A valorização do dólar e juros nos EUA tendem a pressionar ativos de risco.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/21/ouro-recua-pressionado-pelo-avanco-nos-juros-dos-treasuries-e-dolar-forte.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/europa-21-12-26-lils/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/BZYydjbHGsTo34wbLcKaXDKvk1E=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/H/v/hHtBNWQbCWaiIMjJslkQ/363631776.jpg"
+   },
+   {
+    "tag": "Economia e Crescimento",
+    "titulo": "Perspectivas para 2027",
+    "resumo": "Especialistas avaliam que 2027 será um ano de ajustes e baixo crescimento na economia brasileira, com juros elevados e desafios fiscais. O 13º salário mínimo triplicou em reais desde 2010, mas perdeu força em dólar.",
+    "contexto": "As projeções econômicas para 2027 indicam um cenário de cautela, com desafios fiscais e juros altos, impactando o potencial de crescimento.",
+    "impacto": "O baixo crescimento e os juros elevados podem afetar o poder de compra e o investimento. A perda de força do salário mínimo em dólar pode impactar o poder de compra internacional.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/13o-do-salario-minimo-triplica-em-reais-desde-2010-mas-perde-forca-em-dolar/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/2027-sera-um-ano-de-ajustes-e-baixo-crescimento-avalia-especialista-da-gt-capital/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/21/semana-curta-tem-liquidez-baixa-fluxo-de-saida-de-fim-de-ano-e-avanco-nos-juros-com-piora-nas-projecoes-de-2027.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/Qt47uTkjKg4dprgkXePTZXmSz-w=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/G/p/eIHXH2QgObHjGnPHIwuA/445609842.jpg"
+   },
+   {
+    "tag": "Setor Público",
+    "titulo": "Ações Governamentais Diversas",
+    "resumo": "O governo sancionou lei que torna permanente a Força Nacional do SUS. Foi aprovado projeto que institui apoio ao empreendedorismo inovador na Amazônia Legal. O Senado aprovou títulos de capitais nacionais para três cidades do Ceará.",
+    "contexto": "As ações demonstram iniciativas do governo em áreas como saúde, desenvolvimento regional e homenagens a municípios.",
+    "impacto": "A Força Nacional do SUS pode reforçar a capacidade de resposta a emergências em saúde. O apoio ao empreendedorismo na Amazônia pode estimular a economia local.",
+    "fontes": [
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1331799-comissao-aprova-projeto-que-institui-apoio-ao-empreendedorismo-inovador-na-amazonia-legal"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/ce-aprova-titulos-de-capitais-nacionais-para-tres-cidades-do-ceara"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-cria-forca-nacional-do-sus-para-atuar-em-emergencias"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Legislação Específica",
+    "titulo": "Projetos de Lei Aprovados e em Andamento",
+    "resumo": "Câmara aprova projeto que exige profissional de educação física em academias e regras para associações civis de assistência mútua. Senado aprova projeto que aumenta penas para crimes cometidos com drones e fixa cota para pessoas com deficiência em publicidade do governo.",
+    "contexto": "As aprovações legislativas refletem a diversidade de temas em pauta, desde regulamentação profissional até segurança pública e inclusão.",
+    "impacto": "As novas leis podem impactar setores específicos como o de academias, o de segurança e a publicidade governamental, promovendo maior regulamentação e inclusão.",
+    "fontes": [
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1331972-camara-aprova-projeto-que-exige-profissional-de-educacao-fisica-em-academias"
+     },
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1331967-camara-aprova-regras-para-associacoes-civis-de-assistencia-mutua"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-fixa-cota-para-pessoas-com-deficiencia-em-publicidade-do-governo"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-aumenta-penas-para-crimes-cometidos-com-drones"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Indústria e Comércio Exterior",
+    "titulo": "Proteção à Indústria Nacional",
+    "resumo": "O governo reverá regras para elevar tarifas e limitar a entrada de produtos estrangeiros, com o objetivo de proteger a indústria nacional. O mecanismo em vigor desde 1995 permite aumentar o Imposto de Importação e estabelecer cotas.",
+    "contexto": "A revisão das regras de proteção à indústria nacional visa fortalecer a competitividade do setor produtivo brasileiro frente a produtos importados.",
+    "impacto": "O aumento de tarifas e a limitação de importações podem encarecer produtos estrangeiros e estimular a produção local, mas também podem gerar reações de parceiros comerciais.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/governo-revera-regras-para-elevar-tarifas-e-limitar-entrada-de-produtos-estrangeiros/"
+     }
+    ],
+    "imagem": ""
+   }
+  ],
+  "ia": true
+ },
+ "semana": {
+  "intervalo": "14/12 a 20/12/2026",
+  "resumo": [
+   "A arrecadação federal atingiu um recorde em novembro, impulsionada pelo crescimento real de 6,84%.",
+   "Apesar do recorde de arrecadação, a dívida pública segue em trajetória de alta, com medidas de ajuste fiscal consideradas insuficientes.",
+   "O Congresso aprovou o Orçamento Geral da União com um número recorde de emendas, o que pode dificultar o ajuste fiscal.",
+   "O setor do agronegócio registrou exportações recordes em novembro, totalizando US$ 15,4 bilhões.",
+   "O Ibovespa retomou os 165 mil pontos, impulsionado pelo desempenho positivo das bolsas americanas e possível valorização do real.",
+   "O risco de estagflação em 2027 é apontado por estudos, com possibilidade de queda do PIB e inflação acima da meta, pressionando a taxa Selic."
+  ],
+  "destaques": [
+   {
+    "tag": "Economia",
+    "titulo": "Arrecadação Federal Recorde em Novembro",
+    "resumo": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025.",
+    "contexto": "O resultado é o maior já registrado para o mês, indicando um desempenho positivo na coleta de impostos.",
+    "impacto": "Pode contribuir para o cumprimento de metas fiscais, mas a trajetória da dívida pública ainda é um ponto de atenção.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/arrecadacao-federal-cresce-68-em-novembro-com-ajuda-de-ganhos-atipicos-e-marca-recorde-para-o-mes-mlem/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/PSS_88CNTENTUQF3XmaK0HguQl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/S/v8sVggTJGTe7sBArHDyQ/fachada-da-receita-federal.jpg"
+   },
+   {
+    "tag": "Economia",
+    "titulo": "Dívida Pública em Trajetória de Alta",
+    "resumo": "Medidas de ajuste fiscal aprovadas em 2026 são consideradas insuficientes para estabilizar a dívida pública, que pode chegar a 109,7% do PIB.",
+    "contexto": "Apesar da arrecadação recorde, a gestão fiscal enfrenta desafios para conter o endividamento do país.",
+    "impacto": "Pode gerar pressão sobre as contas públicas e limitar a capacidade de investimento do governo no futuro.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/18/medidas-de-ajuste-aprovadas-em-2026-sao-insuficientes-para-estabilizar-divida-publica-diz-ifi.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/o-tamanho-do-desafio-de-trabuco-divida-publica-pode-chegar-a-172-do-pib-e-ajuste-fiscal-necessario-aumenta-diz-ifi-jcav/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-diz-ifi/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/dAfeTlim5mL0uft_SXwoOAo7an4=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/3/Q/RQJh2ORAiXcZjtV2T1Ig/pexels-jakub-zerdzicki-16284693.jpg"
+   },
+   {
+    "tag": "Política",
+    "titulo": "Congresso Aprova Orçamento com Recorde de Emendas",
+    "resumo": "O Congresso Nacional aprovou o Orçamento Geral da União com um número recorde de emendas, driblando o ajuste fiscal.",
+    "contexto": "A aprovação do orçamento com tantas emendas pode comprometer a disciplina fiscal e o cumprimento de metas.",
+    "impacto": "Tende a aumentar a rigidez orçamentária e dificultar a alocação de recursos de forma estratégica.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/18/relator-do-orcamento-criou-acao-para-permitir-que-mesa-diretora-destine-r-40-milhoes-para-reforma-de-anexo-da-camara.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/18/congresso-joga-contra-o-mesmo-ajuste-fiscal-que-aprovou.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/17/relator-incorpora-ao-orcamento-de-2027-pedidos-do-governo-para-atender-promessas-de-campanha-de-lula.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/17/relatorio-final-do-orcamento-preve-r-687-bilhoes-em-emendas-parlamentares-para-2027.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/e7FI385Oq8JKDHbDtybR0556vxc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/j/oPTj5GQOe4hBOjGVeV1A/55649722208-e6bfae1a34-k.jpg"
+   },
+   {
+    "tag": "Economia",
+    "titulo": "Agronegócio Registra Exportações Recordes",
+    "resumo": "O setor do agronegócio registrou um novembro recorde em exportações, com US$ 15,4 bilhões. As vendas cresceram 16,3% em relação ao mesmo mês.",
+    "contexto": "O desempenho positivo do agronegócio contribui significativamente para a balança comercial brasileira.",
+    "impacto": "Pode ajudar a mitigar o déficit nas contas externas e fortalecer a posição do Brasil no mercado internacional.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/importador-europeu-de-soja-do-brasil-deveria-remunerar-custos-da-eudr-diz-presidente-da-abiove/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-agro/agro-tem-novembro-recorde-com-us-154-bilhoes-em-exportacoes/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Ibovespa Retoma 165 Mil Pontos",
+    "resumo": "O Ibovespa avançou e retomou os 165 mil pontos, acompanhando o desempenho positivo das bolsas americanas.",
+    "contexto": "O mercado de ações brasileiro apresentou recuperação, influenciado por fatores externos e pela valorização do real.",
+    "impacto": "Pode indicar um otimismo renovado dos investidores, mas a volatilidade do cenário macroeconômico persiste.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/intraday/post/2026/12/panda-bonds-podem-estar-por-tras-da-valorizacao-do-real.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/17/ibovespa-avanca-em-sessao-positiva-para-ativos-brasileiros.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/gyJgHltS2K5t1iruMbGeTGt1m38=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/O/M/ffvayySQ6HVVg7hdGALg/8243f33906ee42c3b46005445393eae1-0-330c6dd5477c4a4794ef9e61d6c383b5.jpg"
+   },
+   {
+    "tag": "Economia",
+    "titulo": "Risco de Estagflação em 2027",
+    "resumo": "Um estudo aponta para um risco de 33% de queda do PIB em 2027 e 43% de chance de inflação acima do teto da meta, pressionando a taxa Selic.",
+    "contexto": "O cenário econômico futuro apresenta incertezas, com projeções que indicam a possibilidade de estagnação com inflação.",
+    "impacto": "Pode levar a decisões mais cautelosas do Banco Central em relação à taxa de juros e afetar o poder de compra da população.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/economia/estagflacao-risco-queda-pib-2027-sondagem-bc/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/magalu-mglu3-xp-preve-lucro-maior-nos-proximos-anos-mas-mantem-avaliacao-neutra/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/17/um-terco-dos-participantes-do-questionario-pre-copom-do-bc-ve-risco-de-contracao-da-economia-em-2027.ghtml"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/jCBnP-x39iLpJssVp_deBoD80Ic=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/P/R/pbOc3wQ0K2KiXMJ3itxA/437607248.jpg"
+   },
+   {
+    "tag": "Economia",
+    "titulo": "",
+    "resumo": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês.",
+    "contexto": "O aumento do déficit nas transações correntes indica uma saída maior de recursos do país do que a entrada.",
+    "impacto": "Pode pressionar a taxa de câmbio e afetar a confiança dos investidores estrangeiros.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Tecnologia",
+    "titulo": "Marco Legal da IA e Regulamentação de Big Techs",
+    "resumo": "A Câmara dos Deputados aprovou o regime de urgência para o marco legal da Inteligência Artificial (IA) e o Senado vota a regulamentação econômica das grandes empresas de tecnologia (big techs).",
+    "contexto": "O Brasil avança na regulamentação de tecnologias emergentes e no controle do poder econômico das gigantes da tecnologia.",
+    "impacto": "Pode moldar o desenvolvimento e a aplicação da IA no país, além de influenciar o ambiente de negócios das big techs.",
+    "fontes": [
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1330499-camara-aprova-regulamentacao-de-negociacao-trabalhista-e-representacao-sindical-no-setor-publico"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-regulamenta-negociacao-coletiva-no-servico-publico.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-congresso/camara-aprova-regime-de-urgencia-para-marco-legal-da-ia/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/16/por-298-a-145-votos-camara-aprova-requerimento-de-urgencia-para-projeto-de-lei-que-regulamenta-ia.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/DBPTKMVcshnRf6UOr5s-wZnkOQw=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/y/d/byeCutTHWaej8ANzmkEw/img20230809125410959.jpg"
+   }
+  ]
+ }
+}
