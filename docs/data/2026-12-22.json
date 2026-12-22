@@ -1,0 +1,235 @@
+{
+ "data": "2026-12-22",
+ "geradoEm": "22/12/2026 13:56",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O Ibovespa apresentou queda, influenciado pela cautela no exterior e pela performance de commodities. O dólar operou com volatilidade em meio à baixa liquidez e à espera de dados de inflação dos EUA. No cenário político, o presidente do Senado Cultural celebrou a alta visitação em seu espaço, enquanto projetos de lei sobre direitos de mulheres indígenas e dança afro-brasileira avançaram. A confiança do consumidor é vista com cautela pela FGV, apesar de sinais de melhora."
+  ],
+  "itens": [
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Ibovespa em queda com cautela externa e vendas quantitativas",
+    "resumo": "O Ibovespa recuou, pressionado pela aversão a risco no exterior e por vendas de investidores quantitativos. A queda do minério de ferro também contribuiu para o desempenho negativo do índice.",
+    "contexto": "O mercado doméstico segue atento às incertezas globais e à performance de commodities.",
+    "impacto": "Pode indicar um período de maior volatilidade para a bolsa brasileira.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/22/ibovespa-recua-pressionado-por-vale-apos-alta-na-vespera.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/ibD4P-TR79OZJ9_0vpVRsX4HOYQ=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/H/A/GtC9OUQcK2ZwD9rJUStA/gettyimages-1340690121.avif"
+   },
+   {
+    "tag": "Câmbio",
+    "titulo": "Dólar opera com volatilidade em dia de baixa liquidez",
+    "resumo": "O dólar à vista rondou a estabilidade em um dia de baixa liquidez. Agentes aguardam a divulgação de dados de inflação dos Estados Unidos e do IPCA-15.",
+    "contexto": "A menor liquidez em função das festas de fim de ano e a expectativa por indicadores econômicos influenciam o comportamento da moeda.",
+    "impacto": "A divulgação dos dados de inflação pode gerar movimentos mais expressivos no câmbio.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/22/dolar-a-vista-inicia-sessao-em-leve-alta-perto-da-estabilidade.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/t3rlMljC00yGz6rCN_aRCegBd1U=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2024/E/C/7VFX43TTGyiERtirkKZw/361507442.jpg"
+   },
+   {
+    "tag": "Confiança do Consumidor",
+    "titulo": "FGV alerta que é cedo para comemorar alta na confiança do consumidor",
+    "resumo": "A FGV considera prematuro celebrar a alta na confiança do consumidor, apontando que o segundo semestre de 2026 foi marcado por aumento no endividamento e inadimplência.",
+    "contexto": "A percepção de melhora na confiança pode não se sustentar diante de desafios econômicos persistentes.",
+    "impacto": "Pode impactar o ritmo de recuperação do consumo e da atividade econômica.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/22/e-cedo-para-comemorar-alta-na-confianca-do-consumidor-diz-fgv.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/4bqXfsCfoC7ud8nSGV_UY5O4zfk=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2019/0/c/ExPqaWTfSOrwxqcAeQkg/1558616159screenshot-1.png"
+   },
+   {
+    "tag": "Congresso",
+    "titulo": "Senado Cultural celebra alta visitação e avança em projetos",
+    "resumo": "O Senado Cultural registrou quase 1,5 mil visitantes em 10 dias de inauguração. Paralelamente, um projeto que cria o Dia Nacional da Dança Afro-Brasileira foi aprovado e segue para sanção.",
+    "contexto": "O espaço cultural do Senado busca aproximar o público das atividades legislativas, enquanto projetos de lei buscam reconhecer e promover a cultura brasileira.",
+    "impacto": "Pode aumentar o engajamento cívico e a valorização de manifestações culturais.",
+    "fontes": [
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-cultural-alcanca-quase-1-5-mil-visitantes-em-10-dias-de-inauguracao"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-que-cria-o-dia-nacional-da-danca-afro-brasileira-vai-a-sancao"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "STF: Julgamento sobre liminares de ministros é suspenso e Fachin defende diálogo",
+    "resumo": "O julgamento que visa proibir ministros do STF de cassarem decisões de colegas foi suspenso após pedido de vista do ministro André Mendonça. O presidente do STF, Edson Fachin, defende respeito e mudanças na Corte.",
+    "contexto": "A Corte enfrenta divergências internas e debates sobre os limites das decisões monocráticas.",
+    "impacto": "A decisão final pode redefinir a dinâmica das decisões judiciais no STF.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/deltan-eu-nem-assumi-meu-mandato-no-senado-e-ja-fiz-um-milagre-no-stf/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/em-recado-de-natal-fachin-defende-respeito-e-mudancas-no-stf/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/22/fachin-diz-que-julgamento-para-proibir-ministros-do-stf-de-cassar-decisoes-de-colegas-continua-e-zanin-antecipa-voto.ghtml"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/JsMunkoMznK2Oj1KtAG0GJM6bJE=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/G/d/hjQi6wR6eJ0mtxQFU6nw/55715859619-0b1624356c-k.jpg"
+   },
+   {
+    "tag": "Política",
+    "titulo": "Partidos definem ministérios e recusam convites para o governo Lula",
+    "resumo": "O MDB confirmou três ministérios no governo Lula. Marcos Pereira, presidente do Republicanos, recusou convite para ser ministro, alegando respeito ao eleitor de centro-direita.",
+    "contexto": "A formação do novo governo envolve negociações políticas e a definição de alianças.",
+    "impacto": "Pode influenciar a composição da base de apoio do governo no Congresso.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/22/marcos-pereira-diz-que-recusou-convite-para-ministro-de-lula-fui-convidado-mas-nao-pude-aceitar.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/22/presidente-do-republicanos-confirma-recusa-a-lula-e-diz-que-no-se-move-por-presses.ghtml"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/presidente-do-mdb-confirma-isnaldo-jader-e-renan-filho-como-ministros-no-4o-mandato-de-lula/"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/rLgNcRzwwBLgc04Wv4sUYTJjU7k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/L/G/gF5GTgT7uttMNOB3xPvw/marcospereira.png"
+   },
+   {
+    "tag": "Segurança e Direitos",
+    "titulo": "Senado aprova atendimento especial para mulheres indígenas vítimas de violência",
+    "resumo": "A Comissão de Segurança Pública do Senado aprovou um projeto que estabelece medidas específicas para o atendimento de mulheres indígenas vítimas de violência. Outro projeto amplia instrumentos de combate à violência contra a mulher.",
+    "contexto": "O Legislativo busca aprimorar as políticas de proteção a grupos vulneráveis.",
+    "impacto": "Pode resultar em maior proteção e apoio a mulheres em situação de vulnerabilidade.",
+    "fontes": [
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-aprova-atendimento-especial-a-mulheres-indigenas-vitimas-de-violencia"
+     },
+     {
+      "n": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/materias/2026/12/22/senado-amplia-instrumentos-de-combate-a-violencia-contra-a-mulher-em-2026"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Tecnologia e Inovação",
+    "titulo": "China pede retaliação contra EUA em disputa de semicondutores; UE critica restrições",
+    "resumo": "A associação de semicondutores da China pede medidas de retaliação contra ações dos EUA, que impuseram restrições à exportação de tecnologias de chips. A UE também criticou as medidas americanas.",
+    "contexto": "A disputa comercial e tecnológica entre EUA e China afeta o setor global de semicondutores.",
+    "impacto": "Pode gerar instabilidade nas cadeias de suprimentos globais e impactar a indústria de tecnologia.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/empresas/noticia/2026/12/22/associacao-de-semicondutores-da-china-pede-medidas-de-retaliacao-contra-acoes-dos-eua.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/mundo/noticia/2026/12/22/ue-critica-novas-restries-dos-eua-exportao-de-tecnologias-de-chips-china.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/mundo/noticia/2026/12/22/china-ameaa-retaliar-caso-eua-sancionem-novas-restries-exportao-de-chips.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/meaaPfpugKKTqK_hmC_Wx_HqRvU=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/D/X/LMyDENSpeT8Da7KHxMxg/404198750.jpg"
+   },
+   {
+    "tag": "Economia Internacional",
+    "titulo": "Itália amplia ofensiva de imposto sobre big techs",
+    "resumo": "A Itália está cobrando o Imposto sobre Valor Agregado (IVA) não pago de empresas como Spotify, TikTok e Google. A medida amplia uma disputa tributária com as gigantes da tecnologia.",
+    "contexto": "A ação da Itália reflete uma tendência global de maior taxação sobre empresas de tecnologia.",
+    "impacto": "Pode incentivar outros países a adotarem medidas semelhantes, aumentando a pressão fiscal sobre as big techs.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/italia-amplia-ofensiva-de-imposto-para-spotify-tiktok-e-google/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/empresas/noticia/2026/12/22/italia-amplia-ofensiva-de-imposto-sobre-big-techs-e-inclui-spotify-tiktok-e-google.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/WPwrtDXTf3i5rIxwNbcgLbfiADA=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/g/U/WqdqwDRKWNQBriGql5JQ/ap26337743574817.jpg"
+   },
+   {
+    "tag": "Mercado de Seguros",
+    "titulo": "Seguro de vida movimenta R$ 33,88 bilhões até outubro",
+    "resumo": "O mercado de seguro de vida movimentou R$ 33,88 bilhões até outubro, com crescimento acima da inflação. A modalidade responde por quase metade da arrecadação dos seguros de pessoas.",
+    "contexto": "O setor de seguros demonstra resiliência e crescimento, superando a inflação.",
+    "impacto": "Pode indicar um aumento na procura por proteção financeira por parte da população.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/minhas-financas/seguro-de-vida-movimenta-r-3388-bilhoes-ate-outubro-e-cresce-acima-da-inflacao/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Legislação",
+    "titulo": "Projeto cria direitos para cuidador de pessoa com deficiência",
+    "resumo": "Um projeto de lei em análise na Câmara dos Deputados visa criar direitos específicos para cuidadores de pessoas com deficiência.",
+    "contexto": "A proposta busca reconhecer e amparar legalmente a atividade de cuidadores.",
+    "impacto": "Pode melhorar as condições de trabalho e a proteção social dos cuidadores.",
+    "fontes": [
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1309622-projeto-cria-direitos-para-cuidador-de-pessoa-com-deficiencia"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Criptomoedas",
+    "titulo": "Bitcoin ensaia recuperação à espera de dados de inflação dos EUA",
+    "resumo": "O Bitcoin (BTC) apresentou leve alta, negociado na faixa dos US$ 45,2 mil. A criptomoeda aguarda dados de inflação dos Estados Unidos para direcionar seus movimentos.",
+    "contexto": "O mercado de criptomoedas é sensível a indicadores macroeconômicos globais.",
+    "impacto": "A divulgação de dados de inflação pode influenciar a trajetória do Bitcoin e outras criptomoedas.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/bitcoin-btc-ensaia-recuperacao-a-espera-de-dados-de-inflacao-nos-eua-veja-precos-das-criptomoedas-hoje-22-igdl/"
+     }
+    ],
+    "imagem": ""
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
