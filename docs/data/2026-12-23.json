@@ -1,0 +1,251 @@
+{
+ "data": "2026-12-23",
+ "geradoEm": "23/12/2026 13:42",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "A equipe econômica do futuro governo Lula 4 foi anunciada, com nomes como Felipe Salto, Samuel Pessôa e Laura Carvalho.",
+   "O cenário internacional é considerado pior que em 2015, com juros altos em países desenvolvidos e guerras em curso.",
+   "A inflação brasileira em 2026 fechou o ano em 5,08%, com aceleração em dezembro, pressionando os preços no início de 2027.",
+   "O Ibovespa oscila próximo à estabilidade, aguardando definições e com analistas vendo cenário difícil para a Bolsa brasileira em 2027.",
+   "O Brasil enfrenta desafios fiscais e incertezas que podem manter o real com prêmio de risco."
+  ],
+  "itens": [
+   {
+    "tag": "Equipe Econômica",
+    "titulo": "Anúncio da equipe econômica de Lula 4",
+    "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou os nomes que comporão sua equipe econômica a partir de 2027, incluindo Felipe Salto no Tesouro Nacional, Samuel Pessôa e Laura Carvalho em secretarias.",
+    "contexto": "A formação da equipe econômica é crucial para a definição das políticas que serão implementadas no próximo mandato presidencial.",
+    "impacto": "A escolha dos nomes pode sinalizar a direção das políticas econômicas e influenciar a confiança dos agentes econômicos.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-anunciada-para-a-equipe-de-trabuco-na-fazenda.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/23/conhea-quem-so-os-principais-nomes-anunciados-por-trabuco-para-o-ministrio-da-fazenda.ghtml"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/trabuco-confirma-felipe-salto-samuel-pessoa-e-laura-carvalho-na-equipe-da-fazenda/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/trabuco-anuncia-equipe-com-santoro-como-no-2-na-fazenda/"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/OZASWVrM6_gA8q8burBwFQC4aOU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/H/y/DBCbq8TMSniJbHQ2l4oQ/29631032453-03bfd2c069-o-b.jpg"
+   },
+   {
+    "tag": "Cenário Internacional",
+    "titulo": "Cenário internacional adverso para o Brasil",
+    "resumo": "O cenário internacional para o Brasil é considerado pior que em 2015, com taxas de juros mais altas em países desenvolvidos e a existência de duas guerras em curso.",
+    "contexto": "Juros elevados no exterior podem dificultar a queda da taxa Selic no Brasil e impactar o fluxo de capitais.",
+    "impacto": "O cenário internacional adverso pode limitar a margem de manobra da política monetária brasileira e aumentar a volatilidade nos mercados.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/lula-4-enfrenta-cenario-internacional-pior-que-o-dilma-2-de-2015/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/economia/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/23/bolsas-em-ny-abrem-em-direcoes-opostas-e-perto-da-estabilidade-em-dia-de-menor-liquidez.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/23/gastos-com-consumo-sobem-04percent-em-novembro-nos-eua-e-inflacao-fica-acima-do-esperado.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/2POv_r_bkfC5g-F1uwAjxxk2bhw=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/c/5/5jq30mRgic5o9lPLoSPw/459886562.jpg"
+   },
+   {
+    "tag": "Inflação",
+    "titulo": "Inflação brasileira acelera em dezembro",
+    "resumo": "A prévia da inflação em dezembro registrou aceleração, fechando o ano de 2026 em 5,08%, o maior resultado anual desde 2022 e acima do teto da meta. A alta foi impulsionada principalmente por alimentação e bebidas.",
+    "contexto": "A inflação persistente pode corroer o poder de compra da população e pressionar a política monetária.",
+    "impacto": "A inflação elevada tende a manter a pressão sobre a taxa de juros e pode afetar o consumo e os investimentos.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/economia/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/23/prvia-indica-maior-inflao-desde-2022-e-sugere-efeitos-do-fim-da-6x1-apontam-economistas.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/23/prvia-da-inflao-refora-expectativa-de-preos-pressionados-no-incio-de-2027-diz-asa.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/EPgf7e59_XtIfHbWlnQDYWsZbHE=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2024/3/v/Ujh6zfQNiDWvwTdvixYg/money-256312-1920.jpeg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Ibovespa oscila e analistas veem cenário difícil para 2027",
+    "resumo": "O Ibovespa oscila próximo à estabilidade, com baixa liquidez no último pregão antes do Natal. Analistas do UBS veem cenário difícil para a Bolsa brasileira em 2027, preferindo ativos globais.",
+    "contexto": "A incerteza fiscal, o crescimento fraco e a inflação persistente são fatores que pesam sobre o mercado brasileiro.",
+    "impacto": "O cenário desafiador pode levar a uma menor atratividade dos ativos brasileiros para investidores, impactando o fluxo de capital.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ubs-ve-cenario-dificil-para-bolsa-brasileira-em-2027-e-prefere-ativos-globais/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/23/ibovespa-tem-leve-queda-com-petrobras-de-olho-na-equipe-economica-de-trabuco.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/-phANz0GCGVMCbjyPR5GVRytlSg=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2022/0/h/41WNtmR8KuWAu7OM4GZw/2020-b3-ibovespa-bolsa-de-valore.jpeg"
+   },
+   {
+    "tag": "Câmbio e Fiscal",
+    "titulo": "Real com prêmio de risco devido a incertezas fiscais",
+    "resumo": "O real deve seguir com algum prêmio de risco, mesmo com esforços fiscais do governo, segundo o Commerzbank. Os níveis atuais do câmbio embutem incertezas em torno da sustentabilidade das contas públicas.",
+    "contexto": "A percepção de risco fiscal afeta diretamente a confiança dos investidores e a atratividade do país.",
+    "impacto": "A persistência de incertezas fiscais pode manter o câmbio volátil e dificultar a atração de investimentos de longo prazo.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/ubs-ve-cenario-dificil-para-bolsa-brasileira-em-2027-e-prefere-ativos-globais/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/23/real-deve-seguir-com-algum-prmio-de-risco-mesmo-com-esforo-fiscal-do-governo-diz-commerzbank.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/TGVVy4q0qxji5cpFHLyRQgkpV28=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/t/B/RAaIKDQ92trddBKMBRaA/1713768529749.jpeg"
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "PF indicia Paulo Guedes por suspeita de esquema com criptoativos",
+    "resumo": "A Polícia Federal indiciou o ex-ministro da Economia Paulo Guedes por suspeita de captar clientes para um suposto esquema de pirâmide com criptoativos.",
+    "contexto": "O indiciamento de um ex-ministro levanta questões sobre a integridade e a governança no setor financeiro.",
+    "impacto": "O caso pode gerar repercussão negativa para o ambiente de negócios e a confiança em instituições financeiras.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/23/pf-indicia-paulo-guedes-por-suposto-esquema-de-pirmide-financeira-com-criptoativos.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/pf-indicia-paulo-guedes-em-investigacao-sobre-fraude-com-criptoativos/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/gxPoHLtrK7hRJgxTB9uxSCuo1Ak=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/D/x/RVFn9cR4SB93wqPGJgCQ/foto02fin-201-guedes-c5.jpg"
+   },
+   {
+    "tag": "Congresso",
+    "titulo": "PSB declara apoio à reeleição de Alcolumbre no Senado",
+    "resumo": "O PSB declarou apoio à reeleição de Davi Alcolumbre para a presidência do Senado em fevereiro de 2027, destacando a articulação de pautas prioritárias do governo Lula.",
+    "contexto": "O apoio partidário é fundamental para a governabilidade e a aprovação de projetos no Congresso Nacional.",
+    "impacto": "A consolidação de alianças no Senado pode facilitar a agenda legislativa do governo.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/23/psb-declara-apoio-reeleio-de-alcolumbre-para-a-presidncia-do-senado.ghtml"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-congresso/psb-declara-apoio-a-reeleicao-de-alcolumbre-no-senado/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/t2lgS59GmR-fUx-2SLPr0NMNC60=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/I/Z/RJOf28Qnq6LoJToXzBwQ/foto16pol-101-reeleicao-a18.jpg"
+   },
+   {
+    "tag": "Segurança Pública",
+    "titulo": "Operação contra grupo que planejava ataques garante segurança na posse",
+    "resumo": "Uma operação policial deflagrada nesta quarta-feira (23) visa desarticular uma rede que planejava ataques no DF, garantindo um ambiente de paz e segurança para a posse de Lula.",
+    "contexto": "A segurança pública é um pilar fundamental para a estabilidade institucional e a realização de eventos de grande porte.",
+    "impacto": "A ação policial pode prevenir atos de violência e reforçar a confiança na capacidade do Estado de garantir a ordem pública.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/23/fachin-envia-mensagem-a-colegas-falando-sobre-ameacas-a-ministros-do-stf.ghtml"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/23/operacao-desta-quarta-garante-que-posse-vai-ocorrer-em-ambiente-de-paz-e-seguranca-diz-diretor-da-pf.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/Ous2W5IQ4XVx7tsH7M8UZq31rCs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/E/B5cmZbTRAAo95iI66zkA/55619005667-ec30ce2589-c.jpg"
+   },
+   {
+    "tag": "Relações Exteriores",
+    "titulo": "Brasil prejudicado por crise com Argentina, diz Datafolha",
+    "resumo": "Segundo pesquisa Datafolha, 49% dos brasileiros consideram o Brasil o maior prejudicado pela crise com a Argentina. Apesar disso, 45% apoiam a decisão do governo Lula de rebaixar as relações bilaterais.",
+    "contexto": "A crise diplomática com a Argentina pode ter impactos econômicos e políticos para ambos os países.",
+    "impacto": "A tensão nas relações bilaterais pode afetar o comércio e a cooperação regional.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/brasil-e-o-maior-prejudicado-pela-crise-com-argentina-para-49-diz-datafolha/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Legislação",
+    "titulo": "Câmara aprova tributação de big techs e novas regras para mercado digital",
+    "resumo": "Em retrospectiva de 2026, a Câmara dos Deputados aprovou a tributação de big techs e novas regras de concorrência no mercado digital, além de limites ao uso de tecnologias de reconhecimento facial.",
+    "contexto": "A regulamentação do ambiente digital é essencial para garantir a concorrência leal e proteger os direitos individuais.",
+    "impacto": "As novas regras podem impactar o modelo de negócios das empresas de tecnologia e a forma como operam no Brasil.",
+    "fontes": [
+     {
+      "n": "Agência Câmara",
+      "u": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Mercado de Trabalho",
+    "titulo": "Abono salarial de 2026: 240 mil pessoas ainda não sacaram",
+    "resumo": "Cerca de 240 mil pessoas ainda não sacaram o abono salarial referente a 2026, informou o Ministério do Trabalho e Emprego.",
+    "contexto": "O abono salarial é um benefício importante para a renda de trabalhadores de baixa remuneração.",
+    "impacto": "A não retirada do benefício pode indicar dificuldades de acesso ou desconhecimento por parte dos trabalhadores.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Agronegócio",
+    "titulo": "Grupo Santa Fé pede recuperação judicial",
+    "resumo": "O Grupo Santa Fé, conglomerado agropecuário, pediu recuperação judicial após agravamento de sua situação financeira.",
+    "contexto": "O setor agropecuário é um dos pilares da economia brasileira, e dificuldades em grandes empresas podem ter efeitos em cascata.",
+    "impacto": "A recuperação judicial de empresas do setor pode afetar a cadeia produtiva e o emprego.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/grupo-santa-fe-de-graos-e-pecuaria-de-corte-pede-recuperacao-judicial/"
+     }
+    ],
+    "imagem": ""
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
