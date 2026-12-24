@@ -1,0 +1,227 @@
+{
+ "data": "2026-12-24",
+ "geradoEm": "24/12/2026 13:38",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O governo federal publicou decretos que estabelecem o novo salário mínimo em R$ 1.743 e regulamentam a licença-paternidade. A Petrobras atingiu a meta de produção da plataforma P-79 antecipadamente. O BRB terá uma empresa estatal criada para sua recuperação, com balanço previsto para janeiro. O governo brasileiro repudiou declarações dos EUA contra Cuba. A reforma tributária ainda possui 96 tópicos pendentes de regulamentação."
+  ],
+  "itens": [
+   {
+    "tag": "Salário Mínimo",
+    "titulo": "Governo fixa novo salário mínimo e regulamenta licença-paternidade",
+    "resumo": "O governo federal publicou decretos que fixam o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027 e regulamentam a ampliação da licença-paternidade. O novo valor do salário mínimo representa um aumento de 7,5% em relação ao valor atual.",
+    "contexto": "A definição do salário mínimo e a regulamentação de direitos trabalhistas são medidas de impacto direto na renda da população e nas relações de trabalho.",
+    "impacto": "Pode influenciar o poder de compra dos trabalhadores e os custos para as empresas. A ampliação da licença-paternidade tende a promover maior igualdade de gênero no cuidado com os filhos.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-economia/governo-publica-decreto-que-fixa-o-salario-minimo-em-r-1-743/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/governo-confirma-valor-do-salario-minimo-de-2027/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/24/lula-assina-decreto-que-fixa-novo-salario-minimo-veja-valor.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/Y-wmtqLcX8sp70LXsMx53nB_6hA=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2021/N/S/m2aKUVRASvOF84k0dPjg/ballots-1195056-1920.jpg"
+   },
+   {
+    "tag": "Empresas Estatais",
+    "titulo": "Criação de empresa para socorrer BRB é aprovada no DF",
+    "resumo": "A Câmara Legislativa do Distrito Federal aprovou a criação de uma empresa estatal para socorrer o BRB. O presidente do banco informou que o balanço atrasado de 2025 será divulgado até o fim de janeiro.",
+    "contexto": "A intervenção estatal em bancos públicos, como o BRB, geralmente ocorre em situações de dificuldades financeiras que demandam reestruturação.",
+    "impacto": "A criação da empresa estatal pode estabilizar o BRB, mas o impacto financeiro e operacional dependerá da sua gestão e das obrigações que assumir. A divulgação do balanço é esperada pelo mercado.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/celina-leao-empresa-para-socorrer-brb-sera-criada-por-decreto-ate-fim-de-dezembro/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/presidente-do-brb-diz-que-balanco-atrasado-de-2025-sera-divulgado-ate-fim-de-janeiro/"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/cldf-aprova-em-2o-turno-projeto-que-cria-empresa-para-socorrer-brb-com-17-votos-favoraveis/"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/Icwv9YyCnxMO8jYS106aFTtVj60=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/x/g67fB8QQAHl97xJeaFUA/h0950-lu-coletiva-brb-24122026-frame-117845.jpeg"
+   },
+   {
+    "tag": "Política Externa",
+    "titulo": "Brasil repudia declarações dos EUA contra Cuba",
+    "resumo": "O governo brasileiro, por meio do Ministério das Relações Exteriores, repudiou as recentes ameaças dos Estados Unidos contra Cuba. A nota oficial foi divulgada nesta quarta-feira (23).",
+    "contexto": "A posição do Brasil reflete uma postura diplomática histórica de não intervenção e respeito à soberania dos países.",
+    "impacto": "Pode gerar repercussão nas relações diplomáticas entre Brasil, EUA e Cuba, mas tende a não ter impacto econômico direto imediato.",
+    "fontes": [
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Reforma Tributária",
+    "titulo": "Reforma tributária tem 96 tópicos pendentes de regulamentação",
+    "resumo": "Apesar de novos atos conjuntos entre a Receita Federal e o Comitê Gestor do IBS, ainda existem 96 tópicos da reforma tributária que aguardam regulamentação. A informação foi divulgada por um levantamento.",
+    "contexto": "A regulamentação detalhada é crucial para a efetiva implementação e clareza das novas regras tributárias.",
+    "impacto": "A demora na regulamentação pode gerar insegurança jurídica e atrasar a adaptação de empresas e contribuintes às novas normas, impactando o planejamento e a arrecadação.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/0AxWgCkPqIYJh_aLGO0dyLbr5RQ=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/4/h/OYPCIGQduBIOIHByME3Q/jovem-preocupada-pensando-em-algo-enquanto-calcula-seu-orcamento-domestico.jpg"
+   },
+   {
+    "tag": "Petróleo e Energia",
+    "titulo": "Petrobras atinge meta de produção antecipadamente; imposto sobre exportação de petróleo é prorrogado",
+    "resumo": "A plataforma P-79 da Petrobras, no pré-sal, atingiu o topo de produção dois meses antes do previsto. O governo também oficializou a prorrogação por mais 60 dias do imposto de 12% sobre exportações de petróleo.",
+    "contexto": "A produção antecipada de petróleo é um indicador de eficiência operacional, enquanto a prorrogação de impostos afeta a competitividade do setor exportador.",
+    "impacto": "Atingir metas de produção pode ser positivo para a receita da Petrobras. A manutenção do imposto sobre exportação pode reduzir a margem de lucro das vendas externas de petróleo.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-dois-meses/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Bolsas internacionais fecham em alta com trégua comercial EUA-China",
+    "resumo": "Bolsas norte-americanas e europeias fecharam em alta, impulsionadas pela extensão da trégua comercial entre EUA e China. O índice de volatilidade de Wall Street caiu para o menor nível em mais de dois meses.",
+    "contexto": "A estabilidade nas relações comerciais entre as duas maiores economias do mundo tende a reduzir a aversão ao risco global.",
+    "impacto": "A alta nas bolsas internacionais pode ter um efeito positivo no mercado brasileiro, atraindo investimentos e melhorando o humor dos investidores. A queda na volatilidade sugere menor percepção de risco.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/24/bolsas-da-europa-fecham-em-alta-na-vespera-de-natal.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/europa-bolsas-fecham-em-alta-com-bancos-e-tech-em-sessao-de-baixa-liquidez-na-vespera-de-natal/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/bessent-anuncia-que-eua-e-china-concordaram-em-estender-tregua-comercial-de-busan-por-6-meses/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/q5O1LZNmv0Q-O-n_4Sde_ruDl34=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2019/a/D/22iva4QnGI0iWJ19bFQw/0011jan8.jpg"
+   },
+   {
+    "tag": "Judiciário",
+    "titulo": "Gonet pede que caso Master volte para comando de Fachin",
+    "resumo": "O Procurador-Geral da República, Paulo Gonet, solicitou que o caso Master seja remetido ao ministro Luís Roberto Barroso, presidente do STF. Anteriormente, o caso estava sob o comando do ministro Edson Fachin.",
+    "contexto": "A movimentação de casos entre ministros do Supremo Tribunal Federal pode indicar mudanças na condução de investigações ou processos.",
+    "impacto": "A alteração na relatoria de um caso pode influenciar o andamento e o desfecho do processo, dependendo da linha de atuação do novo relator.",
+    "fontes": [
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/Iiqf8ArloI_ViRM8Ss6gZkiNcvk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/z/f178v0Q3ylKb8N5eVm7Q/55116503940-31582aec16-k.jpg"
+   },
+   {
+    "tag": "Governo e Administração",
+    "titulo": "Bolsonaro pede autorização para visita de Silas Malafaia",
+    "resumo": "O ex-presidente Jair Bolsonaro solicitou ao ministro Alexandre de Moraes, relator de um processo, autorização para receber Silas Malafaia. Moraes ainda não se manifestou sobre o pedido.",
+    "contexto": "Pedidos de autorização para visitas em processos judiciais em andamento são comuns, mas a decisão final cabe ao relator.",
+    "impacto": "A decisão de Moraes pode ter implicações políticas e midiáticas, dependendo do contexto do processo e da relevância das figuras envolvidas.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/bolsonaro-pede-a-moraes-autorizacao-para-visita-de-silas-malafaia/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Desigualdade Social",
+    "titulo": "Governo divulga novo calendário do Bolsa Família",
+    "resumo": "O Ministério do Desenvolvimento divulgou um novo calendário de pagamentos do Bolsa Família. As datas foram publicadas no Diário Oficial da União.",
+    "contexto": "O Bolsa Família é um programa social fundamental para a transferência de renda a famílias em situação de vulnerabilidade.",
+    "impacto": "A divulgação do calendário garante previsibilidade para os beneficiários e organização para a gestão do programa.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/WEXzvZzFQ9OV4C0jj1vWAbFInwU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/G/3g0B6RRvm7WFEw2EpUlQ/bolsa-familia.jpg"
+   },
+   {
+    "tag": "Economia Brasileira",
+    "titulo": "Real mais dependente de juros elevados, avalia GMO",
+    "resumo": "A consultoria GMO avalia que o real entra em 2027 mais dependente dos juros elevados. A consultoria Victoria Courmes, da GMO, indica ter posições em real em nível menor do que no início de 2026.",
+    "contexto": "A dependência da taxa de juros para a valorização da moeda reflete um cenário de incerteza econômica ou menor atratividade de outros fatores.",
+    "impacto": "Pode indicar menor confiança na trajetória de valorização do real sem o suporte de juros altos, afetando o custo de importação e a atratividade para investimentos estrangeiros.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/intraday/post/2026/12/real-entra-em-2027-mais-dependente-dos-juros-elevados-avalia-gmo.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/UyQV-QgXFelI2L0_GsGCiktuafU=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/B/Z/Wcuk8JRDGoFqgP7iSIFg/retrato-profissional-em-escritorio-iluminado.png"
+   },
+   {
+    "tag": "Clima e Infraestrutura",
+    "titulo": "Onda de calor afeta 16 estados e causa falta de energia no RJ",
+    "resumo": "Uma onda de calor atinge grande parte do país, com alerta vermelho emitido pelo Inmet para 16 estados e o DF. No Rio de Janeiro, 44.000 imóveis ficaram sem energia, sendo 35.750 na capital.",
+    "contexto": "Eventos climáticos extremos como ondas de calor podem sobrecarregar a infraestrutura de energia e afetar o cotidiano da população.",
+    "impacto": "A falta de energia pode causar transtornos e prejuízos em áreas afetadas. A persistência de altas temperaturas pode impactar o consumo de energia e a saúde pública.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-brasil/rj-tem-44-000-imoveis-sem-energia-durante-onda-de-calor/"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Desempenho do Governo",
+    "titulo": "Pesquisa Datafolha aponta recorde de desconfiança no governo Lula 4",
+    "resumo": "Uma pesquisa Datafolha indica que 35% dos brasileiros esperam um governo Lula 4 ruim ou péssimo, o que representa um recorde negativo. O presidente iniciará seu quarto mandato sob maior desconfiança.",
+    "contexto": "A percepção pública sobre o desempenho do governo é um indicador importante da aprovação e do apoio popular.",
+    "impacto": "Um alto índice de desconfiança pode dificultar a aprovação de pautas no Congresso e gerar instabilidade política, além de impactar a confiança dos agentes econômicos.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-diz-datafolha-um-recorde-negativo/"
+     }
+    ],
+    "imagem": ""
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
