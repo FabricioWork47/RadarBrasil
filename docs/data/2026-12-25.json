@@ -1,0 +1,239 @@
+{
+ "data": "2026-12-25",
+ "geradoEm": "25/12/2026 13:40",
+ "modelo": "openai/gpt-4o-mini",
+ "modo": "ia",
+ "dia": {
+  "resumo30s": [
+   "O Procurador-Geral da República pediu ao presidente do STF que reassuma o caso Master, citando a necessidade de evitar nulidades. O presidente Lula celebrou o fim da escala 6x1 e das apostas esportivas em pronunciamento de Natal, e prometeu tarifa zero no transporte público e redução do preço dos alimentos a partir de 2027. O governo divulgou o novo calendário de pagamento do Bolsa Família para 2027, que exigirá menos dias para os repasses. O Brasil se aproxima de ser a nona maior economia do mundo, com o PIB próximo a essa posição no terceiro trimestre. A Braskem teve direitos antidumping aprovados sobre resinas dos EUA e Canadá, e a Petrobras atingiu o topo de produção da plataforma P-79 antes do esperado."
+  ],
+  "itens": [
+   {
+    "tag": "Judiciário",
+    "titulo": "PGR pede reassunção do caso Master pelo STF",
+    "resumo": "O Procurador-Geral da República, Paulo Gonet, solicitou ao presidente do STF, Edson Fachin, que reassuma a relatoria do caso Master ou realize um novo sorteio, excluindo André Mendonça. A medida visa evitar potenciais nulidades nas investigações.",
+    "contexto": "A solicitação ocorre em meio a discussões sobre a condução do caso e a necessidade de garantir a segurança jurídica dos procedimentos.",
+    "impacto": "Pode haver uma redefinição na condução das investigações do caso Master, com potencial impacto na celeridade e nas decisões futuras.",
+    "fontes": [
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-justica/fachin-diz-que-analisara-pedido-da-pgr-para-reassumir-caso-master/"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/24/gonet-pede-que-fachin-reassuma-investigacoes-do-caso-master.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/ko03RrOBvEwUR9wXhkWazq6SYeY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/A/4763TTTmWMndwHwBxNHA/55712386851-6c4aae2937-k.jpg"
+   },
+   {
+    "tag": "Política Econômica",
+    "titulo": "Lula celebra fim da escala 6x1 e promete medidas econômicas",
+    "resumo": "Em pronunciamento de Natal, o presidente Lula celebrou o fim da escala de trabalho 6x1 e das apostas esportivas (bets). Ele também prometeu a implementação de tarifa zero no transporte público nos fins de semana e a redução do preço dos alimentos a partir de 2027.",
+    "contexto": "As declarações do presidente buscam apresentar um balanço de seu mandato e sinalizar prioridades para o futuro, focando em políticas de bem-estar social e redução do custo de vida.",
+    "impacto": "A promessa de tarifa zero e redução de alimentos pode impactar o orçamento público e a dinâmica de preços no setor de transporte e alimentos. O fim da escala 6x1 pode afetar relações de trabalho.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-lmrs/"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-tarifa-zero-no-transporte-publico-e-reducao-do-preco-dos-alimentos.ghtml"
+     },
+     {
+      "n": "g1 Política",
+      "u": "https://g1.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-fala-em-enfrentar-faccoes-fila-de-espera-do-sus-e-custo-de-vida-ainda-alto.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/csZQgdBENnY0Y1p_Z5LHhdlYhBw=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/O/6/JHjdODSj6uvkcEYnd1AQ/53413354917-ca9e542fb7-k.jpg"
+   },
+   {
+    "tag": "Programas Sociais",
+    "titulo": "Governo divulga novo calendário do Bolsa Família para 2027",
+    "resumo": "O governo federal divulgou o novo calendário de pagamentos do Bolsa Família para 2027. O novo cronograma prevê que os repasses serão feitos em quatro dias úteis, exigindo menos tempo para atender a todos os beneficiários.",
+    "contexto": "A mudança visa otimizar a logística de pagamento do principal programa de transferência de renda do país, que atende famílias em situação de pobreza.",
+    "impacto": "Pode haver uma maior eficiência na distribuição dos benefícios, com potencial impacto na organização financeira das famílias beneficiadas.",
+    "fontes": [
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml"
+     },
+     {
+      "n": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas"
+     },
+     {
+      "n": "g1 Economia",
+      "u": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/slUXaCe29RnKitWR4iBwZLFQqmk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/O/vMvQkUTEiHdVtLQa400w/imagem-destaque-g1-1-.png"
+   },
+   {
+    "tag": "Crescimento Econômico",
+    "titulo": "Brasil se aproxima de ser a nona maior economia do mundo",
+    "resumo": "O Produto Interno Bruto (PIB) brasileiro esteve muito próximo de posicionar o país como a nona maior economia global no terceiro trimestre. A diferença para o posto foi de pouco mais de US$ 11 bilhões.",
+    "contexto": "A posição no ranking global do PIB é um indicador da força econômica de um país no cenário internacional.",
+    "impacto": "A consolidação nessa posição pode atrair mais investimentos estrangeiros e fortalecer a percepção de solidez econômica do Brasil.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/25/brasil-se-aproxima-de-nona-maior-economia-do-mundo-no-3o-tri-veja-como-esta-o-ranking-global.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/37pMSQ0nwhp6qAV9kBuQOZPXPk4=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/o/t/pS1mAvSz61ySsmvrWLCQ/31opin-200-col-op1-a14-img01.jpg"
+   },
+   {
+    "tag": "Comércio Exterior",
+    "titulo": "Braskem tem direitos antidumping aprovados sobre resinas",
+    "resumo": "O Comitê-Executivo de Gestão (Gecex) aprovou a aplicação integral de direitos antidumping sobre importações de resinas provenientes dos Estados Unidos e Canadá. A Braskem (BRKM5) informou a decisão ao mercado.",
+    "contexto": "A medida visa proteger a indústria nacional da concorrência considerada desleal de produtos importados.",
+    "impacto": "Pode haver um aumento no custo das resinas importadas, afetando a competitividade de setores que utilizam esses insumos e potencialmente beneficiando a produção nacional.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/braskem-brkm5-gecex-aprova-aplicacao-integral-de-direitos-antidumping-sobre-resinas-dos-eua-e-canada-lmrs/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Setor de Energia",
+    "titulo": "Petrobras atinge topo de produção da plataforma P-79 antes do previsto",
+    "resumo": "A Petrobras (PETR4) informou que a plataforma P-79, no pré-sal da Bacia de Santos, atingiu seu pico de produção dois meses antes do esperado. A plataforma está instalada no campo de Búzios.",
+    "contexto": "A antecipação na produção de plataformas de petróleo é um indicador de eficiência operacional e de potencial de geração de receita para a empresa.",
+    "impacto": "Pode resultar em um aumento antecipado na produção de petróleo e gás, com impacto positivo nos resultados financeiros da Petrobras e na oferta de energia.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-dois-meses/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Fiscal",
+    "titulo": "Maior seletividade do investidor pode deixar real dependente da política fiscal",
+    "resumo": "Analistas de um banco suíço apontam que a maior seletividade dos investidores pode tornar o desempenho do real mais dependente da política fiscal do Brasil. A questão fiscal é vista como ponto-chave para o bom desempenho da moeda em 2027.",
+    "contexto": "A percepção de risco fiscal afeta diretamente a confiança dos investidores na economia de um país e, consequentemente, a valorização de sua moeda.",
+    "impacto": "Um ajuste fiscal consistente tende a fortalecer o real, enquanto incertezas podem levar à desvalorização da moeda.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/25/maior-seletividade-de-investidor-pode-deixar-real-mais-dependente-da-politica-fiscal-diz-banco-suico.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/intraday/post/2026/12/real-entra-em-2027-mais-dependente-dos-juros-elevados-avalia-gmo.ghtml"
+     },
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/noticia/2026/12/24/otimista-com-o-real-standard-chartered-enfatiza-necessidade-de-ajuste-fiscal.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/jBQQu9DZyNsMayGWQFmEcFtbqY8=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/i/y/K5BWL8QQGVGXswghENNA/retrato-editorial-masculino-em-fundo-cinza.png"
+   },
+   {
+    "tag": "Inflação",
+    "titulo": "IPCA-15 reacende temor sobre efeito inflacionário do fim da escala 6x1",
+    "resumo": "Leituras mais fortes de núcleos de inflação e a deterioração na distribuição da inflação de serviços reforçam preocupações do mercado sobre o efeito inflacionário do fim da escala de trabalho 6x1. A combinação de fatores pode impactar a inflação.",
+    "contexto": "A inflação de serviços e os núcleos são componentes importantes do índice geral de preços, e sua evolução pode indicar tendências inflacionárias futuras.",
+    "impacto": "Pode haver uma pressão inflacionária adicional, exigindo possivelmente uma resposta do Banco Central para manter a meta de inflação sob controle.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/financas/intraday/post/2026/12/ipca-15-reacende-temor-do-mercado-sobre-efeito-inflacionario-do-fim-da-6x1.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/19Km3oeJzY8C5wNFuDgolFAWn88=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/N/t/SFtmj1TaAF1SJ0RHqzoQ/foto03esp-101-ribeiro-a20.jpg"
+   },
+   {
+    "tag": "Indústria",
+    "titulo": "Governo prorroga imposto sobre exportação de petróleo",
+    "resumo": "O governo federal, através do Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex), prorrogou por mais 60 dias a cobrança do Imposto de Exportação de 12% sobre as vendas externas de petróleo.",
+    "contexto": "A medida afeta a receita do setor de petróleo e pode ter implicações na competitividade das exportações brasileiras.",
+    "impacto": "Pode impactar a rentabilidade das exportações de petróleo e a arrecadação governamental, além de influenciar decisões de investimento no setor.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/brasil/noticia/2026/12/24/governo-formaliza-prorrogao-por-60-dias-do-imposto-sobre-exportao-de-petrleo.ghtml"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo/"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/18QvJ8onyuR5Eor9Lw9KbpxpGgU=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/j/7/RvTZSYSEqcVMI0xY8AyQ/barril-de-petroleo-barris-jack-sue-drafahl-pexels.jpg"
+   },
+   {
+    "tag": "Tecnologia e Emprego",
+    "titulo": "Avanço da IA e preocupação com empregos de jovens",
+    "resumo": "O avanço da Inteligência Artificial (IA) está elevando preços e pesando nos juros no Japão, segundo o presidente da autoridade monetária. Nos EUA, Trump avalia restrições à transferência de empregos ao exterior e sancionará lei contra acesso chinês a chips de IA. Estudos reforçam a preocupação com a IA tirando empregos de jovens.",
+    "contexto": "A IA tem potencial para transformar o mercado de trabalho e a economia global, gerando tanto oportunidades quanto desafios.",
+    "impacto": "Pode haver reconfiguração do mercado de trabalho, com perda de postos em alguns setores e criação em outros. Restrições comerciais e tecnológicas podem afetar o comércio internacional e a inovação.",
+    "fontes": [
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mundo/trump-empregos-qualificados-terceirizacao-exterior-empresas/"
+     },
+     {
+      "n": "Poder360",
+      "u": "https://www.poder360.com.br/poder-internacional/avanco-da-ia-eleva-precos-e-pesa-nos-juros-do-japao-diz-ueda/"
+     },
+     {
+      "n": "InfoMoney",
+      "u": "https://www.infomoney.com.br/mundo/papa-leao-xiv-natal-alerta-inteligencia-artificial/"
+     },
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia-pequim-alerta-para-contramedidas-lmrs/"
+     }
+    ],
+    "imagem": "https://s2-g1.glbimg.com/wYbqoZSmCSQEdgx2p95sHs74sn0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/M/ahlDQzS0KgnKpaauA7xQ/kg6fs7hadrlqhjz5fqhoo46lzu.jpg"
+   },
+   {
+    "tag": "Mercado Financeiro",
+    "titulo": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026",
+    "resumo": "As empresas listadas no Ibovespa distribuíram R$ 130,2 bilhões em dividendos e outros proventos aos acionistas em 2026. A Petrobras foi a maior pagadora, respondendo por uma parcela significativa desse valor.",
+    "contexto": "O pagamento de dividendos é uma forma de remuneração aos acionistas e um indicador da saúde financeira e lucratividade das empresas.",
+    "impacto": "Pode indicar um bom desempenho do mercado acionário e atrair investidores em busca de renda passiva, mas também pode significar menor reinvestimento em expansão das empresas.",
+    "fontes": [
+     {
+      "n": "Money Times",
+      "u": "https://www.moneytimes.com.br/empresas-do-ibovespa-pagaram-r-130-bilhoes-em-dividendos-em-2026-veja-ranking/"
+     }
+    ],
+    "imagem": ""
+   },
+   {
+    "tag": "Investimento",
+    "titulo": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú",
+    "resumo": "O conselho de administração da Equatorial aprovou um investimento de R$ 3,2 bilhões do Itaú em uma de suas subsidiárias de distribuição. A companhia também aprovou a distribuição de R$ 98,9 milhões em juros sobre capital próprio.",
+    "contexto": "O investimento e a distribuição de juros sobre capital próprio são movimentos corporativos que indicam saúde financeira e estratégias de alocação de capital.",
+    "impacto": "Pode fortalecer a subsidiária da Equatorial, melhorar a eficiência da distribuição de energia e gerar retorno para os acionistas do Itaú e da Equatorial.",
+    "fontes": [
+     {
+      "n": "Valor Econômico",
+      "u": "https://valor.globo.com/empresas/noticia/2026/12/24/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-ita-em-subsidiria-de-distribuio.ghtml"
+     }
+    ],
+    "imagem": "https://s2-valor.glbimg.com/DOJzeFUHYk2A4IvSKCt4WUbEE4I=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/w/K/Jq7Hm6RXi54oNacUUEpQ/fachadaequatorial.avif"
+   }
+  ],
+  "ia": true
+ },
+ "semana": null
+}
